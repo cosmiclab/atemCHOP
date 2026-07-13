@@ -1,5 +1,5 @@
 /* -LICENSE-START-
-** Copyright (c) 2022 Blackmagic Design
+** Copyright (c) 2026 Blackmagic Design
 **
 ** Permission is hereby granted, free of charge, to any person or organization
 ** obtaining a copy of the software and accompanying documentation covered by
@@ -25,6 +25,10 @@
 ** -LICENSE-END-
 */
 
+/*
+ * -- AUTOMATICALLY GENERATED - DO NOT EDIT ---
+ */
+
 #ifndef BMD_CONST
     #if defined(_MSC_VER)
         #define BMD_CONST __declspec(selectany) static const
@@ -48,6 +52,7 @@ library BMDSwitcherAPI
 
 typedef long long BMDSwitcherInputId;
 typedef struct { unsigned char data[16]; } BMDSwitcherHash;
+typedef struct { BMDSwitcherInputId source; BMDSwitcherInputId substitute; } BMDSourceSubstitution;
 typedef long long BMDSwitcherAudioInputId;
 typedef long long BMDSwitcherFairlightAudioSourceId;
 typedef unsigned int BMDSwitcherRecordDiskId;
@@ -62,6 +67,14 @@ typedef unsigned int BMDSwitcherAudioRoutingOutputId;
 cpp_quote("#if 0")
 cpp_quote("#endif")
 
+/* Enum BMDSwitcherArmState - Represents the ARM state. */
+
+typedef [v1_enum] enum _BMDSwitcherArmState {
+    bmdSwitcherArmStateUnarmed                                   = 0,
+    bmdSwitcherArmStateTemporarilyArmed                          = 1,
+    bmdSwitcherArmStatePermanentlyArmed                          = 2
+} BMDSwitcherArmState;
+
 /* Enum BMDSwitcherInputEventType - Used in IBMDSwitcherInputCallback */
 
 typedef [v1_enum] enum _BMDSwitcherInputEventType {
@@ -72,7 +85,8 @@ typedef [v1_enum] enum _BMDSwitcherInputEventType {
     bmdSwitcherInputEventTypeIsPreviewTalliedChanged             = /* 'iprt' */ 0x69707274,
     bmdSwitcherInputEventTypeAvailableExternalPortTypesChanged   = /* 'aept' */ 0x61657074,
     bmdSwitcherInputEventTypeCurrentExternalPortTypeChanged      = /* 'cept' */ 0x63657074,
-    bmdSwitcherInputEventTypeInputCameraModelChanged             = /* 'inmp' */ 0x696E6D70
+    bmdSwitcherInputEventTypeInputCameraModelChanged             = /* 'inmp' */ 0x696E6D70,
+    bmdSwitcherInputEventTypeInputViscaIdChanged                 = /* 'invi' */ 0x696E7669
 } BMDSwitcherInputEventType;
 
 /* Enum BMDSwitcherPortType - IBMDSwitcherInput Port Types */
@@ -89,6 +103,7 @@ typedef [v1_enum] enum _BMDSwitcherPortType {
     bmdSwitcherPortTypeAuxOutput                                 = /* 'auxo' */ 0x6175786F,
     bmdSwitcherPortTypeKeyCutOutput                              = /* 'kcto' */ 0x6B63746F,
     bmdSwitcherPortTypeMultiview                                 = /* 'mlvw' */ 0x6D6C7677,
+    bmdSwitcherPortTypeAudioMonitor                              = /* 'audm' */ 0x6175646D,
     bmdSwitcherPortTypeExternalDirect                            = /* 'edir' */ 0x65646972
 } BMDSwitcherPortType;
 
@@ -107,7 +122,10 @@ typedef [v1_enum] enum _BMDSwitcherExternalPortType {
     bmdSwitcherExternalPortTypeTSJack                            = 0x00000200,
     bmdSwitcherExternalPortTypeMADI                              = 0x00000400,
     bmdSwitcherExternalPortTypeTRS                               = 0x00000800,
-    bmdSwitcherExternalPortTypeRJ45                              = 0x00001000
+    bmdSwitcherExternalPortTypeRJ45                              = 0x00001000,
+    bmdSwitcherExternalPortTypeStreaming                         = 0x00002000,
+    bmdSwitcherExternalPortTypeDeckLink                          = 0x00004000,
+    bmdSwitcherExternalPortTypeUSB                               = 0x00008000
 } BMDSwitcherExternalPortType;
 
 /* Enum BMDSwitcherInputAvailability - IBMDSwitcherInput availablity bits */
@@ -119,12 +137,19 @@ typedef [v1_enum] enum _BMDSwitcherInputAvailability {
     bmdSwitcherInputAvailabilityMixEffectBlock3                  = 0x00000100,
     bmdSwitcherInputAvailabilityAux1Output                       = 0x00001000,
     bmdSwitcherInputAvailabilityAux2Output                       = 0x00002000,
+    bmdSwitcherInputAvailabilityWebcamOut                        = 0x00004000,
     bmdSwitcherInputAvailabilityAuxOutputs                       = 0x00000004,
     bmdSwitcherInputAvailabilityMultiView                        = 0x00000008,
     bmdSwitcherInputAvailabilitySuperSourceArt                   = 0x00000010,
     bmdSwitcherInputAvailabilitySuperSourceBox                   = 0x00000020,
     bmdSwitcherInputAvailabilityInputCut                         = 0x00000040
 } BMDSwitcherInputAvailability;
+
+/* Enum BMDSwitcherInputIdConstant - Special case input IDs. */
+
+typedef [v1_enum] enum _BMDSwitcherInputIdConstant {
+    bmdSwitcherInputIdNone                                       = 0xFFFF
+} BMDSwitcherInputIdConstant;
 
 /* Enum BMDSwitcherEventType - IBMDSwitcher event type */
 
@@ -136,13 +161,18 @@ typedef [v1_enum] enum _BMDSwitcherEventType {
     bmdSwitcherEventTypePowerStatusChanged                       = /* 'sepw' */ 0x73657077,
     bmdSwitcherEventTypeDisconnected                             = /* 'sedi' */ 0x73656469,
     bmdSwitcherEventType3GSDIOutputLevelChanged                  = /* 'se3g' */ 0x73653367,
+    bmdSwitcherEventTypeColorimetryModeChanged                   = /* 'colm' */ 0x636F6C6D,
     bmdSwitcherEventTypeTimeCodeChanged                          = /* 'setc' */ 0x73657463,
     bmdSwitcherEventTypeTimeCodeLockedChanged                    = /* 'tclc' */ 0x74636C63,
     bmdSwitcherEventTypeTimeCodeExternalChanged                  = /* 'tcex' */ 0x74636578,
     bmdSwitcherEventTypeTimeCodeModeChanged                      = /* 'tcmc' */ 0x74636D63,
+    bmdSwitcherEventTypeTimecodeSdiOutputEnabledChanged          = /* 'tcsc' */ 0x74637363,
     bmdSwitcherEventTypeSuperSourceCascadeChanged                = /* 'sscc' */ 0x73736363,
     bmdSwitcherEventTypeAutoVideoModeChanged                     = /* 'aivm' */ 0x6169766D,
-    bmdSwitcherEventTypeAutoVideoModeDetectedChanged             = /* 'avmd' */ 0x61766D64
+    bmdSwitcherEventTypeAutoVideoModeDetectedChanged             = /* 'avmd' */ 0x61766D64,
+    bmdSwitcherEventTypeFadeToBlackEnabledChanged                = /* 'fbeC' */ 0x66626543,
+    bmdSwitcherEventTypeDskTallyOverrideEnabledChanged           = /* 'oteC' */ 0x6F746543,
+    bmdSwitcherEventTypeExternalAudioControlActiveChanged        = /* 'eaca' */ 0x65616361
 } BMDSwitcherEventType;
 
 /* Enum BMDSwitcherInputColorEventType - Used in IBMDSwitcherInputColorCallback */
@@ -158,6 +188,13 @@ typedef [v1_enum] enum _BMDSwitcherInputColorEventType {
 typedef [v1_enum] enum _BMDSwitcherInputAuxEventType {
     bmdSwitcherInputAuxEventTypeInputSourceChanged               = /* 'ipsC' */ 0x69707343
 } BMDSwitcherInputAuxEventType;
+
+/* Enum BMDSwitcherInputAuxShadowEventType - Used in IBMDSwitcherInputAuxShadowCallback */
+
+typedef [v1_enum] enum _BMDSwitcherInputAuxShadowEventType {
+    bmdSwitcherInputAuxShadowEventTypeEnabledChanged             = /* 'sase' */ 0x73617365,
+    bmdSwitcherInputAuxShadowEventTypeSubstitutionsChanged       = /* 'sass' */ 0x73617373
+} BMDSwitcherInputAuxShadowEventType;
 
 /* Enum BMDSwitcherSuperSourceBoxEventType - Used in IBMDSwitcherSuperSourceBoxCallback */
 
@@ -203,6 +240,21 @@ typedef [v1_enum] enum _BMDSwitcherSuperSourceBorderEventType {
     bmdSwitcherSuperSourceBorderEventTypeLightSourceDirectionChanged = /* 'lsdC' */ 0x6C736443,
     bmdSwitcherSuperSourceBorderEventTypeLightSourceAltitudeChanged = /* 'lsaC' */ 0x6C736143
 } BMDSwitcherSuperSourceBorderEventType;
+
+/* Enum BMDSwitcherSuperSourceBoxBorderEventType - Used in IBMDSwitcherSuperSourceBoxBorderCallback */
+
+typedef [v1_enum] enum _BMDSwitcherSuperSourceBoxBorderEventType {
+    bmdSwitcherSuperSourceBoxBorderEventTypeEnabledChanged       = /* 'enbC' */ 0x656E6243,
+    bmdSwitcherSuperSourceBoxBorderEventTypeWidthOutHorizontalChanged = /* 'wohC' */ 0x776F6843,
+    bmdSwitcherSuperSourceBoxBorderEventTypeWidthOutVerticalChanged = /* 'wovC' */ 0x776F7643,
+    bmdSwitcherSuperSourceBoxBorderEventTypeWidthInLeftChanged   = /* 'wilC' */ 0x77696C43,
+    bmdSwitcherSuperSourceBoxBorderEventTypeWidthInRightChanged  = /* 'wirC' */ 0x77697243,
+    bmdSwitcherSuperSourceBoxBorderEventTypeWidthInTopChanged    = /* 'witC' */ 0x77697443,
+    bmdSwitcherSuperSourceBoxBorderEventTypeWidthInBottomChanged = /* 'wibC' */ 0x77696243,
+    bmdSwitcherSuperSourceBoxBorderEventTypeHueChanged           = /* 'hueC' */ 0x68756543,
+    bmdSwitcherSuperSourceBoxBorderEventTypeSaturationChanged    = /* 'satC' */ 0x73617443,
+    bmdSwitcherSuperSourceBoxBorderEventTypeLumaChanged          = /* 'lumC' */ 0x6C756D43
+} BMDSwitcherSuperSourceBoxBorderEventType;
 
 /* Enum BMDSwitcherBorderBevelOption - Border Bevel Option for DVE Key and SuperSource Box */
 
@@ -303,8 +355,17 @@ typedef [v1_enum] enum _BMDSwitcherMixEffectBlockEventType {
     bmdSwitcherMixEffectBlockEventTypeInputAvailabilityMaskChanged = /* 'avmC' */ 0x61766D43,
     bmdSwitcherMixEffectBlockEventTypeFadeToBlackRateChanged     = /* 'fbrC' */ 0x66627243,
     bmdSwitcherMixEffectBlockEventTypeFadeToBlackFullyBlackChanged = /* 'fbbC' */ 0x66626243,
-    bmdSwitcherMixEffectBlockEventTypeFadeToBlackInTransitionChanged = /* 'fbtC' */ 0x66627443
+    bmdSwitcherMixEffectBlockEventTypeFadeToBlackInTransitionChanged = /* 'fbtC' */ 0x66627443,
+    bmdSwitcherMixEffectBlockEventTypeTallyConfigChanged         = /* 'metc' */ 0x6D657463,
+    bmdSwitcherMixEffectBlockEventTypeArmStateChanged            = /* 'meaC' */ 0x6D656143
 } BMDSwitcherMixEffectBlockEventType;
+
+/* Enum BMDSwitcherMixEffectBlockTallyEnabledFlags - Used in IBMDSwitcherMixEffectBlock */
+
+typedef [v1_enum] enum _BMDSwitcherMixEffectBlockTallyEnabledFlags {
+    bmdSwitcherMixEffectBlockProgramTallyEnabled                 = 0x0001,
+    bmdSwitcherMixEffectBlockPreviewTallyEnabled                 = 0x0002
+} BMDSwitcherMixEffectBlockTallyEnabledFlags;
 
 /* Enum BMDSwitcherAudioMonitorOutputEventType - Used in IBMDSwitcherAudioMonitorOutputCallback */
 
@@ -503,7 +564,8 @@ typedef [v1_enum] enum _BMDSwitcherFairlightAudioInputEventType {
 
 typedef [v1_enum] enum _BMDSwitcherFairlightAnalogAudioInputEventType {
     bmdSwitcherFairlightAnalogAudioInputEventTypeLevelChanged    = /* 'aalC' */ 0x61616C43,
-    bmdSwitcherFairlightAnalogAudioInputEventTypePowerModeChanged = /* 'aamC' */ 0x61616D43
+    bmdSwitcherFairlightAnalogAudioInputEventTypePowerModeChanged = /* 'aamC' */ 0x61616D43,
+    bmdSwitcherFairlightAnalogAudioInputEventTypePadEnabledChanged = /* 'aapC' */ 0x61617043
 } BMDSwitcherFairlightAnalogAudioInputEventType;
 
 /* Enum BMDSwitcherFairlightAudioAnalogInputLevel - Fairlight Analog Audio Input Level */
@@ -552,10 +614,10 @@ typedef [v1_enum] enum _BMDSwitcherFairlightAudioHeadphoneOutputEventType {
 /* Enum BMDSwitcherFairlightAudioAuxOutputInputId - Used in IBMDSwitcherFairlightAudioAuxOutputInput */
 
 typedef [v1_enum] enum _BMDSwitcherFairlightAudioAuxOutputInputId {
-    BMDSwitcherFairlightAudioMixerAuxOutMixerInputIdProgram      = /* 'aiiP' */ 0x61696950,
-    BMDSwitcherFairlightAudioMixerAuxOutMixerInputIdMicrophone   = /* 'aiiM' */ 0x6169694D,
-    BMDSwitcherFairlightAudioMixerAuxOutMixerInputIdProductionTalkback = /* 'aiiT' */ 0x61696954,
-    BMDSwitcherFairlightAudioMixerAuxOutMixerInputIdEngineeringTalkback = /* 'aiiE' */ 0x61696945
+    BMDSwitcherFairlightAudioAuxOutputInputIdProgram             = /* 'aiiP' */ 0x61696950,
+    BMDSwitcherFairlightAudioAuxOutputInputIdMicrophone          = /* 'aiiM' */ 0x6169694D,
+    BMDSwitcherFairlightAudioAuxOutputInputIdProductionTalkback  = /* 'aiiT' */ 0x61696954,
+    BMDSwitcherFairlightAudioAuxOutputInputIdEngineeringTalkback = /* 'aiiE' */ 0x61696945
 } BMDSwitcherFairlightAudioAuxOutputInputId;
 
 /* Enum BMDSwitcherFairlightAudioAuxOutputId - Used in IBMDSwitcherFairlightAudioAuxOutput */
@@ -772,6 +834,13 @@ typedef [v1_enum] enum _BMDSwitcherPatternStyle {
     bmdSwitcherPatternStyleTopRightDiagonal                      = /* 'trdg' */ 0x74726467
 } BMDSwitcherPatternStyle;
 
+/* Enum BMDSwitcherMixEffectBlockShadowEventType - Used in IBMDSwitcherMixEffectBlockShadowCallback */
+
+typedef [v1_enum] enum _BMDSwitcherMixEffectBlockShadowEventType {
+    bmdSwitcherMixEffectBlockShadowEventTypeEnabledChanged       = /* 'sbse' */ 0x73627365,
+    bmdSwitcherMixEffectBlockShadowEventTypeSubstitutionsChanged = /* 'sbss' */ 0x73627373
+} BMDSwitcherMixEffectBlockShadowEventType;
+
 /* Enum BMDSwitcherVideoMode - Video mode of Switcher */
 
 typedef [v1_enum] enum _BMDSwitcherVideoMode {
@@ -797,14 +866,18 @@ typedef [v1_enum] enum _BMDSwitcherVideoMode {
     bmdSwitcherVideoMode4KHDp24                                  = /* '4H24' */ 0x34483234,
     bmdSwitcherVideoMode4KHDp25                                  = /* '4H25' */ 0x34483235,
     bmdSwitcherVideoMode4KHDp2997                                = /* '4H29' */ 0x34483239,
+    bmdSwitcherVideoMode4KHDp30                                  = /* '4H30' */ 0x34483330,
     bmdSwitcherVideoMode4KHDp50                                  = /* '4H50' */ 0x34483530,
     bmdSwitcherVideoMode4KHDp5994                                = /* '4H59' */ 0x34483539,
+    bmdSwitcherVideoMode4KHDp60                                  = /* '4H60' */ 0x34483630,
     bmdSwitcherVideoMode8KHDp2398                                = /* '8H23' */ 0x38483233,
     bmdSwitcherVideoMode8KHDp24                                  = /* '8H24' */ 0x38483234,
     bmdSwitcherVideoMode8KHDp25                                  = /* '8H25' */ 0x38483235,
     bmdSwitcherVideoMode8KHDp2997                                = /* '8H29' */ 0x38483239,
+    bmdSwitcherVideoMode8KHDp30                                  = /* '8H30' */ 0x38483330,
     bmdSwitcherVideoMode8KHDp50                                  = /* '8H50' */ 0x38483530,
-    bmdSwitcherVideoMode8KHDp5994                                = /* '8H59' */ 0x38483539
+    bmdSwitcherVideoMode8KHDp5994                                = /* '8H59' */ 0x38483539,
+    bmdSwitcherVideoMode8KHDp60                                  = /* '8H60' */ 0x38483630
 } BMDSwitcherVideoMode;
 
 /* Enum BMDSwitcherDownConversionMethod - Down convert method used when converting 16:9 to 4:3 */
@@ -821,6 +894,17 @@ typedef [v1_enum] enum _BMDSwitcher3GSDIOutputLevel {
     bmdSwitcher3GSDIOutputLevelA                                 = /* '3gsa' */ 0x33677361,
     bmdSwitcher3GSDIOutputLevelB                                 = /* '3gsb' */ 0x33677362
 } BMDSwitcher3GSDIOutputLevel;
+
+/* Enum BMDSwitcherColorimetryMode - Switcher Colorimetry mode for all outputs */
+
+typedef [v1_enum] enum _BMDSwitcherColorimetryMode {
+    bmdSwitcherColorimetryModeRec601_SDR                         = /* 'c6sd' */ 0x63367364,
+    bmdSwitcherColorimetryModeRec709_SDR                         = /* 'c7sd' */ 0x63377364,
+    bmdSwitcherColorimetryModeRec2020_SDR                        = /* 'c22s' */ 0x63323273,
+    bmdSwitcherColorimetryModeRec2020_HLG                        = /* 'c22h' */ 0x63323268,
+    bmdSwitcherColorimetryModeRec2020_PQ                         = /* 'c22p' */ 0x63323270,
+    bmdSwitcherColorimetryModeAutomatic                          = /* 'cAut' */ 0x63417574
+} BMDSwitcherColorimetryMode;
 
 /* Enum BMDSwitcherPowerStatus - IBMDSwitcher Power Status bits */
 
@@ -936,8 +1020,19 @@ typedef [v1_enum] enum _BMDSwitcherMultiViewEventType {
     bmdSwitcherMultiViewEventTypeVuMeterOpacityChanged           = /* 'vmoC' */ 0x766D6F43,
     bmdSwitcherMultiViewEventTypeCurrentInputSupportsSafeAreaChanged = /* 'sasC' */ 0x73617343,
     bmdSwitcherMultiViewEventTypeSafeAreaEnabledChanged          = /* 'saeC' */ 0x73616543,
-    bmdSwitcherMultiViewEventTypeProgramPreviewSwappedChanged    = /* 'ppsC' */ 0x70707343
+    bmdSwitcherMultiViewEventTypeSafeAreaTypeChanged             = /* 'saTC' */ 0x73615443,
+    bmdSwitcherMultiViewEventTypeProgramPreviewSwappedChanged    = /* 'ppsC' */ 0x70707343,
+    bmdSwitcherMultiViewEventTypeOverlayAvailabilityChanged      = /* 'ovAC' */ 0x6F764143,
+    bmdSwitcherMultiViewEventTypeOverlayVisibilityChanged        = /* 'oviC' */ 0x6F766943,
+    bmdSwitcherMultiViewEventTypeBorderColorChanged              = /* 'ovcC' */ 0x6F766343
 } BMDSwitcherMultiViewEventType;
+
+/* Enum BMDSwitcherMultiViewSafeAreaType - Type of SafeArea displayed in Multiview */
+
+typedef [v1_enum] enum _BMDSwitcherMultiViewSafeAreaType {
+    bmdSwitcherMultiViewSafeAreaTypeAspect16x9                   = 0x00000001,
+    bmdSwitcherMultiViewSafeAreaTypeAspect9x16                   = 0x00000002
+} BMDSwitcherMultiViewSafeAreaType;
 
 /* Enum BMDSwitcherDownstreamKeyEventType - Used in IBMDSwitcherDownstreamKeyCallback */
 
@@ -1010,10 +1105,18 @@ typedef [v1_enum] enum _BMDSwitcherRecordDiskStatus {
     bmdSwitcherRecordDiskRecording                               = /* 'rdrc' */ 0x72647263
 } BMDSwitcherRecordDiskStatus;
 
+/* Enum BMDSwitcherRecordDiskProperties - Used in IBMDSwitcherRecordDisk */
+
+typedef [v1_enum] enum _BMDSwitcherRecordDiskProperties {
+    bmdSwitcherRecordDiskPropertySlowDisk                        = 0x01,
+    bmdSwitcherRecordDiskPropertySlowConnection                  = 0x02
+} BMDSwitcherRecordDiskProperties;
+
 /* Enum BMDSwitcherRecordDiskEventType - Used in IBMDSwitcherRecordDiskCallback */
 
 typedef [v1_enum] enum _BMDSwitcherRecordDiskEventType {
     bmdSwitcherRecordDiskEventTypeStatusChanged                  = /* 'rdsc' */ 0x72647363,
+    bmdSwitcherRecordDiskEventTypePropertiesChanged              = /* 'rdpc' */ 0x72647063,
     bmdSwitcherRecordDiskEventTypeRecordingTimeAvailableChanged  = /* 'rdtc' */ 0x72647463,
     bmdSwitcherRecordDiskEventTypeVolumeNameChanged              = /* 'rdvc' */ 0x72647663
 } BMDSwitcherRecordDiskEventType;
@@ -1027,7 +1130,9 @@ typedef [v1_enum] enum _BMDSwitcherRecordAVEventType {
     bmdSwitcherRecordAVEventTypeDurationChanged                  = /* 'rduc' */ 0x72647563,
     bmdSwitcherRecordAVEventTypeActiveDiskIndexChanged           = /* 'rmac' */ 0x726D6163,
     bmdSwitcherRecordAVEventTypeTotalRecordingTimeAvailableChanged = /* 'rmtc' */ 0x726D7463,
-    bmdSwitcherRecordAVEventTypeRecordAllISOInputsChanged        = /* 'isra' */ 0x69737261
+    bmdSwitcherRecordAVEventTypeRecordAllISOInputsChanged        = /* 'isra' */ 0x69737261,
+    bmdSwitcherRecordAVEventTypeRecordingAvailabilityChanged     = /* 'rmav' */ 0x726D6176,
+    bmdSwitcherRecordAVEventTypeISOAvailabilityChanged           = /* 'isav' */ 0x69736176
 } BMDSwitcherRecordAVEventType;
 
 /* Enum BMDSwitcherRecordDiskAvailabilityEventType - Used in IBMDSwitcherRecordAVCallback */
@@ -1065,13 +1170,41 @@ typedef [v1_enum] enum _BMDSwitcherStreamRTMPEventType {
     bmdSwitcherStreamRTMPEventTypeKeyChanged                     = /* 'rskc' */ 0x72736B63,
     bmdSwitcherStreamRTMPEventTypeVideoBitratesChanged           = /* 'rsbc' */ 0x72736263,
     bmdSwitcherStreamRTMPEventTypeAudioBitratesChanged           = /* 'rabc' */ 0x72616263,
+    bmdSwitcherStreamRTMPEventTypeDownConvertChanged             = /* 'rdcc' */ 0x72646363,
     bmdSwitcherStreamRTMPEventTypeEncodingBitrateChanged         = /* 'rsec' */ 0x72736563,
     bmdSwitcherStreamRTMPEventTypeCacheUsedChanged               = /* 'rscc' */ 0x72736363,
     bmdSwitcherStreamRTMPEventTypeTimecodeChanged                = /* 'rsdc' */ 0x72736463,
     bmdSwitcherStreamRTMPEventTypeDurationChanged                = /* 'rsdu' */ 0x72736475,
     bmdSwitcherStreamRTMPEventTypeAuthenticationChanged          = /* 'rsac' */ 0x72736163,
-    bmdSwitcherStreamRTMPEventTypeLowLatencyChanged              = /* 'lltc' */ 0x6C6C7463
+    bmdSwitcherStreamRTMPEventTypeLowLatencyChanged              = /* 'lltc' */ 0x6C6C7463,
+    bmdSwitcherStreamRTMPEventTypeSRTExtensionsChanged           = /* 'siec' */ 0x73696563,
+    bmdSwitcherStreamRTMPEventTypeAvailabilityChanged            = /* 'rtac' */ 0x72746163,
+    bmdSwitcherStreamRTMPEventTypeProfileChanged                 = /* 'sfpc' */ 0x73667063
 } BMDSwitcherStreamRTMPEventType;
+
+/* Enum BMDSwitcherCloudStreamDestinationConfigurationEventType - Used in IBMDSwitcherStreamRTMPCallback */
+
+typedef [v1_enum] enum _BMDSwitcherCloudStreamDestinationConfigurationEventType {
+    bmdSwitcherCloudStreamDestinationConfigurationEventAdded     = /* 'csda' */ 0x63736461,
+    bmdSwitcherCloudStreamDestinationConfigurationEventRemoved   = /* 'csdr' */ 0x63736472
+} BMDSwitcherCloudStreamDestinationConfigurationEventType;
+
+/* Enum BMDSwitcherCloudStreamDestinationEventType - Used in IBMDSwitcherCloudStreamDestinationCallback */
+
+typedef [v1_enum] enum _BMDSwitcherCloudStreamDestinationEventType {
+    bmdSwitcherCloudStreamDestinationEventNameChanged            = /* 'cssn' */ 0x6373736E,
+    bmdSwitcherCloudStreamDestinationEventRouterNameChanged      = /* 'csrn' */ 0x6373726E,
+    bmdSwitcherCloudStreamDestinationEventClaimStatusChanged     = /* 'cscs' */ 0x63736373
+} BMDSwitcherCloudStreamDestinationEventType;
+
+/* Enum BMDSwitcherCloudStreamRouterSlotClaimStatus - Used in IBMDSwitcherCloudStreamDestination and IBMDSwitcherRemoteSourceCloud */
+
+typedef [v1_enum] enum _BMDSwitcherCloudStreamRouterSlotClaimStatus {
+    bmdSwitcherCloudStreamRouterSlotUnclaimed                    = /* 'uncl' */ 0x756E636C,
+    bmdSwitcherCloudStreamRouterSlotClaimedByUs                  = /* 'clus' */ 0x636C7573,
+    bmdSwitcherCloudStreamRouterSlotClaimedByOther               = /* 'clot' */ 0x636C6F74,
+    bmdSwitcherCloudStreamRouterSlotClaiming                     = /* 'clpr' */ 0x636C7072
+} BMDSwitcherCloudStreamRouterSlotClaimStatus;
 
 /* Enum BMDSwitcherRemoteSourceConfigurationSourceEventType - Used in IBMDSwitcherRemoteSourceConfigurationCallback */
 
@@ -1121,6 +1254,12 @@ typedef [v1_enum] enum _BMDSwitcherRemoteSourceExternalEventType {
     bmdSwitcherRemoteSourceExternalEventTypeXMLUpdated           = /* 'isxm' */ 0x6973786D
 } BMDSwitcherRemoteSourceExternalEventType;
 
+/* Enum BMDSwitcherRemoteSourceCloudEventType - Used in IBMDSwitcherRemoteSourceCloudCallback */
+
+typedef [v1_enum] enum _BMDSwitcherRemoteSourceCloudEventType {
+    bmdSwitcherRemoteSourceCloudEventTypeChanged                 = /* 'rscc' */ 0x72736363
+} BMDSwitcherRemoteSourceCloudEventType;
+
 /* Enum BMDSwitcherStreamRTMPState - Used in IBMDSwitcherStreamRTMP */
 
 typedef [v1_enum] enum _BMDSwitcherStreamRTMPState {
@@ -1137,6 +1276,20 @@ typedef [v1_enum] enum _BMDSwitcherStreamRTMPError {
     bmdSwitcherStreamRTMPErrorInvalidState                       = /* 'rtei' */ 0x72746569,
     bmdSwitcherStreamRTMPErrorUnknown                            = /* 'rteu' */ 0x72746575
 } BMDSwitcherStreamRTMPError;
+
+/* Enum BMDSwitcherVideoCodec - Used in IBMDSwitcherStreamRTMP */
+
+typedef [v1_enum] enum _BMDSwitcherVideoCodec {
+    BMDSwitcherVideoCodecH264                                    = /* 'vch4' */ 0x76636834,
+    BMDSwitcherVideoCodecH265                                    = /* 'vch5' */ 0x76636835
+} BMDSwitcherVideoCodec;
+
+/* Enum BMDSwitcherStreamDownConvertMode - Used in IBMDSwitcherStreamRTMP */
+
+typedef [v1_enum] enum _BMDSwitcherStreamDownConvertMode {
+    bmdSwitcherStreamDownConvertModeNone                         = /* 'sdcn' */ 0x7364636E,
+    bmdSwitcherStreamDownConvertModeHD1080                       = /* 'sdch' */ 0x73646368
+} BMDSwitcherStreamDownConvertMode;
 
 /* Enum BMDSwitcherCameraControlEventType - Used in IBMDSwitcherCameraControlCallback */
 
@@ -1200,11 +1353,66 @@ typedef [v1_enum] enum _BMDSwitcherSerialPortFunction {
     bmdSwitcherSerialPortFunctionGvg100                          = /* 'spfg' */ 0x73706667
 } BMDSwitcherSerialPortFunction;
 
+/* Enum BMDSwitcherSerialPortBaudRate - Used in IBMDSwitcherSerialPort */
+
+typedef [v1_enum] enum _BMDSwitcherSerialPortBaudRate {
+    bmdSwitcherSerialPortBaudRate9600                            = 9600,
+    bmdSwitcherSerialPortBaudRate38400                           = 38400
+} BMDSwitcherSerialPortBaudRate;
+
 /* Enum BMDSwitcherSerialPortEventType - Used in IBMDSwitcherSerialPortCallback */
 
 typedef [v1_enum] enum _BMDSwitcherSerialPortEventType {
-    bmdSwitcherSerialPortEventTypeFunctionChanged                = /* 'spfc' */ 0x73706663
+    bmdSwitcherSerialPortEventTypeFunctionChanged                = /* 'spfc' */ 0x73706663,
+    bmdSwitcherSerialPortEventTypeBaudRateChanged                = /* 'spbC' */ 0x73706243
 } BMDSwitcherSerialPortEventType;
+
+/* Enum BMDSwitcherViscaEventType - Used in IBMDSwitcherVisca */
+
+typedef [v1_enum] enum _BMDSwitcherViscaEventType {
+    bmdSwitcherViscaEventTypeDeviceAdded                         = /* 'vscA' */ 0x76736341,
+    bmdSwitcherViscaEventTypeDeviceRemoved                       = /* 'vscR' */ 0x76736352,
+    bmdSwitcherViscaEventTypeIPPingResponse                      = /* 'vscP' */ 0x76736350
+} BMDSwitcherViscaEventType;
+
+/* Enum BMDSwitcherViscaDeviceId - Used in IBMDSwitcherVisca, IBMDSwitcherViscaDevice and IBMDSwitcherInput */
+
+typedef [v1_enum] enum _BMDSwitcherViscaDeviceId {
+    bmdSwitcherViscaDeviceIdNone                                 = 0xFFFFFFFF
+} BMDSwitcherViscaDeviceId;
+
+/* Enum BMDSwitcherViscaDeviceConnectionType - Used in IBMDSwitcherViscaDevice */
+
+typedef [v1_enum] enum _BMDSwitcherViscaDeviceConnectionType {
+    bmdSwitcherViscaDeviceConnectionTypeIP                       = /* 'vsci' */ 0x76736369,
+    bmdSwitcherViscaDeviceConnectionTypeSerial                   = /* 'vscs' */ 0x76736373
+} BMDSwitcherViscaDeviceConnectionType;
+
+/* Enum BMDSwitcherViscaDeviceState - Used in IBMDSwitcherViscaDevice */
+
+typedef [v1_enum] enum _BMDSwitcherViscaDeviceState {
+    bmdSwitcherViscaDeviceStateDisconnected                      = /* 'vssa' */ 0x76737361,
+    bmdSwitcherViscaDeviceStateConnecting                        = /* 'vssu' */ 0x76737375,
+    bmdSwitcherViscaDeviceStateConnected                         = /* 'vssd' */ 0x76737364
+} BMDSwitcherViscaDeviceState;
+
+/* Enum BMDSwitcherViscaDeviceEventType - Used in IBMDSwitcherViscaDeviceCallback */
+
+typedef [v1_enum] enum _BMDSwitcherViscaDeviceEventType {
+    bmdSwitcherViscaDeviceEventTypeStateChanged                  = /* 'vdec' */ 0x76646563,
+    bmdSwitcherViscaDeviceEventTypeNameChanged                   = /* 'vden' */ 0x7664656E,
+    bmdSwitcherViscaDeviceEventTypeEnabledChanged                = /* 'vdee' */ 0x76646565,
+    bmdSwitcherViscaDeviceEventTypeURLChanged                    = /* 'vduc' */ 0x76647563
+} BMDSwitcherViscaDeviceEventType;
+
+/* Enum BMDSwitcherViscaPingResult - Used in IBMDSwitcherViscaCallback */
+
+typedef [v1_enum] enum _BMDSwitcherViscaPingResult {
+    bmdSwitcherViscaPingResultSuccess                            = /* 'vprs' */ 0x76707273,
+    bmdSwitcherViscaPingResultTimeout                            = /* 'vprt' */ 0x76707274,
+    bmdSwitcherViscaPingResultUnreachable                        = /* 'vpru' */ 0x76707275,
+    bmdSwitcherViscaPingResultAddressConflict                    = /* 'vprc' */ 0x76707263
+} BMDSwitcherViscaPingResult;
 
 /* Enum BMDSwitcherHyperDeckClipEventType - Used in IBMDSwitcherHyperDeckClipCallback */
 
@@ -1245,7 +1453,9 @@ typedef [v1_enum] enum _BMDSwitcherHyperDeckEventType {
     bmdSwitcherHyperDeckEventTypeSingleClipPlaybackChanged       = /* 'emgC' */ 0x656D6743,
     bmdSwitcherHyperDeckEventTypeAutoRollOnTakeChanged           = /* 'emAC' */ 0x656D4143,
     bmdSwitcherHyperDeckEventTypeAutoRollOnTakeFrameDelayChanged = /* 'emDC' */ 0x656D4443,
-    bmdSwitcherHyperDeckEventTypeNetworkAddressChanged           = /* 'emnC' */ 0x656D6E43
+    bmdSwitcherHyperDeckEventTypeNetworkAddressChanged           = /* 'emnC' */ 0x656D6E43,
+    bmdSwitcherHyperDeckEventTypeModelChanged                    = /* 'embC' */ 0x656D6243,
+    bmdSwitcherHyperDeckEventTypeStorageMediaInfoChanged         = /* 'emeC' */ 0x656D6543
 } BMDSwitcherHyperDeckEventType;
 
 /* Enum BMDSwitcherHyperDeckConnectionStatus - HyperDeck Connection State */
@@ -1369,7 +1579,10 @@ typedef [v1_enum] enum _BMDSwitcherAudioInternalPortType {
     bmdSwitcherAudioInternalPortTypeMonitor                      = /* 'aimo' */ 0x61696D6F,
     bmdSwitcherAudioInternalPortTypeMadi                         = /* 'aimd' */ 0x61696D64,
     bmdSwitcherAudioInternalPortTypeAuxOut                       = /* 'aiao' */ 0x6169616F,
-    bmdSwitcherAudioInternalPortTypeAudioAuxOut                  = /* 'aiaa' */ 0x61696161
+    bmdSwitcherAudioInternalPortTypeAudioAuxOut                  = /* 'aiaa' */ 0x61696161,
+    bmdSwitcherAudioInternalPortTypeReturnStreaming              = /* 'airs' */ 0x61697273,
+    bmdSwitcherAudioInternalPortTypeMixMinus                     = /* 'aimm' */ 0x61696D6D,
+    bmdSwitcherAudioInternalPortTypeUSB                          = /* 'aiub' */ 0x61697562
 } BMDSwitcherAudioInternalPortType;
 
 /* Enum BMDSwitcherAudioRoutingSourceEventType - Used in IBMDSwitcherAudioRoutingSourceCallback */
@@ -1386,6 +1599,35 @@ typedef [v1_enum] enum _BMDSwitcherAudioRoutingOutputEventType {
     bmdSwitcherAudioRoutingOutputEventTypeNameDefaultChanged     = /* 'AROD' */ 0x41524F44,
     bmdSwitcherAudioRoutingOutputEventTypeSourceChanged          = /* 'AROS' */ 0x41524F53
 } BMDSwitcherAudioRoutingOutputEventType;
+
+/* Enum BMDSwitcherFairlightAudioLoudnessScaleRange - Used in IBMDSwitcherFairlightAudioLoudnessMeters */
+
+typedef [v1_enum] enum _BMDSwitcherFairlightAudioLoudnessScaleRange {
+    bmdSwitcherFairlightAudioLoudnessScaleRangeEBU9              = /* 'ebu9' */ 0x65627539,
+    bmdSwitcherFairlightAudioLoudnessScaleRangeEBU18             = /* 'eb18' */ 0x65623138
+} BMDSwitcherFairlightAudioLoudnessScaleRange;
+
+/* Enum BMDSwitcherFairlightAudioLoudnessMetersEventType - Used in IBMDSwitcherFairlightAudioLoudnessMetersCallback */
+
+typedef [v1_enum] enum _BMDSwitcherFairlightAudioLoudnessMetersEventType {
+    bmdSwitcherFairlightAudioLoudnessMetersEventTypeStandardIndexChanged = /* 'stdC' */ 0x73746443,
+    bmdSwitcherFairlightAudioLoudnessMetersEventTypeScaleRangeChanged = /* 'ranC' */ 0x72616E43,
+    bmdSwitcherFairlightAudioLoudnessMetersEventTypeAbsoluteChanged = /* 'absC' */ 0x61627343,
+    bmdSwitcherFairlightAudioLoudnessMetersEventTypeTargetChanged = /* 'tarC' */ 0x74617243
+} BMDSwitcherFairlightAudioLoudnessMetersEventType;
+
+/* Enum BMDSwitcherUSBPortEventType - Used in IBMDSwitcherUSBPortCallback */
+
+typedef [v1_enum] enum _BMDSwitcherUSBPortEventType {
+    bmdSwitcherUSBPortEventTypeFunctionChanged                   = /* 'upfc' */ 0x75706663
+} BMDSwitcherUSBPortEventType;
+
+/* Enum BMDSwitcherUSBPortFunction - Used in IBMDSwitcherUSBPort */
+
+typedef [v1_enum] enum _BMDSwitcherUSBPortFunction {
+    bmdSwitcherUSBPortFunctionWebcam                             = /* 'wbcm' */ 0x7762636D,
+    bmdSwitcherUSBPortFunctionUSBAudio                           = /* 'usba' */ 0x75736261
+} BMDSwitcherUSBPortFunction;
 
 // Forward Declarations
 
@@ -1463,16 +1705,22 @@ interface IBMDSwitcherTransitionStingerParametersCallback;
 interface IBMDSwitcherTransitionStingerParameters;
 interface IBMDSwitcherTransitionParametersCallback;
 interface IBMDSwitcherTransitionParameters;
+interface IBMDSwitcherMixEffectBlockShadowCallback;
+interface IBMDSwitcherMixEffectBlockShadow;
 interface IBMDSwitcherMixEffectBlockCallback;
 interface IBMDSwitcherMixEffectBlock;
 interface IBMDSwitcherInputCallback;
 interface IBMDSwitcherInput;
 interface IBMDSwitcherInputColorCallback;
 interface IBMDSwitcherInputColor;
+interface IBMDSwitcherInputAuxShadowCallback;
+interface IBMDSwitcherInputAuxShadow;
 interface IBMDSwitcherInputAuxCallback;
 interface IBMDSwitcherInputAux;
 interface IBMDSwitcherSuperSourceBoxCallback;
 interface IBMDSwitcherSuperSourceBox;
+interface IBMDSwitcherSuperSourceBoxBorderCallback;
+interface IBMDSwitcherSuperSourceBoxBorder;
 interface IBMDSwitcherSuperSourceBorderCallback;
 interface IBMDSwitcherSuperSourceBorder;
 interface IBMDSwitcherInputSuperSourceCallback;
@@ -1486,12 +1734,15 @@ interface IBMDSwitcherSuperSourceBoxIterator;
 interface IBMDSwitcherMixEffectBlockIterator;
 interface IBMDSwitcherDownstreamKeyIterator;
 interface IBMDSwitcherKeyIterator;
+interface IBMDSwitcherMixEffectBlockShadowIterator;
+interface IBMDSwitcherInputAuxShadowIterator;
 interface IBMDSwitcherMediaPlayerIterator;
 interface IBMDSwitcherMultiViewIterator;
 interface IBMDSwitcherAudioMonitorOutputIterator;
 interface IBMDSwitcherAudioHeadphoneOutputIterator;
 interface IBMDSwitcherAudioInputIterator;
 interface IBMDSwitcherSerialPortIterator;
+interface IBMDSwitcherUSBPortIterator;
 interface IBMDSwitcherHyperDeckIterator;
 interface IBMDSwitcherMixMinusOutputIterator;
 interface IBMDSwitcherTalkbackIterator;
@@ -1517,6 +1768,9 @@ interface IBMDSwitcherRecordAV;
 interface IBMDSwitcherRecordAVCallback;
 interface IBMDSwitcherStreamRTMP;
 interface IBMDSwitcherStreamRTMPCallback;
+interface IBMDSwitcherCloudStreamDestination;
+interface IBMDSwitcherCloudStreamDestinationCallback;
+interface IBMDSwitcherCloudStreamDestinationIterator;
 interface IBMDSwitcherRemoteSourceConfiguration;
 interface IBMDSwitcherRemoteSourceConfigurationCallback;
 interface IBMDSwitcherRemoteSource;
@@ -1524,6 +1778,8 @@ interface IBMDSwitcherRemoteSourceCallback;
 interface IBMDSwitcherRemoteSourceIterator;
 interface IBMDSwitcherRemoteSourceExternal;
 interface IBMDSwitcherRemoteSourceExternalCallback;
+interface IBMDSwitcherRemoteSourceCloud;
+interface IBMDSwitcherRemoteSourceCloudCallback;
 interface IBMDSwitcherCameraControlParameterIterator;
 interface IBMDSwitcherCameraControlCallback;
 interface IBMDSwitcherCameraControl;
@@ -1535,9 +1791,16 @@ interface IBMDSwitcherMacroControlCallback;
 interface IBMDSwitcherMacroControl;
 interface IBMDSwitcherSerialPortCallback;
 interface IBMDSwitcherSerialPort;
+interface IBMDSwitcherUSBPortCallback;
+interface IBMDSwitcherUSBPort;
 interface IBMDSwitcherHyperDeckClipCallback;
 interface IBMDSwitcherHyperDeckClip;
 interface IBMDSwitcherHyperDeckClipIterator;
+interface IBMDSwitcherVisca;
+interface IBMDSwitcherViscaCallback;
+interface IBMDSwitcherViscaDevice;
+interface IBMDSwitcherViscaDeviceCallback;
+interface IBMDSwitcherViscaDeviceIterator;
 interface IBMDSwitcherHyperDeckCallback;
 interface IBMDSwitcherHyperDeck;
 interface IBMDSwitcherMixMinusOutput;
@@ -1554,6 +1817,8 @@ interface IBMDSwitcherAudioRoutingOutput;
 interface IBMDSwitcherAudioRoutingOutputIterator;
 interface IBMDSwitcherIdentityInformationCallback;
 interface IBMDSwitcherIdentityInformation;
+interface IBMDSwitcherFairlightAudioLoudnessMeters;
+interface IBMDSwitcherFairlightAudioLoudnessMetersCallback;
 
 /* Interface IBMDSwitcherAudioMonitorOutputCallback - Audio Monitor Output Object Callback */
 
@@ -2025,7 +2290,7 @@ interface IBMDSwitcherIdentityInformation;
 
 [
     object,
-    uuid(7103C039-96F5-46C0-B2AF-A7FFFFFBB4F2),
+    uuid(46FF85E1-74B5-4B3F-928E-19DECF7A96DE),
     helpstring("Fairlight Analog Audio Input Object")
 ] interface IBMDSwitcherFairlightAnalogAudioInput : IUnknown
 {
@@ -2035,6 +2300,9 @@ interface IBMDSwitcherIdentityInformation;
     HRESULT GetSupportedMicPowerModes ([out] BMDSwitcherFairlightAudioAnalogInputMicPowerMode* powerModes);
     HRESULT GetMicPowerMode ([out] BMDSwitcherFairlightAudioAnalogInputMicPowerMode* powerMode);
     HRESULT SetMicPowerMode ([in] BMDSwitcherFairlightAudioAnalogInputMicPowerMode powerMode);
+    HRESULT DoesSupportAnalogMicPad ([out] BOOL* hasAnalogMicPad);
+    HRESULT GetAnalogMicPadEnabled ([out] BOOL* enabled);
+    HRESULT SetAnalogMicPadEnabled ([in] BOOL enabled);
     HRESULT AddCallback ([in] IBMDSwitcherFairlightAnalogAudioInputCallback* callback);
     HRESULT RemoveCallback ([in] IBMDSwitcherFairlightAnalogAudioInputCallback* callback);
 };
@@ -2925,6 +3193,36 @@ interface IBMDSwitcherIdentityInformation;
     HRESULT RemoveCallback ([in] IBMDSwitcherTransitionParametersCallback* callback);
 };
 
+/* Interface IBMDSwitcherMixEffectBlockShadowCallback - Mix Effect Block Shadow Notification Callback */
+
+[
+    object,
+    uuid(0A8E6042-10E6-46A8-979A-3B52DDB06AA5),
+    helpstring("Mix Effect Block Shadow Notification Callback")
+] interface IBMDSwitcherMixEffectBlockShadowCallback : IUnknown
+{
+    HRESULT Notify ([in] BMDSwitcherMixEffectBlockShadowEventType eventType);
+};
+
+/* Interface IBMDSwitcherMixEffectBlockShadow - Mix Effect Block Shadow */
+
+[
+    object,
+    uuid(9D864712-26BD-421A-A19E-8384CC0528A9),
+    helpstring("Mix Effect Block Shadow")
+] interface IBMDSwitcherMixEffectBlockShadow : IUnknown
+{
+    HRESULT GetShadowedMixEffectBlockIndex ([out] unsigned int* meBlockIndex);
+    HRESULT SetEnabled ([in] BOOL enabled);
+    HRESULT GetEnabled ([out] BOOL* enabled);
+    HRESULT SetSubstitution ([in] BMDSwitcherInputId source, [in] BMDSwitcherInputId substitute);
+    HRESULT GetSubstitution ([in] BMDSwitcherInputId source, [out] BMDSwitcherInputId* substitute);
+    HRESULT SetSubstitutions ([in] unsigned int count, [in] const BMDSourceSubstitution* substitutes);
+    HRESULT GetSubstitutions ([in, out] unsigned int* count, [out] BMDSourceSubstitution* substitutes);
+    HRESULT AddCallback ([in] IBMDSwitcherMixEffectBlockShadowCallback* callback);
+    HRESULT RemoveCallback ([in] IBMDSwitcherMixEffectBlockShadowCallback* callback);
+};
+
 /* Interface IBMDSwitcherMixEffectBlockCallback - Mix Effect Block Notification Callback */
 
 [
@@ -2940,7 +3238,7 @@ interface IBMDSwitcherIdentityInformation;
 
 [
     object,
-    uuid(6604B7AD-A814-46B2-8C69-C1C38815419A),
+    uuid(E7DDAB9C-610F-4EFB-AA7C-E35D2C48B730),
     helpstring("Mix Effect Block")
 ] interface IBMDSwitcherMixEffectBlock : IUnknown
 {
@@ -2966,6 +3264,11 @@ interface IBMDSwitcherIdentityInformation;
     HRESULT GetInFadeToBlack ([out] BOOL* value);
     HRESULT GetFadeToBlackInTransition ([out] BOOL* value);
     HRESULT GetInputAvailabilityMask ([out] BMDSwitcherInputAvailability* value);
+    HRESULT SetTallyConfig ([in] BMDSwitcherMixEffectBlockTallyEnabledFlags config);
+    HRESULT GetTallyConfig ([out] BMDSwitcherMixEffectBlockTallyEnabledFlags* config);
+    HRESULT GetArmState ([out] BMDSwitcherArmState* armState);
+    HRESULT SetArmState ([in] BMDSwitcherArmState armState);
+    HRESULT DoesSupportMEArm ([out] BOOL* supportsArm);
     HRESULT CreateIterator ([in] REFIID iid, [out] LPVOID* ppv);
     HRESULT AddCallback ([in] IBMDSwitcherMixEffectBlockCallback* callback);
     HRESULT RemoveCallback ([in] IBMDSwitcherMixEffectBlockCallback* callback);
@@ -2986,7 +3289,7 @@ interface IBMDSwitcherIdentityInformation;
 
 [
     object,
-    uuid(E2B5A31D-95A9-421E-A805-F73ACDC1364A),
+    uuid(78B814D6-E98D-47B0-8B9A-0429DF56E462),
     helpstring("Switcher Input Object")
 ] interface IBMDSwitcherInput : IUnknown
 {
@@ -2996,7 +3299,7 @@ interface IBMDSwitcherIdentityInformation;
     HRESULT GetShortName ([out] BSTR* name);
     HRESULT SetLongName ([in] BSTR name);
     HRESULT GetLongName ([out] BSTR* name);
-    HRESULT AreNamesDefault ([in] BOOL* isDefault);
+    HRESULT AreNamesDefault ([out] BOOL* isDefault);
     HRESULT ResetNames (void);
     HRESULT IsProgramTallied ([out] BOOL* isTallied);
     HRESULT IsPreviewTallied ([out] BOOL* isTallied);
@@ -3006,6 +3309,8 @@ interface IBMDSwitcherIdentityInformation;
     HRESULT SetCameraModel ([in] unsigned int cameraId);
     HRESULT GetCameraModel ([out] unsigned int* cameraId);
     HRESULT DoesSupportCameraModel ([out] BOOL* doesSupportCameraModel);
+    HRESULT SetViscaDeviceId ([in] BMDSwitcherViscaDeviceId viscaDeviceId);
+    HRESULT GetViscaDeviceId ([out] BMDSwitcherViscaDeviceId* viscaDeviceId);
     HRESULT GetInputId ([out] BMDSwitcherInputId* inputId);
     HRESULT AddCallback ([in] IBMDSwitcherInputCallback* callback);
     HRESULT RemoveCallback ([in] IBMDSwitcherInputCallback* callback);
@@ -3040,6 +3345,36 @@ interface IBMDSwitcherIdentityInformation;
     HRESULT RemoveCallback ([in] IBMDSwitcherInputColorCallback* callback);
 };
 
+/* Interface IBMDSwitcherInputAuxShadowCallback - Aux Input Shadow Notification Callback */
+
+[
+    object,
+    uuid(957BDDFF-179A-4DAD-B13A-49ADE406B204),
+    helpstring("Aux Input Shadow Notification Callback")
+] interface IBMDSwitcherInputAuxShadowCallback : IUnknown
+{
+    HRESULT Notify ([in] BMDSwitcherInputAuxShadowEventType eventType);
+};
+
+/* Interface IBMDSwitcherInputAuxShadow - Aux Input Shadow Object */
+
+[
+    object,
+    uuid(D91345F7-0CB6-42EC-B81A-A82639C30151),
+    helpstring("Aux Input Shadow Object")
+] interface IBMDSwitcherInputAuxShadow : IUnknown
+{
+    HRESULT GetShadowedMixEffectBlockIndex ([out] unsigned int* meBlockIndex);
+    HRESULT SetEnabled ([in] BOOL enabled);
+    HRESULT GetEnabled ([out] BOOL* enabled);
+    HRESULT SetSubstitution ([in] BMDSwitcherInputId source, [in] BMDSwitcherInputId substitute);
+    HRESULT GetSubstitution ([in] BMDSwitcherInputId source, [out] BMDSwitcherInputId* substitute);
+    HRESULT SetSubstitutions ([in] unsigned int count, [in] const BMDSourceSubstitution* substitutes);
+    HRESULT GetSubstitutions ([in, out] unsigned int* count, [out] BMDSourceSubstitution* substitutes);
+    HRESULT AddCallback ([in] IBMDSwitcherInputAuxShadowCallback* callback);
+    HRESULT RemoveCallback ([in] IBMDSwitcherInputAuxShadowCallback* callback);
+};
+
 /* Interface IBMDSwitcherInputAuxCallback - Aux Input Object Callback */
 
 [
@@ -3055,13 +3390,14 @@ interface IBMDSwitcherIdentityInformation;
 
 [
     object,
-    uuid(52C745A8-89B1-449A-A149-C43F5108DAE7),
+    uuid(7B8C4F2C-EB8C-4F8B-803C-D24007265E32),
     helpstring("Aux Input Object")
 ] interface IBMDSwitcherInputAux : IUnknown
 {
     HRESULT GetInputSource ([out] BMDSwitcherInputId* input);
     HRESULT SetInputSource ([in] BMDSwitcherInputId input);
     HRESULT GetInputAvailabilityMask ([out] BMDSwitcherInputAvailability* availabilityMask);
+    HRESULT CreateIterator ([in] REFIID iid, [out] LPVOID* ppv);
     HRESULT AddCallback ([in] IBMDSwitcherInputAuxCallback* callback);
     HRESULT RemoveCallback ([in] IBMDSwitcherInputAuxCallback* callback);
 };
@@ -3109,6 +3445,49 @@ interface IBMDSwitcherIdentityInformation;
     HRESULT GetInputAvailabilityMask ([out] BMDSwitcherInputAvailability* mask);
     HRESULT AddCallback ([in] IBMDSwitcherSuperSourceBoxCallback* callback);
     HRESULT RemoveCallback ([in] IBMDSwitcherSuperSourceBoxCallback* callback);
+};
+
+/* Interface IBMDSwitcherSuperSourceBoxBorderCallback - SuperSource BoxBorder Object Callback */
+
+[
+    object,
+    uuid(9d33c944-d641-11ee-b853-c30c8796a4d1),
+    helpstring("SuperSource BoxBorder Object Callback")
+] interface IBMDSwitcherSuperSourceBoxBorderCallback : IUnknown
+{
+    HRESULT Notify ([in] BMDSwitcherSuperSourceBoxBorderEventType eventType);
+};
+
+/* Interface IBMDSwitcherSuperSourceBoxBorder - SuperSource BoxBorder Object */
+
+[
+    object,
+    uuid(5a920e76-d5a0-11ee-99f7-d78da0928f56),
+    helpstring("SuperSource BoxBorder Object")
+] interface IBMDSwitcherSuperSourceBoxBorder : IUnknown
+{
+    HRESULT GetBorderEnabled ([out] BOOL* enabled);
+    HRESULT SetBorderEnabled ([in] BOOL enabled);
+    HRESULT GetBorderWidthOutHorizontal ([out] double* WidthOutHorizontal);
+    HRESULT SetBorderWidthOutHorizontal ([in] double WidthOutHorizontal);
+    HRESULT GetBorderWidthOutVertical ([out] double* WidthOutVertical);
+    HRESULT SetBorderWidthOutVertical ([in] double WidthOutVertical);
+    HRESULT GetBorderWidthInLeft ([out] double* WidthInLeft);
+    HRESULT SetBorderWidthInLeft ([in] double WidthInLeft);
+    HRESULT GetBorderWidthInRight ([out] double* WidthInRight);
+    HRESULT SetBorderWidthInRight ([in] double WidthInRight);
+    HRESULT GetBorderWidthInTop ([out] double* WidthInTop);
+    HRESULT SetBorderWidthInTop ([in] double WidthInTop);
+    HRESULT GetBorderWidthInBottom ([out] double* WidthInBottom);
+    HRESULT SetBorderWidthInBottom ([in] double WidthInBottom);
+    HRESULT GetBorderHue ([out] double* hue /* [0, 360) */);
+    HRESULT SetBorderHue ([in] double hue /* [0, 360) */);
+    HRESULT GetBorderSaturation ([out] double* sat);
+    HRESULT SetBorderSaturation ([in] double sat);
+    HRESULT GetBorderLuma ([out] double* luma);
+    HRESULT SetBorderLuma ([in] double luma);
+    HRESULT AddCallback ([in] IBMDSwitcherSuperSourceBoxBorderCallback* callback);
+    HRESULT RemoveCallback ([in] IBMDSwitcherSuperSourceBoxBorderCallback* callback);
 };
 
 /* Interface IBMDSwitcherSuperSourceBorderCallback - SuperSource Border Object Callback */
@@ -3216,7 +3595,7 @@ interface IBMDSwitcherIdentityInformation;
 
 [
     object,
-    uuid(38EC859F-5EC6-4EDE-BDF5-1AAC9E63B1EB),
+    uuid(72F8C5DA-7690-4FCA-885A-0CA3659495F4),
     helpstring("MultiView Object")
 ] interface IBMDSwitcherMultiView : IUnknown
 {
@@ -3240,9 +3619,20 @@ interface IBMDSwitcherIdentityInformation;
     HRESULT CurrentInputSupportsSafeArea ([in] unsigned int window, [out] BOOL* supportsSafeArea);
     HRESULT GetSafeAreaEnabled ([in] unsigned int window, [out] BOOL* enabled);
     HRESULT SetSafeAreaEnabled ([in] unsigned int window, [in] BOOL enabled);
+    HRESULT GetSupportedSafeAreaTypes ([out] unsigned int* supportedSafeAreaTypeFlags);
+    HRESULT GetSafeAreaType ([in] unsigned int window, [out] BMDSwitcherMultiViewSafeAreaType* type);
+    HRESULT SetSafeAreaType ([in] unsigned int window, [in] BMDSwitcherMultiViewSafeAreaType type);
     HRESULT SupportsProgramPreviewSwap ([out] BOOL* supportsProgramPreviewSwap);
     HRESULT GetProgramPreviewSwapped ([out] BOOL* swapped);
     HRESULT SetProgramPreviewSwapped ([in] BOOL swapped);
+    HRESULT CanChangeOverlayProperties ([out] BOOL* canChangeOverlay);
+    HRESULT CurrentInputSupportsLabelOverlay ([in] unsigned int window, [out] BOOL* supportsLabelOverlay);
+    HRESULT GetLabelVisible ([in] unsigned int window, [out] BOOL* visible);
+    HRESULT SetLabelVisible ([in] unsigned int window, [in] BOOL visible);
+    HRESULT GetBorderVisible ([in] unsigned int window, [out] BOOL* visible);
+    HRESULT SetBorderVisible ([in] unsigned int window, [in] BOOL visible);
+    HRESULT GetBorderColor ([out] double* red, [out] double* green, [out] double* blue, [out] double* alpha);
+    HRESULT SetBorderColor ([in] double red, [in] double green, [in] double blue, [in] double alpha);
     HRESULT AddCallback ([in] IBMDSwitcherMultiViewCallback* callback);
     HRESULT RemoveCallback ([in] IBMDSwitcherMultiViewCallback* callback);
 };
@@ -3311,7 +3701,7 @@ interface IBMDSwitcherIdentityInformation;
 
 [
     object,
-    uuid(5EA5F512-4E54-4595-9853-BA1FCA71CDAF),
+    uuid(759CFA56-DE34-43C6-8E85-A8B4108A7E80),
     helpstring("Input Iterator")
 ] interface IBMDSwitcherInputIterator : IUnknown
 {
@@ -3334,7 +3724,7 @@ interface IBMDSwitcherIdentityInformation;
 
 [
     object,
-    uuid(EA8D1E06-4A59-47EF-AF68-C7F074A35FE9),
+    uuid(09AEA418-EADF-4C89-AA1E-AEE39FB51CC7),
     helpstring("Mix Effect Block Iterator")
 ] interface IBMDSwitcherMixEffectBlockIterator : IUnknown
 {
@@ -3363,6 +3753,28 @@ interface IBMDSwitcherIdentityInformation;
     HRESULT Next ([out] IBMDSwitcherKey** key);
 };
 
+/* Interface IBMDSwitcherMixEffectBlockShadowIterator - Mix Effect Block Shadow Iterator */
+
+[
+    object,
+    uuid(4B93F21A-1D79-4D11-917C-65F5AA0BCB86),
+    helpstring("Mix Effect Block Shadow Iterator")
+] interface IBMDSwitcherMixEffectBlockShadowIterator : IUnknown
+{
+    HRESULT Next ([out] IBMDSwitcherMixEffectBlockShadow** mixEffectBlockShadow);
+};
+
+/* Interface IBMDSwitcherInputAuxShadowIterator - Input Aux Shadow Iterator */
+
+[
+    object,
+    uuid(965E8834-BC22-4808-8061-8E4F17B18002),
+    helpstring("Input Aux Shadow Iterator")
+] interface IBMDSwitcherInputAuxShadowIterator : IUnknown
+{
+    HRESULT Next ([out] IBMDSwitcherInputAuxShadow** inputAuxShadow);
+};
+
 /* Interface IBMDSwitcherMediaPlayerIterator - Media Player Iterator */
 
 [
@@ -3378,7 +3790,7 @@ interface IBMDSwitcherIdentityInformation;
 
 [
     object,
-    uuid(B731477F-A85D-4003-9A89-9606309F3D34),
+    uuid(4501543C-E0FF-46F2-AC34-883E0796EB1D),
     helpstring("MultiView Iterator")
 ] interface IBMDSwitcherMultiViewIterator : IUnknown
 {
@@ -3423,18 +3835,29 @@ interface IBMDSwitcherIdentityInformation;
 
 [
     object,
-    uuid(E3F0E3CE-5A1A-4D60-94A4-D3DBB2514763),
+    uuid(C403C7FB-9942-443D-A138-22C461408A0A),
     helpstring("Serial Port Iterator")
 ] interface IBMDSwitcherSerialPortIterator : IUnknown
 {
     HRESULT Next ([out] IBMDSwitcherSerialPort** serialPort);
 };
 
+/* Interface IBMDSwitcherUSBPortIterator - USB Port Iterator */
+
+[
+    object,
+    uuid(590B5202-7EE6-4A10-B62A-73956F201E4E),
+    helpstring("USB Port Iterator")
+] interface IBMDSwitcherUSBPortIterator : IUnknown
+{
+    HRESULT Next ([out] IBMDSwitcherUSBPort** USBPort);
+};
+
 /* Interface IBMDSwitcherHyperDeckIterator - HyperDeck Iterator */
 
 [
     object,
-    uuid(35879F23-168D-4AF2-80B0-6D72838E17F9),
+    uuid(D21B6DA6-579B-4630-9213-6D59925971C8),
     helpstring("HyperDeck Iterator")
 ] interface IBMDSwitcherHyperDeckIterator : IUnknown
 {
@@ -3480,7 +3903,7 @@ interface IBMDSwitcherIdentityInformation;
 
 [
     object,
-    uuid(1EE9AE7F-8B15-4952-B2C2-BED98D553D09),
+    uuid(01F7477F-8F75-4812-9288-697DC41143A3),
     helpstring("Switcher Object")
 ] interface IBMDSwitcher : IUnknown
 {
@@ -3499,6 +3922,9 @@ interface IBMDSwitcherIdentityInformation;
     HRESULT DoesSupportMultiViewVideoMode ([in] BMDSwitcherVideoMode coreVideoMode, [in] BMDSwitcherVideoMode multiviewVideoMode, [out] BOOL* supported);
     HRESULT Get3GSDIOutputLevel ([out] BMDSwitcher3GSDIOutputLevel* outputLevel);
     HRESULT Set3GSDIOutputLevel ([in] BMDSwitcher3GSDIOutputLevel outputLevel);
+    HRESULT DoesSupportColorimetrySetting ([out] BOOL* supported);
+    HRESULT GetColorimetryMode ([out] BMDSwitcherColorimetryMode* colorimetry);
+    HRESULT SetColorimetryMode ([in] BMDSwitcherColorimetryMode colorimetry);
     HRESULT GetPowerStatus ([out] BMDSwitcherPowerStatus* powerStatus);
     HRESULT GetTimeCode ([out] unsigned char* hours, [out] unsigned char* minutes, [out] unsigned char* seconds, [out] unsigned char* frames, [out] BOOL* dropFrame);
     HRESULT SetTimeCode ([in] unsigned char hours, [in] unsigned char minutes, [in] unsigned char seconds, [in] unsigned char frames);
@@ -3507,6 +3933,9 @@ interface IBMDSwitcherIdentityInformation;
     HRESULT GetTimeCodeExternal ([out] BOOL* timeCodeExternal);
     HRESULT GetTimeCodeMode ([out] BMDSwitcherTimeCodeMode* timeCodeMode);
     HRESULT SetTimeCodeMode ([in] BMDSwitcherTimeCodeMode timeCodeMode);
+    HRESULT DoesSupportTimecodeSdiOutputEnabledSetting ([out] BOOL* supported);
+    HRESULT GetTimecodeSdiOutputEnabled ([out] BOOL* enabled);
+    HRESULT SetTimecodeSdiOutputEnabled ([in] BOOL enabled);
     HRESULT GetAreOutputsConfigurable ([out] BOOL* configurable);
     HRESULT GetSuperSourceCascade ([out] BOOL* cascade);
     HRESULT SetSuperSourceCascade ([in] BOOL cascade);
@@ -3516,6 +3945,16 @@ interface IBMDSwitcherIdentityInformation;
     HRESULT GetAutoVideoMode ([out] BOOL* enabled);
     HRESULT GetAutoVideoModeDetected ([out] BOOL* detected);
     HRESULT SetAutoVideoMode ([in] BOOL enabled);
+    HRESULT DoesSupportFadeToBlackEnabledSetting ([out] BOOL* supported);
+    HRESULT GetFadeToBlackEnabled ([out] BOOL* enabled);
+    HRESULT SetFadeToBlackEnabled ([in] BOOL enabled);
+    HRESULT DoesSupportDskTallyOverride ([out] BOOL* supported);
+    HRESULT GetDskTallyOverrideEnabled ([out] BOOL* enabled);
+    HRESULT SetDskTallyOverrideEnabled ([in] BOOL enabled);
+    HRESULT DoesSupportTallyConfig ([out] BOOL* supported);
+    HRESULT DoesSupportExternalAudioControl ([out] BOOL* supported);
+    HRESULT GetExternalAudioControlActive ([out] BOOL* active);
+    HRESULT SetExternalAudioControlActive ([in] BOOL active);
     HRESULT CreateIterator ([in] REFIID iid, [out] LPVOID* ppv);
     HRESULT AddCallback ([in] IBMDSwitcherCallback* callback);
     HRESULT RemoveCallback ([in] IBMDSwitcherCallback* callback);
@@ -3525,7 +3964,7 @@ interface IBMDSwitcherIdentityInformation;
 
 [
     object,
-    uuid(1A031A26-3E3B-49D5-BB16-0FD78E22BCE4),
+    uuid(28449053-AC7A-49EB-ACD2-D1E0C57DC627),
     helpstring("Used to discover and connect to switchers")
 ] interface IBMDSwitcherDiscovery : IUnknown
 {
@@ -3726,7 +4165,7 @@ interface IBMDSwitcherIdentityInformation;
 
 [
     object,
-    uuid(777B5A46-83EF-4615-9722-146C79436927),
+    uuid(5146441D-AAE0-47D5-9B83-64F2147E18E6),
     helpstring("RecordDisk Iterator")
 ] interface IBMDSwitcherRecordDiskIterator : IUnknown
 {
@@ -3738,7 +4177,7 @@ interface IBMDSwitcherIdentityInformation;
 
 [
     object,
-    uuid(2F2046BD-E6FC-4CC0-8689-94454F027997),
+    uuid(51F00CF6-DDDF-4708-9BF7-B666699EBCCB),
     helpstring("Switcher RecordDisk Object")
 ] interface IBMDSwitcherRecordDisk : IUnknown
 {
@@ -3746,6 +4185,7 @@ interface IBMDSwitcherIdentityInformation;
     HRESULT GetVolumeName ([out] BSTR* volumeName);
     HRESULT GetRecordingTimeAvailable ([out] unsigned int* recordingTimeAvailable);
     HRESULT GetStatus ([out] BMDSwitcherRecordDiskStatus* diskStatus);
+    HRESULT GetProperties ([out] BMDSwitcherRecordDiskProperties* diskProperties);
     HRESULT AddCallback ([in] IBMDSwitcherRecordDiskCallback* callback);
     HRESULT RemoveCallback ([in] IBMDSwitcherRecordDiskCallback* callback);
 };
@@ -3765,7 +4205,7 @@ interface IBMDSwitcherIdentityInformation;
 
 [
     object,
-    uuid(916580BA-8655-4195-8138-EA038981A1FE),
+    uuid(0BFADE70-D2AC-48E0-8C59-3148D14A9BED),
     helpstring("Switcher RecordAV Object")
 ] interface IBMDSwitcherRecordAV : IUnknown
 {
@@ -3789,6 +4229,8 @@ interface IBMDSwitcherIdentityInformation;
     HRESULT GetDuration ([out] unsigned long long* duration);
     HRESULT GetTimecode ([out] unsigned char* hours, [out] unsigned char* minutes, [out] unsigned char* seconds, [out] unsigned char* frames, [out] BOOL* dropFrame);
     HRESULT GetTotalRecordingTimeAvailable ([out] unsigned int* totalRecordingTimeAvailable);
+    HRESULT IsProgramRecordingAvailable ([out] BOOL* recordingAvailable);
+    HRESULT IsISORecordingAvailable ([out] BOOL* available);
     HRESULT CreateIterator ([in] REFIID iid, [out] LPVOID* ppv);
     HRESULT AddCallback ([in] IBMDSwitcherRecordAVCallback* callback);
     HRESULT RemoveCallback ([in] IBMDSwitcherRecordAVCallback* callback);
@@ -3812,24 +4254,34 @@ interface IBMDSwitcherIdentityInformation;
 
 [
     object,
-    uuid(30CC3D23-DE0A-48CE-B46F-854D0C630549),
+    uuid(D076393C-B34B-4D7D-B68E-5A606C23FFE0),
     helpstring("Switcher Stream RTMP Object")
 ] interface IBMDSwitcherStreamRTMP : IUnknown
 {
     HRESULT StartStreaming (void);
     HRESULT StopStreaming (void);
     HRESULT IsStreaming ([out] BOOL* streaming);
+    HRESULT IsStreamingAvailable ([out] BOOL* available);
     HRESULT GetStatus ([out] BMDSwitcherStreamRTMPState* state, [out] BMDSwitcherStreamRTMPError* error);
+    HRESULT CanStreamRTMP ([out] BOOL* canStreamRTMP);
+    HRESULT CanStreamRTMPS ([out] BOOL* canStreamRTMPS);
+    HRESULT CanStreamSRT ([out] BOOL* canStreamSRT);
+    HRESULT CanStream4K ([out] BOOL* canStream4K);
+    HRESULT CanDownConvert ([out] BOOL* canDownConvert);
     HRESULT SetServiceName ([in] BSTR serviceName);
     HRESULT GetServiceName ([out] BSTR* serviceName);
     HRESULT SetUrl ([in] BSTR url);
     HRESULT GetUrl ([out] BSTR* url);
     HRESULT SetKey ([in] BSTR url);
     HRESULT GetKey ([out] BSTR* key);
+    HRESULT SetBMDCloudDestination ([in] unsigned int slotID);
+    HRESULT ClearBMDCloudDestination (void);
     HRESULT SetVideoBitrates ([in] unsigned int lowBitrate, [in] unsigned int highBitrate);
     HRESULT GetVideoBitrates ([out] unsigned int* lowBitRate, [out] unsigned int* highBitRate);
     HRESULT SetAudioBitrates ([in] unsigned int lowBitrate, [in] unsigned int highBitrate);
     HRESULT GetAudioBitrates ([out] unsigned int* lowBitRate, [out] unsigned int* highBitRate);
+    HRESULT SetDownConvertMode ([in] BMDSwitcherStreamDownConvertMode downConvertMode);
+    HRESULT GetDownConvertMode ([out] BMDSwitcherStreamDownConvertMode* downConvertMode);
     HRESULT RequestDuration (void);
     HRESULT GetDuration ([out] unsigned long long* duration);
     HRESULT GetTimecode ([out] unsigned char* hours, [out] unsigned char* minutes, [out] unsigned char* seconds, [out] unsigned char* frames, [out] BOOL* dropFrame);
@@ -3839,42 +4291,89 @@ interface IBMDSwitcherIdentityInformation;
     HRESULT GetAuthentication ([out] BSTR* username, [out] BSTR* password);
     HRESULT SetLowLatency ([in] BOOL lowLatency);
     HRESULT GetLowLatency ([out] BOOL* lowLatency);
+    HRESULT SetSRTExtensions ([in] BSTR extensions);
+    HRESULT GetSRTExtensions ([out] BSTR* extensions);
+    HRESULT SetProfileXml ([in] BSTR xml);
+    HRESULT GetProfile ([out] BSTR* profileName, [out] unsigned int* lowVideoBitrates, [out] unsigned int* highVideoBitrates, [out] unsigned int* lowAudioBitrates, [out] unsigned int* highAudioBitrates, [out] BOOL* lowLatency, [out] BMDSwitcherVideoMode* videoMode, [out] BMDSwitcherVideoCodec* videoCodec, [out] unsigned int* keyFrameInterval);
     HRESULT AddCallback ([in] IBMDSwitcherStreamRTMPCallback* callback);
     HRESULT RemoveCallback ([in] IBMDSwitcherStreamRTMPCallback* callback);
+    HRESULT CreateIterator ([in] REFIID iid, [out] LPVOID* ppv);
 };
 
 /* Interface IBMDSwitcherStreamRTMPCallback - Stream RTMP Callback Delegate */
 
 [
     object,
-    uuid(0A7F37FF-3195-4EF2-82C9-AA3751906059),
+    uuid(ADA3BF12-9FA5-4666-BCCD-688E87CABC64),
     helpstring("Stream RTMP Callback Delegate")
 ] interface IBMDSwitcherStreamRTMPCallback : IUnknown
 {
     HRESULT Notify ([in] BMDSwitcherStreamRTMPEventType eventType);
     HRESULT NotifyStatus ([in] BMDSwitcherStreamRTMPState stateType, [in] BMDSwitcherStreamRTMPError error);
+    HRESULT NotifyCloudStreamingDestination ([in] BMDSwitcherCloudStreamDestinationConfigurationEventType eventType, [in] unsigned int id);
+};
+
+/* Interface IBMDSwitcherCloudStreamDestination - Switcher Cloud Stream Destination */
+
+[
+    object,
+    uuid(0F22BB0C-D097-4271-98F6-856EE6247323),
+    helpstring("Switcher Cloud Stream Destination")
+] interface IBMDSwitcherCloudStreamDestination : IUnknown
+{
+    HRESULT GetId ([out] unsigned int* id);
+    HRESULT GetRouterId ([out] unsigned int* routerID);
+    HRESULT GetName ([out] BSTR* destinationName);
+    HRESULT GetRouterName ([out] BSTR* routerName);
+    HRESULT GetClaimStatus ([out] BMDSwitcherCloudStreamRouterSlotClaimStatus* claimStatus);
+    HRESULT AddCallback ([in] IBMDSwitcherCloudStreamDestinationCallback* callback);
+    HRESULT RemoveCallback ([in] IBMDSwitcherCloudStreamDestinationCallback* callback);
+};
+
+/* Interface IBMDSwitcherCloudStreamDestinationCallback - Switcher Cloud Stream Destination Delegate */
+
+[
+    object,
+    uuid(B458A399-511F-4B33-982D-FF2D86B0BA6D),
+    helpstring("Switcher Cloud Stream Destination Delegate")
+] interface IBMDSwitcherCloudStreamDestinationCallback : IUnknown
+{
+    HRESULT Notify ([in] BMDSwitcherCloudStreamDestinationEventType eventType);
+};
+
+/* Interface IBMDSwitcherCloudStreamDestinationIterator - Switcher Cloud Streaming Destination Iterator */
+
+[
+    object,
+    uuid(A6F67684-F24A-428A-AE4D-35665B2727E5),
+    helpstring("Switcher Cloud Streaming Destination Iterator")
+] interface IBMDSwitcherCloudStreamDestinationIterator : IUnknown
+{
+    HRESULT Next ([out] IBMDSwitcherCloudStreamDestination** destination);
+    HRESULT GetById ([in] unsigned int destinationID, [out] IBMDSwitcherCloudStreamDestination** destination);
 };
 
 /* Interface IBMDSwitcherRemoteSourceConfiguration - Switcher Remote Source Configuration Object */
 
 [
     object,
-    uuid(4F61EB94-1D24-4344-8EDB-E2946921F5EE),
+    uuid(54EB41F1-3D2F-4B99-A611-E6C9D4733AEA),
     helpstring("Switcher Remote Source Configuration Object")
 ] interface IBMDSwitcherRemoteSourceConfiguration : IUnknown
 {
-    HRESULT CreateIterator ([in] REFIID iid, [out] LPVOID* ppv);
     HRESULT AddExternalSource ([in] BSTR key, [in] BSTR name, [in] BOOL enabled);
     HRESULT RemoveExternalSource ([in] unsigned int sourceId);
     HRESULT GetDiscoverable ([out] BOOL* discoverable);
     HRESULT SetDiscoverable ([in] BOOL discoverable);
     HRESULT ForceInternetProbe (void);
     HRESULT GetInternetAddress ([out] BSTR* internetAddress);
-    HRESULT GetInternetPort ([out] unsigned short* internetPort);
     HRESULT SetInternetAddress ([in] BSTR internetAddress);
+    HRESULT GetInternetPort ([out] unsigned short* internetPort);
     HRESULT SetInternetPort ([in] unsigned short internetPort);
     HRESULT GetInternetStatus ([out] BMDSwitcherRemoteSourceInternetStatusType* internetStatus);
     HRESULT GetPortStatus ([out] BMDSwitcherRemoteSourcePortStatusType* portStatus);
+    HRESULT GetMaxSources ([out] unsigned char* maxRemoteSources);
+    HRESULT CreateIterator ([in] REFIID iid, [out] LPVOID* ppv);
     HRESULT AddCallback ([in] IBMDSwitcherRemoteSourceConfigurationCallback* callback);
     HRESULT RemoveCallback ([in] IBMDSwitcherRemoteSourceConfigurationCallback* callback);
 };
@@ -3887,8 +4386,8 @@ interface IBMDSwitcherIdentityInformation;
     helpstring("Remote Source Configuration Callback Delegate")
 ] interface IBMDSwitcherRemoteSourceConfigurationCallback : IUnknown
 {
-    HRESULT NotifySource ([in] BMDSwitcherRemoteSourceConfigurationSourceEventType sourceEventType, [in] unsigned int sourceId);
     HRESULT Notify ([in] BMDSwitcherRemoteSourceConfigurationEventType eventType);
+    HRESULT NotifySource ([in] BMDSwitcherRemoteSourceConfigurationSourceEventType sourceEventType, [in] unsigned int sourceId);
 };
 
 /* Interface IBMDSwitcherRemoteSource - Switcher Remote Source Object */
@@ -3966,6 +4465,30 @@ interface IBMDSwitcherIdentityInformation;
 ] interface IBMDSwitcherRemoteSourceExternalCallback : IUnknown
 {
     HRESULT Notify ([in] BMDSwitcherRemoteSourceExternalEventType eventType);
+};
+
+/* Interface IBMDSwitcherRemoteSourceCloud - Switcher Cloud Remote Source Source Object */
+
+[
+    object,
+    uuid(8382FDCF-4C1F-4324-8C3D-846F429B3465),
+    helpstring("Switcher Cloud Remote Source Source Object")
+] interface IBMDSwitcherRemoteSourceCloud : IUnknown
+{
+    HRESULT GetClaimStatus ([out] BMDSwitcherCloudStreamRouterSlotClaimStatus* claimStatus);
+    HRESULT AddCallback ([in] IBMDSwitcherRemoteSourceCloudCallback* callback);
+    HRESULT RemoveCallback ([in] IBMDSwitcherRemoteSourceCloudCallback* callback);
+};
+
+/* Interface IBMDSwitcherRemoteSourceCloudCallback - Remote Input Cloud Source Callback Delegate */
+
+[
+    object,
+    uuid(EF2CB6DD-D46E-4889-B116-260F15E8D667),
+    helpstring("Remote Input Cloud Source Callback Delegate")
+] interface IBMDSwitcherRemoteSourceCloudCallback : IUnknown
+{
+    HRESULT Notify ([in] BMDSwitcherRemoteSourceCloudEventType eventType);
 };
 
 /* Interface IBMDSwitcherCameraControlParameterIterator - Camera Control Parameter Iterator */
@@ -4136,15 +4659,43 @@ interface IBMDSwitcherIdentityInformation;
 
 [
     object,
-    uuid(14BEA77D-3F69-4FBF-A331-F5EA9FF6A42E),
+    uuid(C8739013-9317-4979-92FB-43D9450FE6A7),
     helpstring("Serial Port")
 ] interface IBMDSwitcherSerialPort : IUnknown
 {
     HRESULT SetFunction ([in] BMDSwitcherSerialPortFunction function);
     HRESULT GetFunction ([out] BMDSwitcherSerialPortFunction* function);
     HRESULT DoesSupportFunction ([in] BMDSwitcherSerialPortFunction function, [out] BOOL* supported);
+    HRESULT SetBaudRate ([in] BMDSwitcherSerialPortBaudRate baudRate);
+    HRESULT GetBaudRate ([out] BMDSwitcherSerialPortBaudRate* baudRate);
     HRESULT AddCallback ([in] IBMDSwitcherSerialPortCallback* callback);
     HRESULT RemoveCallback ([in] IBMDSwitcherSerialPortCallback* callback);
+};
+
+/* Interface IBMDSwitcherUSBPortCallback - USB Port Object Callback */
+
+[
+    object,
+    uuid(770490CC-569A-4114-8DEA-499678213E10),
+    helpstring("USB Port Object Callback")
+] interface IBMDSwitcherUSBPortCallback : IUnknown
+{
+    HRESULT Notify ([in] BMDSwitcherUSBPortEventType eventType);
+};
+
+/* Interface IBMDSwitcherUSBPort - USB Port */
+
+[
+    object,
+    uuid(C724B245-0B14-496C-9CD1-FA29795313CB),
+    helpstring("USB Port")
+] interface IBMDSwitcherUSBPort : IUnknown
+{
+    HRESULT SetFunction ([in] BMDSwitcherUSBPortFunction function);
+    HRESULT GetFunction ([out] BMDSwitcherUSBPortFunction* function);
+    HRESULT DoesSupportFunction ([in] BMDSwitcherUSBPortFunction function, [out] BOOL* supported);
+    HRESULT AddCallback ([in] IBMDSwitcherUSBPortCallback* callback);
+    HRESULT RemoveCallback ([in] IBMDSwitcherUSBPortCallback* callback);
 };
 
 /* Interface IBMDSwitcherHyperDeckClipCallback - HyperDeck Clip Callback Delegate */
@@ -4189,6 +4740,84 @@ interface IBMDSwitcherIdentityInformation;
     HRESULT GetById ([in] BMDSwitcherHyperDeckClipId clipId, [out] IBMDSwitcherHyperDeckClip** clip);
 };
 
+/* Interface IBMDSwitcherVisca -  */
+
+[
+    object,
+    uuid(33A7054B-AA40-4806-B5C2-0A62BBDD52C2),
+    helpstring("")
+] interface IBMDSwitcherVisca : IUnknown
+{
+    HRESULT DoesSupportIP ([out] BOOL* supported);
+    HRESULT DoesSupportSerial ([out] BOOL* supported);
+    HRESULT MaxIPDevices ([out] unsigned int* maxDevices);
+    HRESULT MaxSerialDevices ([out] unsigned int* maxDevices);
+    HRESULT AddIPDevice ([in] BSTR url, [in] BSTR name);
+    HRESULT RemoveDevice ([in] BMDSwitcherViscaDeviceId id);
+    HRESULT PingIPAddress ([in] BSTR url);
+    HRESULT ScanSerialDevices (void);
+    HRESULT CreateIterator ([in] REFIID iid, [out] LPVOID* ppv);
+    HRESULT AddCallback ([in] IBMDSwitcherViscaCallback* callback);
+    HRESULT RemoveCallback ([in] IBMDSwitcherViscaCallback* callback);
+};
+
+/* Interface IBMDSwitcherViscaCallback - Callback Delegate for IBMDSwitcherVisca */
+
+[
+    object,
+    uuid(2B758A1B-0A3F-4860-A812-897D8497B53E),
+    helpstring("Callback Delegate for IBMDSwitcherVisca")
+] interface IBMDSwitcherViscaCallback : IUnknown
+{
+    HRESULT Notify ([in] BMDSwitcherViscaEventType eventType, [in] BMDSwitcherViscaDeviceId id);
+    HRESULT PingResponse ([in] BSTR url, [in] BMDSwitcherViscaPingResult result);
+};
+
+/* Interface IBMDSwitcherViscaDevice -  */
+
+[
+    object,
+    uuid(691E235C-84F0-4DFA-91A5-4EA3A45EFF68),
+    helpstring("")
+] interface IBMDSwitcherViscaDevice : IUnknown
+{
+    HRESULT GetId ([out] BMDSwitcherViscaDeviceId* id);
+    HRESULT GetConnectionType ([out] BMDSwitcherViscaDeviceConnectionType* connection);
+    HRESULT GetState ([out] BMDSwitcherViscaDeviceState* state);
+    HRESULT SetEnabled ([in] BOOL enabled);
+    HRESULT GetEnabled ([out] BOOL* enabled);
+    HRESULT SetName ([in] BSTR name);
+    HRESULT GetName ([out] BSTR* name);
+    HRESULT GetSerialAddress ([out] unsigned char* address);
+    HRESULT SetURL ([in] BSTR url);
+    HRESULT GetURL ([out] BSTR* url);
+    HRESULT AddCallback ([in] IBMDSwitcherViscaDeviceCallback* callback);
+    HRESULT RemoveCallback ([in] IBMDSwitcherViscaDeviceCallback* callback);
+};
+
+/* Interface IBMDSwitcherViscaDeviceCallback - Callback Delegate for BMDSwitcherViscaDevice */
+
+[
+    object,
+    uuid(0F22E88E-68FC-4366-9D9B-C9F7D0125734),
+    helpstring("Callback Delegate for BMDSwitcherViscaDevice")
+] interface IBMDSwitcherViscaDeviceCallback : IUnknown
+{
+    HRESULT Notify ([in] BMDSwitcherViscaDeviceEventType eventType);
+};
+
+/* Interface IBMDSwitcherViscaDeviceIterator - VISCA Device Iterator */
+
+[
+    object,
+    uuid(3EC42564-EAEA-464B-A60E-A86C3EDBBD41),
+    helpstring("VISCA Device Iterator")
+] interface IBMDSwitcherViscaDeviceIterator : IUnknown
+{
+    HRESULT Next ([out] IBMDSwitcherViscaDevice** device);
+    HRESULT GetById ([in] BMDSwitcherViscaDeviceId viscaId, [out] IBMDSwitcherViscaDevice** device);
+};
+
 /* Interface IBMDSwitcherHyperDeckCallback - HyperDeck Callback Delegate */
 
 [
@@ -4205,7 +4834,7 @@ interface IBMDSwitcherIdentityInformation;
 
 [
     object,
-    uuid(6BB0F7E1-2013-4C8F-A4C0-1016B0C37D14),
+    uuid(03BD07F8-B5F4-41D4-B456-0AE39F023CC0),
     helpstring("Remote Control of HyperDecks")
 ] interface IBMDSwitcherHyperDeck : IUnknown
 {
@@ -4247,6 +4876,8 @@ interface IBMDSwitcherIdentityInformation;
     HRESULT SetAutoRollOnTakeFrameDelay ([in] unsigned short frameDelay);
     HRESULT GetNetworkAddress ([out] unsigned int* address);
     HRESULT SetNetworkAddress ([in] unsigned int address);
+    HRESULT GetModelName ([out] BSTR* model);
+    HRESULT GetStorageMediaInfo ([in] short slotIndex, [out] BSTR* slotName, [out] BSTR* volumeName);
     HRESULT AddCallback ([in] IBMDSwitcherHyperDeckCallback* callback);
     HRESULT RemoveCallback ([in] IBMDSwitcherHyperDeckCallback* callback);
 };
@@ -4409,7 +5040,7 @@ interface IBMDSwitcherIdentityInformation;
 
 [
     object,
-    uuid(DCA2A029-8E82-47D0-9D5A-CD46EB0D72DE),
+    uuid(4BF96D21-9832-4077-8C10-4E0B2BE11C12),
     helpstring("Switcher Audio Routing Output Object")
 ] interface IBMDSwitcherAudioRoutingOutput : IUnknown
 {
@@ -4418,6 +5049,7 @@ interface IBMDSwitcherIdentityInformation;
     HRESULT GetChannelPair ([out] BMDSwitcherAudioChannelPair* pair);
     HRESULT SetSource ([in] BMDSwitcherAudioRoutingSourceId sourceId);
     HRESULT GetSource ([out] BMDSwitcherAudioRoutingSourceId* sourceId);
+    HRESULT SetDefaultSource (void);
     HRESULT SetName ([in] BSTR name);
     HRESULT GetName ([out] BSTR* name);
     HRESULT GetIsNameDefault ([out] BOOL* nameDefault);
@@ -4431,7 +5063,7 @@ interface IBMDSwitcherIdentityInformation;
 
 [
     object,
-    uuid(A1F44017-F822-4777-8740-556082CB4CE9),
+    uuid(18F4FEFB-0839-43F7-A727-3A8FFE07E358),
     helpstring("Audio Routing Output Iterator")
 ] interface IBMDSwitcherAudioRoutingOutputIterator : IUnknown
 {
@@ -4466,12 +5098,44 @@ interface IBMDSwitcherIdentityInformation;
     HRESULT RemoveCallback ([in] IBMDSwitcherIdentityInformationCallback* callback);
 };
 
+/* Interface IBMDSwitcherFairlightAudioLoudnessMeters - Loudness settings */
+
+[
+    object,
+    uuid(8b768bec-728a-11f0-971f-03846fc01734),
+    helpstring("Loudness settings")
+] interface IBMDSwitcherFairlightAudioLoudnessMeters : IUnknown
+{
+    HRESULT GetStandardData ([in] unsigned short standardIndex, [out] BSTR* label, [out] double* fixedTarget, [out] BOOL* hasDefaultScaleRange, [out] BMDSwitcherFairlightAudioLoudnessScaleRange* defaultScaleRange, [out] BOOL* hasDefaultAbsolute, [out] BOOL* defaultAbsolute);
+    HRESULT GetStandardIndex ([out] unsigned short* standardIndex);
+    HRESULT SetStandardIndex ([in] unsigned short standardIndex);
+    HRESULT GetScaleRange ([out] BMDSwitcherFairlightAudioLoudnessScaleRange* scaleRange);
+    HRESULT SetScaleRange ([in] BMDSwitcherFairlightAudioLoudnessScaleRange scaleRange);
+    HRESULT GetScaleAbsolute ([out] BOOL* absolute);
+    HRESULT SetScaleAbsolute ([in] BOOL absolute);
+    HRESULT GetTarget ([out] double* target);
+    HRESULT SetTarget ([in] double target);
+    HRESULT AddCallback ([in] IBMDSwitcherFairlightAudioLoudnessMetersCallback* callback);
+    HRESULT RemoveCallback ([in] IBMDSwitcherFairlightAudioLoudnessMetersCallback* callback);
+};
+
+/* Interface IBMDSwitcherFairlightAudioLoudnessMetersCallback -  */
+
+[
+    object,
+    uuid(cc70acda-7290-11f0-b45a-5b0fbd9357ef),
+    helpstring("")
+] interface IBMDSwitcherFairlightAudioLoudnessMetersCallback : IUnknown
+{
+    HRESULT Notify ([in] BMDSwitcherFairlightAudioLoudnessMetersEventType eventType);
+};
+
 /* Coclasses */
 
 importlib("stdole2.tlb");
 
 [
-    uuid(4DB07DF8-72BE-4C0D-BBE6-03B9DFF59B3C),
+    uuid(A9CDC765-3787-409D-A1E5-29F4F034A599),
     helpstring("CBMDSwitcherDiscovery Class")
 ] coclass CBMDSwitcherDiscovery
 {
@@ -4502,4 +5166,15 @@ importlib("stdole2.tlb");
 #include "Legacy\BMDSwitcherAPI_v8_5_3.idl"
 #include "Legacy\BMDSwitcherAPI_v8_6_4.idl"
 #include "Legacy\BMDSwitcherAPI_v8_10.idl"
+#include "Legacy\BMDSwitcherAPI_v9_0_1.idl"
+#include "Legacy\BMDSwitcherAPI_v9_0_2.idl"
+#include "Legacy\BMDSwitcherAPI_v9_2_2.idl"
+#include "Legacy\BMDSwitcherAPI_v9_3_2.idl"
+#include "Legacy\BMDSwitcherAPI_v9_4.idl"
+#include "Legacy\BMDSwitcherAPI_v9_6_1.idl"
+#include "Legacy\BMDSwitcherAPI_v9_6_3.idl"
+#include "Legacy\BMDSwitcherAPI_v9_8_3.idl"
+#include "Legacy\BMDSwitcherAPI_v10_0.idl"
+#include "Legacy\BMDSwitcherAPI_v10_1_1.idl"
+#include "Legacy\BMDSwitcherAPI_v10_2_1.idl"
 };

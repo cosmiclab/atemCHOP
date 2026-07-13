@@ -133,11 +133,17 @@ bool AtemCHOP::getInfoDATSize(OP_InfoDATSize* infoSize, void* reserved1)
 
 void AtemCHOP::getInfoDATEntries(int32_t index, int32_t nEntries, OP_InfoDATEntries* entries, void* reserved1)
 {
-    // Product Id
-    if (index == 0)
+    switch (index)
     {
+    // Product Id
+    case 0:
         entries->values[0]->setString("Product Id");
         entries->values[1]->setString(atem->GetProductName().c_str());
+        //break;
+    //case 1:
+        entries->values[0]->setString("Status");
+        entries->values[1]->setString(atem != nullptr ? atem->GetStatusMessage().c_str() : "N/A");
+        break;
     }
 }
 

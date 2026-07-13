@@ -566,6 +566,20 @@ typedef interface IBMDSwitcherTransitionParameters IBMDSwitcherTransitionParamet
 #endif 	/* __IBMDSwitcherTransitionParameters_FWD_DEFINED__ */
 
 
+#ifndef __IBMDSwitcherMixEffectBlockShadowCallback_FWD_DEFINED__
+#define __IBMDSwitcherMixEffectBlockShadowCallback_FWD_DEFINED__
+typedef interface IBMDSwitcherMixEffectBlockShadowCallback IBMDSwitcherMixEffectBlockShadowCallback;
+
+#endif 	/* __IBMDSwitcherMixEffectBlockShadowCallback_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherMixEffectBlockShadow_FWD_DEFINED__
+#define __IBMDSwitcherMixEffectBlockShadow_FWD_DEFINED__
+typedef interface IBMDSwitcherMixEffectBlockShadow IBMDSwitcherMixEffectBlockShadow;
+
+#endif 	/* __IBMDSwitcherMixEffectBlockShadow_FWD_DEFINED__ */
+
+
 #ifndef __IBMDSwitcherMixEffectBlockCallback_FWD_DEFINED__
 #define __IBMDSwitcherMixEffectBlockCallback_FWD_DEFINED__
 typedef interface IBMDSwitcherMixEffectBlockCallback IBMDSwitcherMixEffectBlockCallback;
@@ -608,6 +622,20 @@ typedef interface IBMDSwitcherInputColor IBMDSwitcherInputColor;
 #endif 	/* __IBMDSwitcherInputColor_FWD_DEFINED__ */
 
 
+#ifndef __IBMDSwitcherInputAuxShadowCallback_FWD_DEFINED__
+#define __IBMDSwitcherInputAuxShadowCallback_FWD_DEFINED__
+typedef interface IBMDSwitcherInputAuxShadowCallback IBMDSwitcherInputAuxShadowCallback;
+
+#endif 	/* __IBMDSwitcherInputAuxShadowCallback_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherInputAuxShadow_FWD_DEFINED__
+#define __IBMDSwitcherInputAuxShadow_FWD_DEFINED__
+typedef interface IBMDSwitcherInputAuxShadow IBMDSwitcherInputAuxShadow;
+
+#endif 	/* __IBMDSwitcherInputAuxShadow_FWD_DEFINED__ */
+
+
 #ifndef __IBMDSwitcherInputAuxCallback_FWD_DEFINED__
 #define __IBMDSwitcherInputAuxCallback_FWD_DEFINED__
 typedef interface IBMDSwitcherInputAuxCallback IBMDSwitcherInputAuxCallback;
@@ -634,6 +662,20 @@ typedef interface IBMDSwitcherSuperSourceBoxCallback IBMDSwitcherSuperSourceBoxC
 typedef interface IBMDSwitcherSuperSourceBox IBMDSwitcherSuperSourceBox;
 
 #endif 	/* __IBMDSwitcherSuperSourceBox_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherSuperSourceBoxBorderCallback_FWD_DEFINED__
+#define __IBMDSwitcherSuperSourceBoxBorderCallback_FWD_DEFINED__
+typedef interface IBMDSwitcherSuperSourceBoxBorderCallback IBMDSwitcherSuperSourceBoxBorderCallback;
+
+#endif 	/* __IBMDSwitcherSuperSourceBoxBorderCallback_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherSuperSourceBoxBorder_FWD_DEFINED__
+#define __IBMDSwitcherSuperSourceBoxBorder_FWD_DEFINED__
+typedef interface IBMDSwitcherSuperSourceBoxBorder IBMDSwitcherSuperSourceBoxBorder;
+
+#endif 	/* __IBMDSwitcherSuperSourceBoxBorder_FWD_DEFINED__ */
 
 
 #ifndef __IBMDSwitcherSuperSourceBorderCallback_FWD_DEFINED__
@@ -727,6 +769,20 @@ typedef interface IBMDSwitcherKeyIterator IBMDSwitcherKeyIterator;
 #endif 	/* __IBMDSwitcherKeyIterator_FWD_DEFINED__ */
 
 
+#ifndef __IBMDSwitcherMixEffectBlockShadowIterator_FWD_DEFINED__
+#define __IBMDSwitcherMixEffectBlockShadowIterator_FWD_DEFINED__
+typedef interface IBMDSwitcherMixEffectBlockShadowIterator IBMDSwitcherMixEffectBlockShadowIterator;
+
+#endif 	/* __IBMDSwitcherMixEffectBlockShadowIterator_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherInputAuxShadowIterator_FWD_DEFINED__
+#define __IBMDSwitcherInputAuxShadowIterator_FWD_DEFINED__
+typedef interface IBMDSwitcherInputAuxShadowIterator IBMDSwitcherInputAuxShadowIterator;
+
+#endif 	/* __IBMDSwitcherInputAuxShadowIterator_FWD_DEFINED__ */
+
+
 #ifndef __IBMDSwitcherMediaPlayerIterator_FWD_DEFINED__
 #define __IBMDSwitcherMediaPlayerIterator_FWD_DEFINED__
 typedef interface IBMDSwitcherMediaPlayerIterator IBMDSwitcherMediaPlayerIterator;
@@ -767,6 +823,13 @@ typedef interface IBMDSwitcherAudioInputIterator IBMDSwitcherAudioInputIterator;
 typedef interface IBMDSwitcherSerialPortIterator IBMDSwitcherSerialPortIterator;
 
 #endif 	/* __IBMDSwitcherSerialPortIterator_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherUSBPortIterator_FWD_DEFINED__
+#define __IBMDSwitcherUSBPortIterator_FWD_DEFINED__
+typedef interface IBMDSwitcherUSBPortIterator IBMDSwitcherUSBPortIterator;
+
+#endif 	/* __IBMDSwitcherUSBPortIterator_FWD_DEFINED__ */
 
 
 #ifndef __IBMDSwitcherHyperDeckIterator_FWD_DEFINED__
@@ -944,6 +1007,27 @@ typedef interface IBMDSwitcherStreamRTMPCallback IBMDSwitcherStreamRTMPCallback;
 #endif 	/* __IBMDSwitcherStreamRTMPCallback_FWD_DEFINED__ */
 
 
+#ifndef __IBMDSwitcherCloudStreamDestination_FWD_DEFINED__
+#define __IBMDSwitcherCloudStreamDestination_FWD_DEFINED__
+typedef interface IBMDSwitcherCloudStreamDestination IBMDSwitcherCloudStreamDestination;
+
+#endif 	/* __IBMDSwitcherCloudStreamDestination_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherCloudStreamDestinationCallback_FWD_DEFINED__
+#define __IBMDSwitcherCloudStreamDestinationCallback_FWD_DEFINED__
+typedef interface IBMDSwitcherCloudStreamDestinationCallback IBMDSwitcherCloudStreamDestinationCallback;
+
+#endif 	/* __IBMDSwitcherCloudStreamDestinationCallback_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherCloudStreamDestinationIterator_FWD_DEFINED__
+#define __IBMDSwitcherCloudStreamDestinationIterator_FWD_DEFINED__
+typedef interface IBMDSwitcherCloudStreamDestinationIterator IBMDSwitcherCloudStreamDestinationIterator;
+
+#endif 	/* __IBMDSwitcherCloudStreamDestinationIterator_FWD_DEFINED__ */
+
+
 #ifndef __IBMDSwitcherRemoteSourceConfiguration_FWD_DEFINED__
 #define __IBMDSwitcherRemoteSourceConfiguration_FWD_DEFINED__
 typedef interface IBMDSwitcherRemoteSourceConfiguration IBMDSwitcherRemoteSourceConfiguration;
@@ -991,6 +1075,20 @@ typedef interface IBMDSwitcherRemoteSourceExternal IBMDSwitcherRemoteSourceExter
 typedef interface IBMDSwitcherRemoteSourceExternalCallback IBMDSwitcherRemoteSourceExternalCallback;
 
 #endif 	/* __IBMDSwitcherRemoteSourceExternalCallback_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherRemoteSourceCloud_FWD_DEFINED__
+#define __IBMDSwitcherRemoteSourceCloud_FWD_DEFINED__
+typedef interface IBMDSwitcherRemoteSourceCloud IBMDSwitcherRemoteSourceCloud;
+
+#endif 	/* __IBMDSwitcherRemoteSourceCloud_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherRemoteSourceCloudCallback_FWD_DEFINED__
+#define __IBMDSwitcherRemoteSourceCloudCallback_FWD_DEFINED__
+typedef interface IBMDSwitcherRemoteSourceCloudCallback IBMDSwitcherRemoteSourceCloudCallback;
+
+#endif 	/* __IBMDSwitcherRemoteSourceCloudCallback_FWD_DEFINED__ */
 
 
 #ifndef __IBMDSwitcherCameraControlParameterIterator_FWD_DEFINED__
@@ -1070,6 +1168,20 @@ typedef interface IBMDSwitcherSerialPort IBMDSwitcherSerialPort;
 #endif 	/* __IBMDSwitcherSerialPort_FWD_DEFINED__ */
 
 
+#ifndef __IBMDSwitcherUSBPortCallback_FWD_DEFINED__
+#define __IBMDSwitcherUSBPortCallback_FWD_DEFINED__
+typedef interface IBMDSwitcherUSBPortCallback IBMDSwitcherUSBPortCallback;
+
+#endif 	/* __IBMDSwitcherUSBPortCallback_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherUSBPort_FWD_DEFINED__
+#define __IBMDSwitcherUSBPort_FWD_DEFINED__
+typedef interface IBMDSwitcherUSBPort IBMDSwitcherUSBPort;
+
+#endif 	/* __IBMDSwitcherUSBPort_FWD_DEFINED__ */
+
+
 #ifndef __IBMDSwitcherHyperDeckClipCallback_FWD_DEFINED__
 #define __IBMDSwitcherHyperDeckClipCallback_FWD_DEFINED__
 typedef interface IBMDSwitcherHyperDeckClipCallback IBMDSwitcherHyperDeckClipCallback;
@@ -1089,6 +1201,41 @@ typedef interface IBMDSwitcherHyperDeckClip IBMDSwitcherHyperDeckClip;
 typedef interface IBMDSwitcherHyperDeckClipIterator IBMDSwitcherHyperDeckClipIterator;
 
 #endif 	/* __IBMDSwitcherHyperDeckClipIterator_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherVisca_FWD_DEFINED__
+#define __IBMDSwitcherVisca_FWD_DEFINED__
+typedef interface IBMDSwitcherVisca IBMDSwitcherVisca;
+
+#endif 	/* __IBMDSwitcherVisca_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherViscaCallback_FWD_DEFINED__
+#define __IBMDSwitcherViscaCallback_FWD_DEFINED__
+typedef interface IBMDSwitcherViscaCallback IBMDSwitcherViscaCallback;
+
+#endif 	/* __IBMDSwitcherViscaCallback_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherViscaDevice_FWD_DEFINED__
+#define __IBMDSwitcherViscaDevice_FWD_DEFINED__
+typedef interface IBMDSwitcherViscaDevice IBMDSwitcherViscaDevice;
+
+#endif 	/* __IBMDSwitcherViscaDevice_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherViscaDeviceCallback_FWD_DEFINED__
+#define __IBMDSwitcherViscaDeviceCallback_FWD_DEFINED__
+typedef interface IBMDSwitcherViscaDeviceCallback IBMDSwitcherViscaDeviceCallback;
+
+#endif 	/* __IBMDSwitcherViscaDeviceCallback_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherViscaDeviceIterator_FWD_DEFINED__
+#define __IBMDSwitcherViscaDeviceIterator_FWD_DEFINED__
+typedef interface IBMDSwitcherViscaDeviceIterator IBMDSwitcherViscaDeviceIterator;
+
+#endif 	/* __IBMDSwitcherViscaDeviceIterator_FWD_DEFINED__ */
 
 
 #ifndef __IBMDSwitcherHyperDeckCallback_FWD_DEFINED__
@@ -1201,6 +1348,20 @@ typedef interface IBMDSwitcherIdentityInformationCallback IBMDSwitcherIdentityIn
 typedef interface IBMDSwitcherIdentityInformation IBMDSwitcherIdentityInformation;
 
 #endif 	/* __IBMDSwitcherIdentityInformation_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherFairlightAudioLoudnessMeters_FWD_DEFINED__
+#define __IBMDSwitcherFairlightAudioLoudnessMeters_FWD_DEFINED__
+typedef interface IBMDSwitcherFairlightAudioLoudnessMeters IBMDSwitcherFairlightAudioLoudnessMeters;
+
+#endif 	/* __IBMDSwitcherFairlightAudioLoudnessMeters_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherFairlightAudioLoudnessMetersCallback_FWD_DEFINED__
+#define __IBMDSwitcherFairlightAudioLoudnessMetersCallback_FWD_DEFINED__
+typedef interface IBMDSwitcherFairlightAudioLoudnessMetersCallback IBMDSwitcherFairlightAudioLoudnessMetersCallback;
+
+#endif 	/* __IBMDSwitcherFairlightAudioLoudnessMetersCallback_FWD_DEFINED__ */
 
 
 #ifndef __CBMDSwitcherDiscovery_FWD_DEFINED__
@@ -1892,6 +2053,346 @@ typedef interface IBMDSwitcherFairlightAudioMixer_v8_10 IBMDSwitcherFairlightAud
 #endif 	/* __IBMDSwitcherFairlightAudioMixer_v8_10_FWD_DEFINED__ */
 
 
+#ifndef __IBMDSwitcherHyperDeck_v9_0_1_FWD_DEFINED__
+#define __IBMDSwitcherHyperDeck_v9_0_1_FWD_DEFINED__
+typedef interface IBMDSwitcherHyperDeck_v9_0_1 IBMDSwitcherHyperDeck_v9_0_1;
+
+#endif 	/* __IBMDSwitcherHyperDeck_v9_0_1_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherHyperDeckIterator_v9_0_1_FWD_DEFINED__
+#define __IBMDSwitcherHyperDeckIterator_v9_0_1_FWD_DEFINED__
+typedef interface IBMDSwitcherHyperDeckIterator_v9_0_1 IBMDSwitcherHyperDeckIterator_v9_0_1;
+
+#endif 	/* __IBMDSwitcherHyperDeckIterator_v9_0_1_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherRecordDisk_v9_0_1_FWD_DEFINED__
+#define __IBMDSwitcherRecordDisk_v9_0_1_FWD_DEFINED__
+typedef interface IBMDSwitcherRecordDisk_v9_0_1 IBMDSwitcherRecordDisk_v9_0_1;
+
+#endif 	/* __IBMDSwitcherRecordDisk_v9_0_1_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherRecordDiskIterator_v9_0_1_FWD_DEFINED__
+#define __IBMDSwitcherRecordDiskIterator_v9_0_1_FWD_DEFINED__
+typedef interface IBMDSwitcherRecordDiskIterator_v9_0_1 IBMDSwitcherRecordDiskIterator_v9_0_1;
+
+#endif 	/* __IBMDSwitcherRecordDiskIterator_v9_0_1_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherRecordAV_v9_0_1_FWD_DEFINED__
+#define __IBMDSwitcherRecordAV_v9_0_1_FWD_DEFINED__
+typedef interface IBMDSwitcherRecordAV_v9_0_1 IBMDSwitcherRecordAV_v9_0_1;
+
+#endif 	/* __IBMDSwitcherRecordAV_v9_0_1_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherStreamRTMP_v9_0_1_FWD_DEFINED__
+#define __IBMDSwitcherStreamRTMP_v9_0_1_FWD_DEFINED__
+typedef interface IBMDSwitcherStreamRTMP_v9_0_1 IBMDSwitcherStreamRTMP_v9_0_1;
+
+#endif 	/* __IBMDSwitcherStreamRTMP_v9_0_1_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcher_v9_0_2_FWD_DEFINED__
+#define __IBMDSwitcher_v9_0_2_FWD_DEFINED__
+typedef interface IBMDSwitcher_v9_0_2 IBMDSwitcher_v9_0_2;
+
+#endif 	/* __IBMDSwitcher_v9_0_2_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherDiscovery_v9_0_2_FWD_DEFINED__
+#define __IBMDSwitcherDiscovery_v9_0_2_FWD_DEFINED__
+typedef interface IBMDSwitcherDiscovery_v9_0_2 IBMDSwitcherDiscovery_v9_0_2;
+
+#endif 	/* __IBMDSwitcherDiscovery_v9_0_2_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherHyperDeck_v9_0_2_FWD_DEFINED__
+#define __IBMDSwitcherHyperDeck_v9_0_2_FWD_DEFINED__
+typedef interface IBMDSwitcherHyperDeck_v9_0_2 IBMDSwitcherHyperDeck_v9_0_2;
+
+#endif 	/* __IBMDSwitcherHyperDeck_v9_0_2_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherHyperDeckIterator_v9_0_2_FWD_DEFINED__
+#define __IBMDSwitcherHyperDeckIterator_v9_0_2_FWD_DEFINED__
+typedef interface IBMDSwitcherHyperDeckIterator_v9_0_2 IBMDSwitcherHyperDeckIterator_v9_0_2;
+
+#endif 	/* __IBMDSwitcherHyperDeckIterator_v9_0_2_FWD_DEFINED__ */
+
+
+#ifndef __CBMDSwitcherDiscovery_v9_0_2_FWD_DEFINED__
+#define __CBMDSwitcherDiscovery_v9_0_2_FWD_DEFINED__
+
+#ifdef __cplusplus
+typedef class CBMDSwitcherDiscovery_v9_0_2 CBMDSwitcherDiscovery_v9_0_2;
+#else
+typedef struct CBMDSwitcherDiscovery_v9_0_2 CBMDSwitcherDiscovery_v9_0_2;
+#endif /* __cplusplus */
+
+#endif 	/* __CBMDSwitcherDiscovery_v9_0_2_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherMultiView_v9_2_2_FWD_DEFINED__
+#define __IBMDSwitcherMultiView_v9_2_2_FWD_DEFINED__
+typedef interface IBMDSwitcherMultiView_v9_2_2 IBMDSwitcherMultiView_v9_2_2;
+
+#endif 	/* __IBMDSwitcherMultiView_v9_2_2_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherMultiViewIterator_v9_2_2_FWD_DEFINED__
+#define __IBMDSwitcherMultiViewIterator_v9_2_2_FWD_DEFINED__
+typedef interface IBMDSwitcherMultiViewIterator_v9_2_2 IBMDSwitcherMultiViewIterator_v9_2_2;
+
+#endif 	/* __IBMDSwitcherMultiViewIterator_v9_2_2_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherStreamRTMP_v9_2_2_FWD_DEFINED__
+#define __IBMDSwitcherStreamRTMP_v9_2_2_FWD_DEFINED__
+typedef interface IBMDSwitcherStreamRTMP_v9_2_2 IBMDSwitcherStreamRTMP_v9_2_2;
+
+#endif 	/* __IBMDSwitcherStreamRTMP_v9_2_2_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherMultiView_v9_3_2_FWD_DEFINED__
+#define __IBMDSwitcherMultiView_v9_3_2_FWD_DEFINED__
+typedef interface IBMDSwitcherMultiView_v9_3_2 IBMDSwitcherMultiView_v9_3_2;
+
+#endif 	/* __IBMDSwitcherMultiView_v9_3_2_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherMultiViewIterator_v9_3_2_FWD_DEFINED__
+#define __IBMDSwitcherMultiViewIterator_v9_3_2_FWD_DEFINED__
+typedef interface IBMDSwitcherMultiViewIterator_v9_3_2 IBMDSwitcherMultiViewIterator_v9_3_2;
+
+#endif 	/* __IBMDSwitcherMultiViewIterator_v9_3_2_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherRemoteSourceConfiguration_v9_3_2_FWD_DEFINED__
+#define __IBMDSwitcherRemoteSourceConfiguration_v9_3_2_FWD_DEFINED__
+typedef interface IBMDSwitcherRemoteSourceConfiguration_v9_3_2 IBMDSwitcherRemoteSourceConfiguration_v9_3_2;
+
+#endif 	/* __IBMDSwitcherRemoteSourceConfiguration_v9_3_2_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherMultiView_v9_4_FWD_DEFINED__
+#define __IBMDSwitcherMultiView_v9_4_FWD_DEFINED__
+typedef interface IBMDSwitcherMultiView_v9_4 IBMDSwitcherMultiView_v9_4;
+
+#endif 	/* __IBMDSwitcherMultiView_v9_4_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherMultiViewIterator_v9_4_FWD_DEFINED__
+#define __IBMDSwitcherMultiViewIterator_v9_4_FWD_DEFINED__
+typedef interface IBMDSwitcherMultiViewIterator_v9_4 IBMDSwitcherMultiViewIterator_v9_4;
+
+#endif 	/* __IBMDSwitcherMultiViewIterator_v9_4_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherInput_v9_6_1_FWD_DEFINED__
+#define __IBMDSwitcherInput_v9_6_1_FWD_DEFINED__
+typedef interface IBMDSwitcherInput_v9_6_1 IBMDSwitcherInput_v9_6_1;
+
+#endif 	/* __IBMDSwitcherInput_v9_6_1_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherInputIterator_v9_6_1_FWD_DEFINED__
+#define __IBMDSwitcherInputIterator_v9_6_1_FWD_DEFINED__
+typedef interface IBMDSwitcherInputIterator_v9_6_1 IBMDSwitcherInputIterator_v9_6_1;
+
+#endif 	/* __IBMDSwitcherInputIterator_v9_6_1_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherSerialPort_v9_6_1_FWD_DEFINED__
+#define __IBMDSwitcherSerialPort_v9_6_1_FWD_DEFINED__
+typedef interface IBMDSwitcherSerialPort_v9_6_1 IBMDSwitcherSerialPort_v9_6_1;
+
+#endif 	/* __IBMDSwitcherSerialPort_v9_6_1_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherSerialPortIterator_v9_6_1_FWD_DEFINED__
+#define __IBMDSwitcherSerialPortIterator_v9_6_1_FWD_DEFINED__
+typedef interface IBMDSwitcherSerialPortIterator_v9_6_1 IBMDSwitcherSerialPortIterator_v9_6_1;
+
+#endif 	/* __IBMDSwitcherSerialPortIterator_v9_6_1_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcher_v9_6_3_FWD_DEFINED__
+#define __IBMDSwitcher_v9_6_3_FWD_DEFINED__
+typedef interface IBMDSwitcher_v9_6_3 IBMDSwitcher_v9_6_3;
+
+#endif 	/* __IBMDSwitcher_v9_6_3_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherDiscovery_v9_6_3_FWD_DEFINED__
+#define __IBMDSwitcherDiscovery_v9_6_3_FWD_DEFINED__
+typedef interface IBMDSwitcherDiscovery_v9_6_3 IBMDSwitcherDiscovery_v9_6_3;
+
+#endif 	/* __IBMDSwitcherDiscovery_v9_6_3_FWD_DEFINED__ */
+
+
+#ifndef __CBMDSwitcherDiscovery_v9_6_3_FWD_DEFINED__
+#define __CBMDSwitcherDiscovery_v9_6_3_FWD_DEFINED__
+
+#ifdef __cplusplus
+typedef class CBMDSwitcherDiscovery_v9_6_3 CBMDSwitcherDiscovery_v9_6_3;
+#else
+typedef struct CBMDSwitcherDiscovery_v9_6_3 CBMDSwitcherDiscovery_v9_6_3;
+#endif /* __cplusplus */
+
+#endif 	/* __CBMDSwitcherDiscovery_v9_6_3_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcher_v9_8_3_FWD_DEFINED__
+#define __IBMDSwitcher_v9_8_3_FWD_DEFINED__
+typedef interface IBMDSwitcher_v9_8_3 IBMDSwitcher_v9_8_3;
+
+#endif 	/* __IBMDSwitcher_v9_8_3_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherDiscovery_v9_8_3_FWD_DEFINED__
+#define __IBMDSwitcherDiscovery_v9_8_3_FWD_DEFINED__
+typedef interface IBMDSwitcherDiscovery_v9_8_3 IBMDSwitcherDiscovery_v9_8_3;
+
+#endif 	/* __IBMDSwitcherDiscovery_v9_8_3_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherMixEffectBlock_v9_8_3_FWD_DEFINED__
+#define __IBMDSwitcherMixEffectBlock_v9_8_3_FWD_DEFINED__
+typedef interface IBMDSwitcherMixEffectBlock_v9_8_3 IBMDSwitcherMixEffectBlock_v9_8_3;
+
+#endif 	/* __IBMDSwitcherMixEffectBlock_v9_8_3_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherMixEffectBlockIterator_v9_8_3_FWD_DEFINED__
+#define __IBMDSwitcherMixEffectBlockIterator_v9_8_3_FWD_DEFINED__
+typedef interface IBMDSwitcherMixEffectBlockIterator_v9_8_3 IBMDSwitcherMixEffectBlockIterator_v9_8_3;
+
+#endif 	/* __IBMDSwitcherMixEffectBlockIterator_v9_8_3_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherInputAux_v9_8_3_FWD_DEFINED__
+#define __IBMDSwitcherInputAux_v9_8_3_FWD_DEFINED__
+typedef interface IBMDSwitcherInputAux_v9_8_3 IBMDSwitcherInputAux_v9_8_3;
+
+#endif 	/* __IBMDSwitcherInputAux_v9_8_3_FWD_DEFINED__ */
+
+
+#ifndef __CBMDSwitcherDiscovery_v9_8_3_FWD_DEFINED__
+#define __CBMDSwitcherDiscovery_v9_8_3_FWD_DEFINED__
+
+#ifdef __cplusplus
+typedef class CBMDSwitcherDiscovery_v9_8_3 CBMDSwitcherDiscovery_v9_8_3;
+#else
+typedef struct CBMDSwitcherDiscovery_v9_8_3 CBMDSwitcherDiscovery_v9_8_3;
+#endif /* __cplusplus */
+
+#endif 	/* __CBMDSwitcherDiscovery_v9_8_3_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherFairlightAnalogAudioInput_v10_0_FWD_DEFINED__
+#define __IBMDSwitcherFairlightAnalogAudioInput_v10_0_FWD_DEFINED__
+typedef interface IBMDSwitcherFairlightAnalogAudioInput_v10_0 IBMDSwitcherFairlightAnalogAudioInput_v10_0;
+
+#endif 	/* __IBMDSwitcherFairlightAnalogAudioInput_v10_0_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcher_v10_1_1_FWD_DEFINED__
+#define __IBMDSwitcher_v10_1_1_FWD_DEFINED__
+typedef interface IBMDSwitcher_v10_1_1 IBMDSwitcher_v10_1_1;
+
+#endif 	/* __IBMDSwitcher_v10_1_1_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherDiscovery_v10_1_1_FWD_DEFINED__
+#define __IBMDSwitcherDiscovery_v10_1_1_FWD_DEFINED__
+typedef interface IBMDSwitcherDiscovery_v10_1_1 IBMDSwitcherDiscovery_v10_1_1;
+
+#endif 	/* __IBMDSwitcherDiscovery_v10_1_1_FWD_DEFINED__ */
+
+
+#ifndef __CBMDSwitcherDiscovery_v10_1_1_FWD_DEFINED__
+#define __CBMDSwitcherDiscovery_v10_1_1_FWD_DEFINED__
+
+#ifdef __cplusplus
+typedef class CBMDSwitcherDiscovery_v10_1_1 CBMDSwitcherDiscovery_v10_1_1;
+#else
+typedef struct CBMDSwitcherDiscovery_v10_1_1 CBMDSwitcherDiscovery_v10_1_1;
+#endif /* __cplusplus */
+
+#endif 	/* __CBMDSwitcherDiscovery_v10_1_1_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcher_v10_2_1_FWD_DEFINED__
+#define __IBMDSwitcher_v10_2_1_FWD_DEFINED__
+typedef interface IBMDSwitcher_v10_2_1 IBMDSwitcher_v10_2_1;
+
+#endif 	/* __IBMDSwitcher_v10_2_1_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherDiscovery_v10_2_1_FWD_DEFINED__
+#define __IBMDSwitcherDiscovery_v10_2_1_FWD_DEFINED__
+typedef interface IBMDSwitcherDiscovery_v10_2_1 IBMDSwitcherDiscovery_v10_2_1;
+
+#endif 	/* __IBMDSwitcherDiscovery_v10_2_1_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherMixEffectBlock_v10_2_1_FWD_DEFINED__
+#define __IBMDSwitcherMixEffectBlock_v10_2_1_FWD_DEFINED__
+typedef interface IBMDSwitcherMixEffectBlock_v10_2_1 IBMDSwitcherMixEffectBlock_v10_2_1;
+
+#endif 	/* __IBMDSwitcherMixEffectBlock_v10_2_1_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherMixEffectBlockIterator_v10_2_1_FWD_DEFINED__
+#define __IBMDSwitcherMixEffectBlockIterator_v10_2_1_FWD_DEFINED__
+typedef interface IBMDSwitcherMixEffectBlockIterator_v10_2_1 IBMDSwitcherMixEffectBlockIterator_v10_2_1;
+
+#endif 	/* __IBMDSwitcherMixEffectBlockIterator_v10_2_1_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherStreamRTMP_v10_2_1_FWD_DEFINED__
+#define __IBMDSwitcherStreamRTMP_v10_2_1_FWD_DEFINED__
+typedef interface IBMDSwitcherStreamRTMP_v10_2_1 IBMDSwitcherStreamRTMP_v10_2_1;
+
+#endif 	/* __IBMDSwitcherStreamRTMP_v10_2_1_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherStreamRTMPCallback_v10_2_1_FWD_DEFINED__
+#define __IBMDSwitcherStreamRTMPCallback_v10_2_1_FWD_DEFINED__
+typedef interface IBMDSwitcherStreamRTMPCallback_v10_2_1 IBMDSwitcherStreamRTMPCallback_v10_2_1;
+
+#endif 	/* __IBMDSwitcherStreamRTMPCallback_v10_2_1_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherAudioRoutingOutput_v10_2_1_FWD_DEFINED__
+#define __IBMDSwitcherAudioRoutingOutput_v10_2_1_FWD_DEFINED__
+typedef interface IBMDSwitcherAudioRoutingOutput_v10_2_1 IBMDSwitcherAudioRoutingOutput_v10_2_1;
+
+#endif 	/* __IBMDSwitcherAudioRoutingOutput_v10_2_1_FWD_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherAudioRoutingOutputIterator_v10_2_1_FWD_DEFINED__
+#define __IBMDSwitcherAudioRoutingOutputIterator_v10_2_1_FWD_DEFINED__
+typedef interface IBMDSwitcherAudioRoutingOutputIterator_v10_2_1 IBMDSwitcherAudioRoutingOutputIterator_v10_2_1;
+
+#endif 	/* __IBMDSwitcherAudioRoutingOutputIterator_v10_2_1_FWD_DEFINED__ */
+
+
+#ifndef __CBMDSwitcherDiscovery_v10_2_1_FWD_DEFINED__
+#define __CBMDSwitcherDiscovery_v10_2_1_FWD_DEFINED__
+
+#ifdef __cplusplus
+typedef class CBMDSwitcherDiscovery_v10_2_1 CBMDSwitcherDiscovery_v10_2_1;
+#else
+typedef struct CBMDSwitcherDiscovery_v10_2_1 CBMDSwitcherDiscovery_v10_2_1;
+#endif /* __cplusplus */
+
+#endif 	/* __CBMDSwitcherDiscovery_v10_2_1_FWD_DEFINED__ */
+
+
 /* header files for imported files */
 #include "unknwn.h"
 
@@ -1914,6 +2415,12 @@ typedef /* [public][public][public][public][public][public][public] */ struct __
     unsigned char data[ 16 ];
     } 	BMDSwitcherHash;
 
+typedef /* [public][public][public][public][public] */ struct __MIDL___MIDL_itf_BMDSwitcherAPI_0000_0000_0002
+    {
+    BMDSwitcherInputId source;
+    BMDSwitcherInputId substitute;
+    } 	BMDSourceSubstitution;
+
 typedef long long BMDSwitcherAudioInputId;
 
 typedef long long BMDSwitcherFairlightAudioSourceId;
@@ -1933,6 +2440,14 @@ typedef unsigned int BMDSwitcherAudioRoutingOutputId;
 #if 0
 #endif
 typedef /* [v1_enum] */ 
+enum _BMDSwitcherArmState
+    {
+        bmdSwitcherArmStateUnarmed	= 0,
+        bmdSwitcherArmStateTemporarilyArmed	= 1,
+        bmdSwitcherArmStatePermanentlyArmed	= 2
+    } 	BMDSwitcherArmState;
+
+typedef /* [v1_enum] */ 
 enum _BMDSwitcherInputEventType
     {
         bmdSwitcherInputEventTypeShortNameChanged	= 0x73686e6d,
@@ -1942,7 +2457,8 @@ enum _BMDSwitcherInputEventType
         bmdSwitcherInputEventTypeIsPreviewTalliedChanged	= 0x69707274,
         bmdSwitcherInputEventTypeAvailableExternalPortTypesChanged	= 0x61657074,
         bmdSwitcherInputEventTypeCurrentExternalPortTypeChanged	= 0x63657074,
-        bmdSwitcherInputEventTypeInputCameraModelChanged	= 0x696e6d70
+        bmdSwitcherInputEventTypeInputCameraModelChanged	= 0x696e6d70,
+        bmdSwitcherInputEventTypeInputViscaIdChanged	= 0x696e7669
     } 	BMDSwitcherInputEventType;
 
 typedef /* [v1_enum] */ 
@@ -1959,6 +2475,7 @@ enum _BMDSwitcherPortType
         bmdSwitcherPortTypeAuxOutput	= 0x6175786f,
         bmdSwitcherPortTypeKeyCutOutput	= 0x6b63746f,
         bmdSwitcherPortTypeMultiview	= 0x6d6c7677,
+        bmdSwitcherPortTypeAudioMonitor	= 0x6175646d,
         bmdSwitcherPortTypeExternalDirect	= 0x65646972
     } 	BMDSwitcherPortType;
 
@@ -1977,7 +2494,10 @@ enum _BMDSwitcherExternalPortType
         bmdSwitcherExternalPortTypeTSJack	= 0x200,
         bmdSwitcherExternalPortTypeMADI	= 0x400,
         bmdSwitcherExternalPortTypeTRS	= 0x800,
-        bmdSwitcherExternalPortTypeRJ45	= 0x1000
+        bmdSwitcherExternalPortTypeRJ45	= 0x1000,
+        bmdSwitcherExternalPortTypeStreaming	= 0x2000,
+        bmdSwitcherExternalPortTypeDeckLink	= 0x4000,
+        bmdSwitcherExternalPortTypeUSB	= 0x8000
     } 	BMDSwitcherExternalPortType;
 
 typedef /* [v1_enum] */ 
@@ -1989,12 +2509,19 @@ enum _BMDSwitcherInputAvailability
         bmdSwitcherInputAvailabilityMixEffectBlock3	= 0x100,
         bmdSwitcherInputAvailabilityAux1Output	= 0x1000,
         bmdSwitcherInputAvailabilityAux2Output	= 0x2000,
+        bmdSwitcherInputAvailabilityWebcamOut	= 0x4000,
         bmdSwitcherInputAvailabilityAuxOutputs	= 0x4,
         bmdSwitcherInputAvailabilityMultiView	= 0x8,
         bmdSwitcherInputAvailabilitySuperSourceArt	= 0x10,
         bmdSwitcherInputAvailabilitySuperSourceBox	= 0x20,
         bmdSwitcherInputAvailabilityInputCut	= 0x40
     } 	BMDSwitcherInputAvailability;
+
+typedef /* [v1_enum] */ 
+enum _BMDSwitcherInputIdConstant
+    {
+        bmdSwitcherInputIdNone	= 0xffff
+    } 	BMDSwitcherInputIdConstant;
 
 typedef /* [v1_enum] */ 
 enum _BMDSwitcherEventType
@@ -2006,13 +2533,18 @@ enum _BMDSwitcherEventType
         bmdSwitcherEventTypePowerStatusChanged	= 0x73657077,
         bmdSwitcherEventTypeDisconnected	= 0x73656469,
         bmdSwitcherEventType3GSDIOutputLevelChanged	= 0x73653367,
+        bmdSwitcherEventTypeColorimetryModeChanged	= 0x636f6c6d,
         bmdSwitcherEventTypeTimeCodeChanged	= 0x73657463,
         bmdSwitcherEventTypeTimeCodeLockedChanged	= 0x74636c63,
         bmdSwitcherEventTypeTimeCodeExternalChanged	= 0x74636578,
         bmdSwitcherEventTypeTimeCodeModeChanged	= 0x74636d63,
+        bmdSwitcherEventTypeTimecodeSdiOutputEnabledChanged	= 0x74637363,
         bmdSwitcherEventTypeSuperSourceCascadeChanged	= 0x73736363,
         bmdSwitcherEventTypeAutoVideoModeChanged	= 0x6169766d,
-        bmdSwitcherEventTypeAutoVideoModeDetectedChanged	= 0x61766d64
+        bmdSwitcherEventTypeAutoVideoModeDetectedChanged	= 0x61766d64,
+        bmdSwitcherEventTypeFadeToBlackEnabledChanged	= 0x66626543,
+        bmdSwitcherEventTypeDskTallyOverrideEnabledChanged	= 0x6f746543,
+        bmdSwitcherEventTypeExternalAudioControlActiveChanged	= 0x65616361
     } 	BMDSwitcherEventType;
 
 typedef /* [v1_enum] */ 
@@ -2028,6 +2560,13 @@ enum _BMDSwitcherInputAuxEventType
     {
         bmdSwitcherInputAuxEventTypeInputSourceChanged	= 0x69707343
     } 	BMDSwitcherInputAuxEventType;
+
+typedef /* [v1_enum] */ 
+enum _BMDSwitcherInputAuxShadowEventType
+    {
+        bmdSwitcherInputAuxShadowEventTypeEnabledChanged	= 0x73617365,
+        bmdSwitcherInputAuxShadowEventTypeSubstitutionsChanged	= 0x73617373
+    } 	BMDSwitcherInputAuxShadowEventType;
 
 typedef /* [v1_enum] */ 
 enum _BMDSwitcherSuperSourceBoxEventType
@@ -2073,6 +2612,21 @@ enum _BMDSwitcherSuperSourceBorderEventType
         bmdSwitcherSuperSourceBorderEventTypeLightSourceDirectionChanged	= 0x6c736443,
         bmdSwitcherSuperSourceBorderEventTypeLightSourceAltitudeChanged	= 0x6c736143
     } 	BMDSwitcherSuperSourceBorderEventType;
+
+typedef /* [v1_enum] */ 
+enum _BMDSwitcherSuperSourceBoxBorderEventType
+    {
+        bmdSwitcherSuperSourceBoxBorderEventTypeEnabledChanged	= 0x656e6243,
+        bmdSwitcherSuperSourceBoxBorderEventTypeWidthOutHorizontalChanged	= 0x776f6843,
+        bmdSwitcherSuperSourceBoxBorderEventTypeWidthOutVerticalChanged	= 0x776f7643,
+        bmdSwitcherSuperSourceBoxBorderEventTypeWidthInLeftChanged	= 0x77696c43,
+        bmdSwitcherSuperSourceBoxBorderEventTypeWidthInRightChanged	= 0x77697243,
+        bmdSwitcherSuperSourceBoxBorderEventTypeWidthInTopChanged	= 0x77697443,
+        bmdSwitcherSuperSourceBoxBorderEventTypeWidthInBottomChanged	= 0x77696243,
+        bmdSwitcherSuperSourceBoxBorderEventTypeHueChanged	= 0x68756543,
+        bmdSwitcherSuperSourceBoxBorderEventTypeSaturationChanged	= 0x73617443,
+        bmdSwitcherSuperSourceBoxBorderEventTypeLumaChanged	= 0x6c756d43
+    } 	BMDSwitcherSuperSourceBoxBorderEventType;
 
 typedef /* [v1_enum] */ 
 enum _BMDSwitcherBorderBevelOption
@@ -2173,8 +2727,17 @@ enum _BMDSwitcherMixEffectBlockEventType
         bmdSwitcherMixEffectBlockEventTypeInputAvailabilityMaskChanged	= 0x61766d43,
         bmdSwitcherMixEffectBlockEventTypeFadeToBlackRateChanged	= 0x66627243,
         bmdSwitcherMixEffectBlockEventTypeFadeToBlackFullyBlackChanged	= 0x66626243,
-        bmdSwitcherMixEffectBlockEventTypeFadeToBlackInTransitionChanged	= 0x66627443
+        bmdSwitcherMixEffectBlockEventTypeFadeToBlackInTransitionChanged	= 0x66627443,
+        bmdSwitcherMixEffectBlockEventTypeTallyConfigChanged	= 0x6d657463,
+        bmdSwitcherMixEffectBlockEventTypeArmStateChanged	= 0x6d656143
     } 	BMDSwitcherMixEffectBlockEventType;
+
+typedef /* [v1_enum] */ 
+enum _BMDSwitcherMixEffectBlockTallyEnabledFlags
+    {
+        bmdSwitcherMixEffectBlockProgramTallyEnabled	= 0x1,
+        bmdSwitcherMixEffectBlockPreviewTallyEnabled	= 0x2
+    } 	BMDSwitcherMixEffectBlockTallyEnabledFlags;
 
 typedef /* [v1_enum] */ 
 enum _BMDSwitcherAudioMonitorOutputEventType
@@ -2373,7 +2936,8 @@ typedef /* [v1_enum] */
 enum _BMDSwitcherFairlightAnalogAudioInputEventType
     {
         bmdSwitcherFairlightAnalogAudioInputEventTypeLevelChanged	= 0x61616c43,
-        bmdSwitcherFairlightAnalogAudioInputEventTypePowerModeChanged	= 0x61616d43
+        bmdSwitcherFairlightAnalogAudioInputEventTypePowerModeChanged	= 0x61616d43,
+        bmdSwitcherFairlightAnalogAudioInputEventTypePadEnabledChanged	= 0x61617043
     } 	BMDSwitcherFairlightAnalogAudioInputEventType;
 
 typedef /* [v1_enum] */ 
@@ -2422,10 +2986,10 @@ enum _BMDSwitcherFairlightAudioHeadphoneOutputEventType
 typedef /* [v1_enum] */ 
 enum _BMDSwitcherFairlightAudioAuxOutputInputId
     {
-        BMDSwitcherFairlightAudioMixerAuxOutMixerInputIdProgram	= 0x61696950,
-        BMDSwitcherFairlightAudioMixerAuxOutMixerInputIdMicrophone	= 0x6169694d,
-        BMDSwitcherFairlightAudioMixerAuxOutMixerInputIdProductionTalkback	= 0x61696954,
-        BMDSwitcherFairlightAudioMixerAuxOutMixerInputIdEngineeringTalkback	= 0x61696945
+        BMDSwitcherFairlightAudioAuxOutputInputIdProgram	= 0x61696950,
+        BMDSwitcherFairlightAudioAuxOutputInputIdMicrophone	= 0x6169694d,
+        BMDSwitcherFairlightAudioAuxOutputInputIdProductionTalkback	= 0x61696954,
+        BMDSwitcherFairlightAudioAuxOutputInputIdEngineeringTalkback	= 0x61696945
     } 	BMDSwitcherFairlightAudioAuxOutputInputId;
 
 typedef /* [v1_enum] */ 
@@ -2643,6 +3207,13 @@ enum _BMDSwitcherPatternStyle
     } 	BMDSwitcherPatternStyle;
 
 typedef /* [v1_enum] */ 
+enum _BMDSwitcherMixEffectBlockShadowEventType
+    {
+        bmdSwitcherMixEffectBlockShadowEventTypeEnabledChanged	= 0x73627365,
+        bmdSwitcherMixEffectBlockShadowEventTypeSubstitutionsChanged	= 0x73627373
+    } 	BMDSwitcherMixEffectBlockShadowEventType;
+
+typedef /* [v1_enum] */ 
 enum _BMDSwitcherVideoMode
     {
         bmdSwitcherVideoMode525i5994NTSC	= 0x6e747363,
@@ -2667,14 +3238,18 @@ enum _BMDSwitcherVideoMode
         bmdSwitcherVideoMode4KHDp24	= 0x34483234,
         bmdSwitcherVideoMode4KHDp25	= 0x34483235,
         bmdSwitcherVideoMode4KHDp2997	= 0x34483239,
+        bmdSwitcherVideoMode4KHDp30	= 0x34483330,
         bmdSwitcherVideoMode4KHDp50	= 0x34483530,
         bmdSwitcherVideoMode4KHDp5994	= 0x34483539,
+        bmdSwitcherVideoMode4KHDp60	= 0x34483630,
         bmdSwitcherVideoMode8KHDp2398	= 0x38483233,
         bmdSwitcherVideoMode8KHDp24	= 0x38483234,
         bmdSwitcherVideoMode8KHDp25	= 0x38483235,
         bmdSwitcherVideoMode8KHDp2997	= 0x38483239,
+        bmdSwitcherVideoMode8KHDp30	= 0x38483330,
         bmdSwitcherVideoMode8KHDp50	= 0x38483530,
-        bmdSwitcherVideoMode8KHDp5994	= 0x38483539
+        bmdSwitcherVideoMode8KHDp5994	= 0x38483539,
+        bmdSwitcherVideoMode8KHDp60	= 0x38483630
     } 	BMDSwitcherVideoMode;
 
 typedef /* [v1_enum] */ 
@@ -2691,6 +3266,17 @@ enum _BMDSwitcher3GSDIOutputLevel
         bmdSwitcher3GSDIOutputLevelA	= 0x33677361,
         bmdSwitcher3GSDIOutputLevelB	= 0x33677362
     } 	BMDSwitcher3GSDIOutputLevel;
+
+typedef /* [v1_enum] */ 
+enum _BMDSwitcherColorimetryMode
+    {
+        bmdSwitcherColorimetryModeRec601_SDR	= 0x63367364,
+        bmdSwitcherColorimetryModeRec709_SDR	= 0x63377364,
+        bmdSwitcherColorimetryModeRec2020_SDR	= 0x63323273,
+        bmdSwitcherColorimetryModeRec2020_HLG	= 0x63323268,
+        bmdSwitcherColorimetryModeRec2020_PQ	= 0x63323270,
+        bmdSwitcherColorimetryModeAutomatic	= 0x63417574
+    } 	BMDSwitcherColorimetryMode;
 
 typedef /* [v1_enum] */ 
 enum _BMDSwitcherPowerStatus
@@ -2806,8 +3392,19 @@ enum _BMDSwitcherMultiViewEventType
         bmdSwitcherMultiViewEventTypeVuMeterOpacityChanged	= 0x766d6f43,
         bmdSwitcherMultiViewEventTypeCurrentInputSupportsSafeAreaChanged	= 0x73617343,
         bmdSwitcherMultiViewEventTypeSafeAreaEnabledChanged	= 0x73616543,
-        bmdSwitcherMultiViewEventTypeProgramPreviewSwappedChanged	= 0x70707343
+        bmdSwitcherMultiViewEventTypeSafeAreaTypeChanged	= 0x73615443,
+        bmdSwitcherMultiViewEventTypeProgramPreviewSwappedChanged	= 0x70707343,
+        bmdSwitcherMultiViewEventTypeOverlayAvailabilityChanged	= 0x6f764143,
+        bmdSwitcherMultiViewEventTypeOverlayVisibilityChanged	= 0x6f766943,
+        bmdSwitcherMultiViewEventTypeBorderColorChanged	= 0x6f766343
     } 	BMDSwitcherMultiViewEventType;
+
+typedef /* [v1_enum] */ 
+enum _BMDSwitcherMultiViewSafeAreaType
+    {
+        bmdSwitcherMultiViewSafeAreaTypeAspect16x9	= 0x1,
+        bmdSwitcherMultiViewSafeAreaTypeAspect9x16	= 0x2
+    } 	BMDSwitcherMultiViewSafeAreaType;
 
 typedef /* [v1_enum] */ 
 enum _BMDSwitcherDownstreamKeyEventType
@@ -2881,9 +3478,17 @@ enum _BMDSwitcherRecordDiskStatus
     } 	BMDSwitcherRecordDiskStatus;
 
 typedef /* [v1_enum] */ 
+enum _BMDSwitcherRecordDiskProperties
+    {
+        bmdSwitcherRecordDiskPropertySlowDisk	= 0x1,
+        bmdSwitcherRecordDiskPropertySlowConnection	= 0x2
+    } 	BMDSwitcherRecordDiskProperties;
+
+typedef /* [v1_enum] */ 
 enum _BMDSwitcherRecordDiskEventType
     {
         bmdSwitcherRecordDiskEventTypeStatusChanged	= 0x72647363,
+        bmdSwitcherRecordDiskEventTypePropertiesChanged	= 0x72647063,
         bmdSwitcherRecordDiskEventTypeRecordingTimeAvailableChanged	= 0x72647463,
         bmdSwitcherRecordDiskEventTypeVolumeNameChanged	= 0x72647663
     } 	BMDSwitcherRecordDiskEventType;
@@ -2897,7 +3502,9 @@ enum _BMDSwitcherRecordAVEventType
         bmdSwitcherRecordAVEventTypeDurationChanged	= 0x72647563,
         bmdSwitcherRecordAVEventTypeActiveDiskIndexChanged	= 0x726d6163,
         bmdSwitcherRecordAVEventTypeTotalRecordingTimeAvailableChanged	= 0x726d7463,
-        bmdSwitcherRecordAVEventTypeRecordAllISOInputsChanged	= 0x69737261
+        bmdSwitcherRecordAVEventTypeRecordAllISOInputsChanged	= 0x69737261,
+        bmdSwitcherRecordAVEventTypeRecordingAvailabilityChanged	= 0x726d6176,
+        bmdSwitcherRecordAVEventTypeISOAvailabilityChanged	= 0x69736176
     } 	BMDSwitcherRecordAVEventType;
 
 typedef /* [v1_enum] */ 
@@ -2935,13 +3542,41 @@ enum _BMDSwitcherStreamRTMPEventType
         bmdSwitcherStreamRTMPEventTypeKeyChanged	= 0x72736b63,
         bmdSwitcherStreamRTMPEventTypeVideoBitratesChanged	= 0x72736263,
         bmdSwitcherStreamRTMPEventTypeAudioBitratesChanged	= 0x72616263,
+        bmdSwitcherStreamRTMPEventTypeDownConvertChanged	= 0x72646363,
         bmdSwitcherStreamRTMPEventTypeEncodingBitrateChanged	= 0x72736563,
         bmdSwitcherStreamRTMPEventTypeCacheUsedChanged	= 0x72736363,
         bmdSwitcherStreamRTMPEventTypeTimecodeChanged	= 0x72736463,
         bmdSwitcherStreamRTMPEventTypeDurationChanged	= 0x72736475,
         bmdSwitcherStreamRTMPEventTypeAuthenticationChanged	= 0x72736163,
-        bmdSwitcherStreamRTMPEventTypeLowLatencyChanged	= 0x6c6c7463
+        bmdSwitcherStreamRTMPEventTypeLowLatencyChanged	= 0x6c6c7463,
+        bmdSwitcherStreamRTMPEventTypeSRTExtensionsChanged	= 0x73696563,
+        bmdSwitcherStreamRTMPEventTypeAvailabilityChanged	= 0x72746163,
+        bmdSwitcherStreamRTMPEventTypeProfileChanged	= 0x73667063
     } 	BMDSwitcherStreamRTMPEventType;
+
+typedef /* [v1_enum] */ 
+enum _BMDSwitcherCloudStreamDestinationConfigurationEventType
+    {
+        bmdSwitcherCloudStreamDestinationConfigurationEventAdded	= 0x63736461,
+        bmdSwitcherCloudStreamDestinationConfigurationEventRemoved	= 0x63736472
+    } 	BMDSwitcherCloudStreamDestinationConfigurationEventType;
+
+typedef /* [v1_enum] */ 
+enum _BMDSwitcherCloudStreamDestinationEventType
+    {
+        bmdSwitcherCloudStreamDestinationEventNameChanged	= 0x6373736e,
+        bmdSwitcherCloudStreamDestinationEventRouterNameChanged	= 0x6373726e,
+        bmdSwitcherCloudStreamDestinationEventClaimStatusChanged	= 0x63736373
+    } 	BMDSwitcherCloudStreamDestinationEventType;
+
+typedef /* [v1_enum] */ 
+enum _BMDSwitcherCloudStreamRouterSlotClaimStatus
+    {
+        bmdSwitcherCloudStreamRouterSlotUnclaimed	= 0x756e636c,
+        bmdSwitcherCloudStreamRouterSlotClaimedByUs	= 0x636c7573,
+        bmdSwitcherCloudStreamRouterSlotClaimedByOther	= 0x636c6f74,
+        bmdSwitcherCloudStreamRouterSlotClaiming	= 0x636c7072
+    } 	BMDSwitcherCloudStreamRouterSlotClaimStatus;
 
 typedef /* [v1_enum] */ 
 enum _BMDSwitcherRemoteSourceConfigurationSourceEventType
@@ -2992,6 +3627,12 @@ enum _BMDSwitcherRemoteSourceExternalEventType
     } 	BMDSwitcherRemoteSourceExternalEventType;
 
 typedef /* [v1_enum] */ 
+enum _BMDSwitcherRemoteSourceCloudEventType
+    {
+        bmdSwitcherRemoteSourceCloudEventTypeChanged	= 0x72736363
+    } 	BMDSwitcherRemoteSourceCloudEventType;
+
+typedef /* [v1_enum] */ 
 enum _BMDSwitcherStreamRTMPState
     {
         bmdSwitcherStreamRTMPStateIdle	= 0x72747369,
@@ -3007,6 +3648,20 @@ enum _BMDSwitcherStreamRTMPError
         bmdSwitcherStreamRTMPErrorInvalidState	= 0x72746569,
         bmdSwitcherStreamRTMPErrorUnknown	= 0x72746575
     } 	BMDSwitcherStreamRTMPError;
+
+typedef /* [v1_enum] */ 
+enum _BMDSwitcherVideoCodec
+    {
+        BMDSwitcherVideoCodecH264	= 0x76636834,
+        BMDSwitcherVideoCodecH265	= 0x76636835
+    } 	BMDSwitcherVideoCodec;
+
+typedef /* [v1_enum] */ 
+enum _BMDSwitcherStreamDownConvertMode
+    {
+        bmdSwitcherStreamDownConvertModeNone	= 0x7364636e,
+        bmdSwitcherStreamDownConvertModeHD1080	= 0x73646368
+    } 	BMDSwitcherStreamDownConvertMode;
 
 typedef /* [v1_enum] */ 
 enum _BMDSwitcherCameraControlEventType
@@ -3071,10 +3726,65 @@ enum _BMDSwitcherSerialPortFunction
     } 	BMDSwitcherSerialPortFunction;
 
 typedef /* [v1_enum] */ 
+enum _BMDSwitcherSerialPortBaudRate
+    {
+        bmdSwitcherSerialPortBaudRate9600	= 9600,
+        bmdSwitcherSerialPortBaudRate38400	= 38400
+    } 	BMDSwitcherSerialPortBaudRate;
+
+typedef /* [v1_enum] */ 
 enum _BMDSwitcherSerialPortEventType
     {
-        bmdSwitcherSerialPortEventTypeFunctionChanged	= 0x73706663
+        bmdSwitcherSerialPortEventTypeFunctionChanged	= 0x73706663,
+        bmdSwitcherSerialPortEventTypeBaudRateChanged	= 0x73706243
     } 	BMDSwitcherSerialPortEventType;
+
+typedef /* [v1_enum] */ 
+enum _BMDSwitcherViscaEventType
+    {
+        bmdSwitcherViscaEventTypeDeviceAdded	= 0x76736341,
+        bmdSwitcherViscaEventTypeDeviceRemoved	= 0x76736352,
+        bmdSwitcherViscaEventTypeIPPingResponse	= 0x76736350
+    } 	BMDSwitcherViscaEventType;
+
+typedef /* [v1_enum] */ 
+enum _BMDSwitcherViscaDeviceId
+    {
+        bmdSwitcherViscaDeviceIdNone	= 0xffffffff
+    } 	BMDSwitcherViscaDeviceId;
+
+typedef /* [v1_enum] */ 
+enum _BMDSwitcherViscaDeviceConnectionType
+    {
+        bmdSwitcherViscaDeviceConnectionTypeIP	= 0x76736369,
+        bmdSwitcherViscaDeviceConnectionTypeSerial	= 0x76736373
+    } 	BMDSwitcherViscaDeviceConnectionType;
+
+typedef /* [v1_enum] */ 
+enum _BMDSwitcherViscaDeviceState
+    {
+        bmdSwitcherViscaDeviceStateDisconnected	= 0x76737361,
+        bmdSwitcherViscaDeviceStateConnecting	= 0x76737375,
+        bmdSwitcherViscaDeviceStateConnected	= 0x76737364
+    } 	BMDSwitcherViscaDeviceState;
+
+typedef /* [v1_enum] */ 
+enum _BMDSwitcherViscaDeviceEventType
+    {
+        bmdSwitcherViscaDeviceEventTypeStateChanged	= 0x76646563,
+        bmdSwitcherViscaDeviceEventTypeNameChanged	= 0x7664656e,
+        bmdSwitcherViscaDeviceEventTypeEnabledChanged	= 0x76646565,
+        bmdSwitcherViscaDeviceEventTypeURLChanged	= 0x76647563
+    } 	BMDSwitcherViscaDeviceEventType;
+
+typedef /* [v1_enum] */ 
+enum _BMDSwitcherViscaPingResult
+    {
+        bmdSwitcherViscaPingResultSuccess	= 0x76707273,
+        bmdSwitcherViscaPingResultTimeout	= 0x76707274,
+        bmdSwitcherViscaPingResultUnreachable	= 0x76707275,
+        bmdSwitcherViscaPingResultAddressConflict	= 0x76707263
+    } 	BMDSwitcherViscaPingResult;
 
 typedef /* [v1_enum] */ 
 enum _BMDSwitcherHyperDeckClipEventType
@@ -3115,7 +3825,9 @@ enum _BMDSwitcherHyperDeckEventType
         bmdSwitcherHyperDeckEventTypeSingleClipPlaybackChanged	= 0x656d6743,
         bmdSwitcherHyperDeckEventTypeAutoRollOnTakeChanged	= 0x656d4143,
         bmdSwitcherHyperDeckEventTypeAutoRollOnTakeFrameDelayChanged	= 0x656d4443,
-        bmdSwitcherHyperDeckEventTypeNetworkAddressChanged	= 0x656d6e43
+        bmdSwitcherHyperDeckEventTypeNetworkAddressChanged	= 0x656d6e43,
+        bmdSwitcherHyperDeckEventTypeModelChanged	= 0x656d6243,
+        bmdSwitcherHyperDeckEventTypeStorageMediaInfoChanged	= 0x656d6543
     } 	BMDSwitcherHyperDeckEventType;
 
 typedef /* [v1_enum] */ 
@@ -3239,7 +3951,10 @@ enum _BMDSwitcherAudioInternalPortType
         bmdSwitcherAudioInternalPortTypeMonitor	= 0x61696d6f,
         bmdSwitcherAudioInternalPortTypeMadi	= 0x61696d64,
         bmdSwitcherAudioInternalPortTypeAuxOut	= 0x6169616f,
-        bmdSwitcherAudioInternalPortTypeAudioAuxOut	= 0x61696161
+        bmdSwitcherAudioInternalPortTypeAudioAuxOut	= 0x61696161,
+        bmdSwitcherAudioInternalPortTypeReturnStreaming	= 0x61697273,
+        bmdSwitcherAudioInternalPortTypeMixMinus	= 0x61696d6d,
+        bmdSwitcherAudioInternalPortTypeUSB	= 0x61697562
     } 	BMDSwitcherAudioInternalPortType;
 
 typedef /* [v1_enum] */ 
@@ -3256,6 +3971,58 @@ enum _BMDSwitcherAudioRoutingOutputEventType
         bmdSwitcherAudioRoutingOutputEventTypeNameDefaultChanged	= 0x41524f44,
         bmdSwitcherAudioRoutingOutputEventTypeSourceChanged	= 0x41524f53
     } 	BMDSwitcherAudioRoutingOutputEventType;
+
+typedef /* [v1_enum] */ 
+enum _BMDSwitcherFairlightAudioLoudnessScaleRange
+    {
+        bmdSwitcherFairlightAudioLoudnessScaleRangeEBU9	= 0x65627539,
+        bmdSwitcherFairlightAudioLoudnessScaleRangeEBU18	= 0x65623138
+    } 	BMDSwitcherFairlightAudioLoudnessScaleRange;
+
+typedef /* [v1_enum] */ 
+enum _BMDSwitcherFairlightAudioLoudnessMetersEventType
+    {
+        bmdSwitcherFairlightAudioLoudnessMetersEventTypeStandardIndexChanged	= 0x73746443,
+        bmdSwitcherFairlightAudioLoudnessMetersEventTypeScaleRangeChanged	= 0x72616e43,
+        bmdSwitcherFairlightAudioLoudnessMetersEventTypeAbsoluteChanged	= 0x61627343,
+        bmdSwitcherFairlightAudioLoudnessMetersEventTypeTargetChanged	= 0x74617243
+    } 	BMDSwitcherFairlightAudioLoudnessMetersEventType;
+
+typedef /* [v1_enum] */ 
+enum _BMDSwitcherUSBPortEventType
+    {
+        bmdSwitcherUSBPortEventTypeFunctionChanged	= 0x75706663
+    } 	BMDSwitcherUSBPortEventType;
+
+typedef /* [v1_enum] */ 
+enum _BMDSwitcherUSBPortFunction
+    {
+        bmdSwitcherUSBPortFunctionWebcam	= 0x7762636d,
+        bmdSwitcherUSBPortFunctionUSBAudio	= 0x75736261
+    } 	BMDSwitcherUSBPortFunction;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3582,6 +4349,46 @@ enum _BMDSwitcherFairlightAudioInputXLREventType_v8_1
     {
         bmdSwitcherFairlightAudioInputXLREventTypeRCAToXLREnabledChanged_v8_1	= 0x72747843
     } 	BMDSwitcherFairlightAudioInputXLREventType_v8_1;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7783,7 +8590,7 @@ EXTERN_C const IID IID_IBMDSwitcherFairlightAnalogAudioInput;
 
 #if defined(__cplusplus) && !defined(CINTERFACE)
     
-    MIDL_INTERFACE("7103C039-96F5-46C0-B2AF-A7FFFFFBB4F2")
+    MIDL_INTERFACE("46FF85E1-74B5-4B3F-928E-19DECF7A96DE")
     IBMDSwitcherFairlightAnalogAudioInput : public IUnknown
     {
     public:
@@ -7804,6 +8611,15 @@ EXTERN_C const IID IID_IBMDSwitcherFairlightAnalogAudioInput;
         
         virtual HRESULT STDMETHODCALLTYPE SetMicPowerMode( 
             /* [in] */ BMDSwitcherFairlightAudioAnalogInputMicPowerMode powerMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportAnalogMicPad( 
+            /* [out] */ BOOL *hasAnalogMicPad) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAnalogMicPadEnabled( 
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetAnalogMicPadEnabled( 
+            /* [in] */ BOOL enabled) = 0;
         
         virtual HRESULT STDMETHODCALLTYPE AddCallback( 
             /* [in] */ IBMDSwitcherFairlightAnalogAudioInputCallback *callback) = 0;
@@ -7865,6 +8681,21 @@ EXTERN_C const IID IID_IBMDSwitcherFairlightAnalogAudioInput;
             IBMDSwitcherFairlightAnalogAudioInput * This,
             /* [in] */ BMDSwitcherFairlightAudioAnalogInputMicPowerMode powerMode);
         
+        DECLSPEC_XFGVIRT(IBMDSwitcherFairlightAnalogAudioInput, DoesSupportAnalogMicPad)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportAnalogMicPad )( 
+            IBMDSwitcherFairlightAnalogAudioInput * This,
+            /* [out] */ BOOL *hasAnalogMicPad);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherFairlightAnalogAudioInput, GetAnalogMicPadEnabled)
+        HRESULT ( STDMETHODCALLTYPE *GetAnalogMicPadEnabled )( 
+            IBMDSwitcherFairlightAnalogAudioInput * This,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherFairlightAnalogAudioInput, SetAnalogMicPadEnabled)
+        HRESULT ( STDMETHODCALLTYPE *SetAnalogMicPadEnabled )( 
+            IBMDSwitcherFairlightAnalogAudioInput * This,
+            /* [in] */ BOOL enabled);
+        
         DECLSPEC_XFGVIRT(IBMDSwitcherFairlightAnalogAudioInput, AddCallback)
         HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
             IBMDSwitcherFairlightAnalogAudioInput * This,
@@ -7915,6 +8746,15 @@ EXTERN_C const IID IID_IBMDSwitcherFairlightAnalogAudioInput;
 
 #define IBMDSwitcherFairlightAnalogAudioInput_SetMicPowerMode(This,powerMode)	\
     ( (This)->lpVtbl -> SetMicPowerMode(This,powerMode) ) 
+
+#define IBMDSwitcherFairlightAnalogAudioInput_DoesSupportAnalogMicPad(This,hasAnalogMicPad)	\
+    ( (This)->lpVtbl -> DoesSupportAnalogMicPad(This,hasAnalogMicPad) ) 
+
+#define IBMDSwitcherFairlightAnalogAudioInput_GetAnalogMicPadEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> GetAnalogMicPadEnabled(This,enabled) ) 
+
+#define IBMDSwitcherFairlightAnalogAudioInput_SetAnalogMicPadEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> SetAnalogMicPadEnabled(This,enabled) ) 
 
 #define IBMDSwitcherFairlightAnalogAudioInput_AddCallback(This,callback)	\
     ( (This)->lpVtbl -> AddCallback(This,callback) ) 
@@ -15989,6 +16829,270 @@ EXTERN_C const IID IID_IBMDSwitcherTransitionParameters;
 #endif 	/* __IBMDSwitcherTransitionParameters_INTERFACE_DEFINED__ */
 
 
+#ifndef __IBMDSwitcherMixEffectBlockShadowCallback_INTERFACE_DEFINED__
+#define __IBMDSwitcherMixEffectBlockShadowCallback_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherMixEffectBlockShadowCallback */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherMixEffectBlockShadowCallback;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("0A8E6042-10E6-46A8-979A-3B52DDB06AA5")
+    IBMDSwitcherMixEffectBlockShadowCallback : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE Notify( 
+            /* [in] */ BMDSwitcherMixEffectBlockShadowEventType eventType) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherMixEffectBlockShadowCallbackVtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherMixEffectBlockShadowCallback * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherMixEffectBlockShadowCallback * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherMixEffectBlockShadowCallback * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlockShadowCallback, Notify)
+        HRESULT ( STDMETHODCALLTYPE *Notify )( 
+            IBMDSwitcherMixEffectBlockShadowCallback * This,
+            /* [in] */ BMDSwitcherMixEffectBlockShadowEventType eventType);
+        
+        END_INTERFACE
+    } IBMDSwitcherMixEffectBlockShadowCallbackVtbl;
+
+    interface IBMDSwitcherMixEffectBlockShadowCallback
+    {
+        CONST_VTBL struct IBMDSwitcherMixEffectBlockShadowCallbackVtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherMixEffectBlockShadowCallback_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherMixEffectBlockShadowCallback_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherMixEffectBlockShadowCallback_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherMixEffectBlockShadowCallback_Notify(This,eventType)	\
+    ( (This)->lpVtbl -> Notify(This,eventType) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherMixEffectBlockShadowCallback_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherMixEffectBlockShadow_INTERFACE_DEFINED__
+#define __IBMDSwitcherMixEffectBlockShadow_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherMixEffectBlockShadow */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherMixEffectBlockShadow;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("9D864712-26BD-421A-A19E-8384CC0528A9")
+    IBMDSwitcherMixEffectBlockShadow : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE GetShadowedMixEffectBlockIndex( 
+            /* [out] */ unsigned int *meBlockIndex) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetEnabled( 
+            /* [in] */ BOOL enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetEnabled( 
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetSubstitution( 
+            /* [in] */ BMDSwitcherInputId source,
+            /* [in] */ BMDSwitcherInputId substitute) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetSubstitution( 
+            /* [in] */ BMDSwitcherInputId source,
+            /* [out] */ BMDSwitcherInputId *substitute) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetSubstitutions( 
+            /* [in] */ unsigned int count,
+            /* [in] */ const BMDSourceSubstitution *substitutes) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetSubstitutions( 
+            /* [out][in] */ unsigned int *count,
+            /* [out] */ BMDSourceSubstitution *substitutes) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherMixEffectBlockShadowCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherMixEffectBlockShadowCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherMixEffectBlockShadowVtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherMixEffectBlockShadow * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherMixEffectBlockShadow * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherMixEffectBlockShadow * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlockShadow, GetShadowedMixEffectBlockIndex)
+        HRESULT ( STDMETHODCALLTYPE *GetShadowedMixEffectBlockIndex )( 
+            IBMDSwitcherMixEffectBlockShadow * This,
+            /* [out] */ unsigned int *meBlockIndex);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlockShadow, SetEnabled)
+        HRESULT ( STDMETHODCALLTYPE *SetEnabled )( 
+            IBMDSwitcherMixEffectBlockShadow * This,
+            /* [in] */ BOOL enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlockShadow, GetEnabled)
+        HRESULT ( STDMETHODCALLTYPE *GetEnabled )( 
+            IBMDSwitcherMixEffectBlockShadow * This,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlockShadow, SetSubstitution)
+        HRESULT ( STDMETHODCALLTYPE *SetSubstitution )( 
+            IBMDSwitcherMixEffectBlockShadow * This,
+            /* [in] */ BMDSwitcherInputId source,
+            /* [in] */ BMDSwitcherInputId substitute);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlockShadow, GetSubstitution)
+        HRESULT ( STDMETHODCALLTYPE *GetSubstitution )( 
+            IBMDSwitcherMixEffectBlockShadow * This,
+            /* [in] */ BMDSwitcherInputId source,
+            /* [out] */ BMDSwitcherInputId *substitute);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlockShadow, SetSubstitutions)
+        HRESULT ( STDMETHODCALLTYPE *SetSubstitutions )( 
+            IBMDSwitcherMixEffectBlockShadow * This,
+            /* [in] */ unsigned int count,
+            /* [in] */ const BMDSourceSubstitution *substitutes);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlockShadow, GetSubstitutions)
+        HRESULT ( STDMETHODCALLTYPE *GetSubstitutions )( 
+            IBMDSwitcherMixEffectBlockShadow * This,
+            /* [out][in] */ unsigned int *count,
+            /* [out] */ BMDSourceSubstitution *substitutes);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlockShadow, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcherMixEffectBlockShadow * This,
+            /* [in] */ IBMDSwitcherMixEffectBlockShadowCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlockShadow, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcherMixEffectBlockShadow * This,
+            /* [in] */ IBMDSwitcherMixEffectBlockShadowCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcherMixEffectBlockShadowVtbl;
+
+    interface IBMDSwitcherMixEffectBlockShadow
+    {
+        CONST_VTBL struct IBMDSwitcherMixEffectBlockShadowVtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherMixEffectBlockShadow_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherMixEffectBlockShadow_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherMixEffectBlockShadow_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherMixEffectBlockShadow_GetShadowedMixEffectBlockIndex(This,meBlockIndex)	\
+    ( (This)->lpVtbl -> GetShadowedMixEffectBlockIndex(This,meBlockIndex) ) 
+
+#define IBMDSwitcherMixEffectBlockShadow_SetEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> SetEnabled(This,enabled) ) 
+
+#define IBMDSwitcherMixEffectBlockShadow_GetEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> GetEnabled(This,enabled) ) 
+
+#define IBMDSwitcherMixEffectBlockShadow_SetSubstitution(This,source,substitute)	\
+    ( (This)->lpVtbl -> SetSubstitution(This,source,substitute) ) 
+
+#define IBMDSwitcherMixEffectBlockShadow_GetSubstitution(This,source,substitute)	\
+    ( (This)->lpVtbl -> GetSubstitution(This,source,substitute) ) 
+
+#define IBMDSwitcherMixEffectBlockShadow_SetSubstitutions(This,count,substitutes)	\
+    ( (This)->lpVtbl -> SetSubstitutions(This,count,substitutes) ) 
+
+#define IBMDSwitcherMixEffectBlockShadow_GetSubstitutions(This,count,substitutes)	\
+    ( (This)->lpVtbl -> GetSubstitutions(This,count,substitutes) ) 
+
+#define IBMDSwitcherMixEffectBlockShadow_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcherMixEffectBlockShadow_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherMixEffectBlockShadow_INTERFACE_DEFINED__ */
+
+
 #ifndef __IBMDSwitcherMixEffectBlockCallback_INTERFACE_DEFINED__
 #define __IBMDSwitcherMixEffectBlockCallback_INTERFACE_DEFINED__
 
@@ -16084,7 +17188,7 @@ EXTERN_C const IID IID_IBMDSwitcherMixEffectBlock;
 
 #if defined(__cplusplus) && !defined(CINTERFACE)
     
-    MIDL_INTERFACE("6604B7AD-A814-46B2-8C69-C1C38815419A")
+    MIDL_INTERFACE("E7DDAB9C-610F-4EFB-AA7C-E35D2C48B730")
     IBMDSwitcherMixEffectBlock : public IUnknown
     {
     public:
@@ -16150,6 +17254,21 @@ EXTERN_C const IID IID_IBMDSwitcherMixEffectBlock;
         
         virtual HRESULT STDMETHODCALLTYPE GetInputAvailabilityMask( 
             /* [out] */ BMDSwitcherInputAvailability *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetTallyConfig( 
+            /* [in] */ BMDSwitcherMixEffectBlockTallyEnabledFlags config) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTallyConfig( 
+            /* [out] */ BMDSwitcherMixEffectBlockTallyEnabledFlags *config) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetArmState( 
+            /* [out] */ BMDSwitcherArmState *armState) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetArmState( 
+            /* [in] */ BMDSwitcherArmState armState) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportMEArm( 
+            /* [out] */ BOOL *supportsArm) = 0;
         
         virtual HRESULT STDMETHODCALLTYPE CreateIterator( 
             /* [in] */ REFIID iid,
@@ -16292,6 +17411,31 @@ EXTERN_C const IID IID_IBMDSwitcherMixEffectBlock;
             IBMDSwitcherMixEffectBlock * This,
             /* [out] */ BMDSwitcherInputAvailability *value);
         
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock, SetTallyConfig)
+        HRESULT ( STDMETHODCALLTYPE *SetTallyConfig )( 
+            IBMDSwitcherMixEffectBlock * This,
+            /* [in] */ BMDSwitcherMixEffectBlockTallyEnabledFlags config);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock, GetTallyConfig)
+        HRESULT ( STDMETHODCALLTYPE *GetTallyConfig )( 
+            IBMDSwitcherMixEffectBlock * This,
+            /* [out] */ BMDSwitcherMixEffectBlockTallyEnabledFlags *config);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock, GetArmState)
+        HRESULT ( STDMETHODCALLTYPE *GetArmState )( 
+            IBMDSwitcherMixEffectBlock * This,
+            /* [out] */ BMDSwitcherArmState *armState);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock, SetArmState)
+        HRESULT ( STDMETHODCALLTYPE *SetArmState )( 
+            IBMDSwitcherMixEffectBlock * This,
+            /* [in] */ BMDSwitcherArmState armState);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock, DoesSupportMEArm)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportMEArm )( 
+            IBMDSwitcherMixEffectBlock * This,
+            /* [out] */ BOOL *supportsArm);
+        
         DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock, CreateIterator)
         HRESULT ( STDMETHODCALLTYPE *CreateIterator )( 
             IBMDSwitcherMixEffectBlock * This,
@@ -16396,6 +17540,21 @@ EXTERN_C const IID IID_IBMDSwitcherMixEffectBlock;
 
 #define IBMDSwitcherMixEffectBlock_GetInputAvailabilityMask(This,value)	\
     ( (This)->lpVtbl -> GetInputAvailabilityMask(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_SetTallyConfig(This,config)	\
+    ( (This)->lpVtbl -> SetTallyConfig(This,config) ) 
+
+#define IBMDSwitcherMixEffectBlock_GetTallyConfig(This,config)	\
+    ( (This)->lpVtbl -> GetTallyConfig(This,config) ) 
+
+#define IBMDSwitcherMixEffectBlock_GetArmState(This,armState)	\
+    ( (This)->lpVtbl -> GetArmState(This,armState) ) 
+
+#define IBMDSwitcherMixEffectBlock_SetArmState(This,armState)	\
+    ( (This)->lpVtbl -> SetArmState(This,armState) ) 
+
+#define IBMDSwitcherMixEffectBlock_DoesSupportMEArm(This,supportsArm)	\
+    ( (This)->lpVtbl -> DoesSupportMEArm(This,supportsArm) ) 
 
 #define IBMDSwitcherMixEffectBlock_CreateIterator(This,iid,ppv)	\
     ( (This)->lpVtbl -> CreateIterator(This,iid,ppv) ) 
@@ -16512,7 +17671,7 @@ EXTERN_C const IID IID_IBMDSwitcherInput;
 
 #if defined(__cplusplus) && !defined(CINTERFACE)
     
-    MIDL_INTERFACE("E2B5A31D-95A9-421E-A805-F73ACDC1364A")
+    MIDL_INTERFACE("78B814D6-E98D-47B0-8B9A-0429DF56E462")
     IBMDSwitcherInput : public IUnknown
     {
     public:
@@ -16535,7 +17694,7 @@ EXTERN_C const IID IID_IBMDSwitcherInput;
             /* [out] */ BSTR *name) = 0;
         
         virtual HRESULT STDMETHODCALLTYPE AreNamesDefault( 
-            /* [in] */ BOOL *isDefault) = 0;
+            /* [out] */ BOOL *isDefault) = 0;
         
         virtual HRESULT STDMETHODCALLTYPE ResetNames( void) = 0;
         
@@ -16562,6 +17721,12 @@ EXTERN_C const IID IID_IBMDSwitcherInput;
         
         virtual HRESULT STDMETHODCALLTYPE DoesSupportCameraModel( 
             /* [out] */ BOOL *doesSupportCameraModel) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetViscaDeviceId( 
+            /* [in] */ BMDSwitcherViscaDeviceId viscaDeviceId) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetViscaDeviceId( 
+            /* [out] */ BMDSwitcherViscaDeviceId *viscaDeviceId) = 0;
         
         virtual HRESULT STDMETHODCALLTYPE GetInputId( 
             /* [out] */ BMDSwitcherInputId *inputId) = 0;
@@ -16629,7 +17794,7 @@ EXTERN_C const IID IID_IBMDSwitcherInput;
         DECLSPEC_XFGVIRT(IBMDSwitcherInput, AreNamesDefault)
         HRESULT ( STDMETHODCALLTYPE *AreNamesDefault )( 
             IBMDSwitcherInput * This,
-            /* [in] */ BOOL *isDefault);
+            /* [out] */ BOOL *isDefault);
         
         DECLSPEC_XFGVIRT(IBMDSwitcherInput, ResetNames)
         HRESULT ( STDMETHODCALLTYPE *ResetNames )( 
@@ -16674,6 +17839,16 @@ EXTERN_C const IID IID_IBMDSwitcherInput;
         HRESULT ( STDMETHODCALLTYPE *DoesSupportCameraModel )( 
             IBMDSwitcherInput * This,
             /* [out] */ BOOL *doesSupportCameraModel);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInput, SetViscaDeviceId)
+        HRESULT ( STDMETHODCALLTYPE *SetViscaDeviceId )( 
+            IBMDSwitcherInput * This,
+            /* [in] */ BMDSwitcherViscaDeviceId viscaDeviceId);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInput, GetViscaDeviceId)
+        HRESULT ( STDMETHODCALLTYPE *GetViscaDeviceId )( 
+            IBMDSwitcherInput * This,
+            /* [out] */ BMDSwitcherViscaDeviceId *viscaDeviceId);
         
         DECLSPEC_XFGVIRT(IBMDSwitcherInput, GetInputId)
         HRESULT ( STDMETHODCALLTYPE *GetInputId )( 
@@ -16760,6 +17935,12 @@ EXTERN_C const IID IID_IBMDSwitcherInput;
 
 #define IBMDSwitcherInput_DoesSupportCameraModel(This,doesSupportCameraModel)	\
     ( (This)->lpVtbl -> DoesSupportCameraModel(This,doesSupportCameraModel) ) 
+
+#define IBMDSwitcherInput_SetViscaDeviceId(This,viscaDeviceId)	\
+    ( (This)->lpVtbl -> SetViscaDeviceId(This,viscaDeviceId) ) 
+
+#define IBMDSwitcherInput_GetViscaDeviceId(This,viscaDeviceId)	\
+    ( (This)->lpVtbl -> GetViscaDeviceId(This,viscaDeviceId) ) 
 
 #define IBMDSwitcherInput_GetInputId(This,inputId)	\
     ( (This)->lpVtbl -> GetInputId(This,inputId) ) 
@@ -17026,6 +18207,270 @@ EXTERN_C const IID IID_IBMDSwitcherInputColor;
 #endif 	/* __IBMDSwitcherInputColor_INTERFACE_DEFINED__ */
 
 
+#ifndef __IBMDSwitcherInputAuxShadowCallback_INTERFACE_DEFINED__
+#define __IBMDSwitcherInputAuxShadowCallback_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherInputAuxShadowCallback */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherInputAuxShadowCallback;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("957BDDFF-179A-4DAD-B13A-49ADE406B204")
+    IBMDSwitcherInputAuxShadowCallback : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE Notify( 
+            /* [in] */ BMDSwitcherInputAuxShadowEventType eventType) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherInputAuxShadowCallbackVtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherInputAuxShadowCallback * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherInputAuxShadowCallback * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherInputAuxShadowCallback * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInputAuxShadowCallback, Notify)
+        HRESULT ( STDMETHODCALLTYPE *Notify )( 
+            IBMDSwitcherInputAuxShadowCallback * This,
+            /* [in] */ BMDSwitcherInputAuxShadowEventType eventType);
+        
+        END_INTERFACE
+    } IBMDSwitcherInputAuxShadowCallbackVtbl;
+
+    interface IBMDSwitcherInputAuxShadowCallback
+    {
+        CONST_VTBL struct IBMDSwitcherInputAuxShadowCallbackVtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherInputAuxShadowCallback_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherInputAuxShadowCallback_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherInputAuxShadowCallback_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherInputAuxShadowCallback_Notify(This,eventType)	\
+    ( (This)->lpVtbl -> Notify(This,eventType) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherInputAuxShadowCallback_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherInputAuxShadow_INTERFACE_DEFINED__
+#define __IBMDSwitcherInputAuxShadow_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherInputAuxShadow */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherInputAuxShadow;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("D91345F7-0CB6-42EC-B81A-A82639C30151")
+    IBMDSwitcherInputAuxShadow : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE GetShadowedMixEffectBlockIndex( 
+            /* [out] */ unsigned int *meBlockIndex) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetEnabled( 
+            /* [in] */ BOOL enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetEnabled( 
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetSubstitution( 
+            /* [in] */ BMDSwitcherInputId source,
+            /* [in] */ BMDSwitcherInputId substitute) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetSubstitution( 
+            /* [in] */ BMDSwitcherInputId source,
+            /* [out] */ BMDSwitcherInputId *substitute) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetSubstitutions( 
+            /* [in] */ unsigned int count,
+            /* [in] */ const BMDSourceSubstitution *substitutes) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetSubstitutions( 
+            /* [out][in] */ unsigned int *count,
+            /* [out] */ BMDSourceSubstitution *substitutes) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherInputAuxShadowCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherInputAuxShadowCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherInputAuxShadowVtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherInputAuxShadow * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherInputAuxShadow * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherInputAuxShadow * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInputAuxShadow, GetShadowedMixEffectBlockIndex)
+        HRESULT ( STDMETHODCALLTYPE *GetShadowedMixEffectBlockIndex )( 
+            IBMDSwitcherInputAuxShadow * This,
+            /* [out] */ unsigned int *meBlockIndex);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInputAuxShadow, SetEnabled)
+        HRESULT ( STDMETHODCALLTYPE *SetEnabled )( 
+            IBMDSwitcherInputAuxShadow * This,
+            /* [in] */ BOOL enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInputAuxShadow, GetEnabled)
+        HRESULT ( STDMETHODCALLTYPE *GetEnabled )( 
+            IBMDSwitcherInputAuxShadow * This,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInputAuxShadow, SetSubstitution)
+        HRESULT ( STDMETHODCALLTYPE *SetSubstitution )( 
+            IBMDSwitcherInputAuxShadow * This,
+            /* [in] */ BMDSwitcherInputId source,
+            /* [in] */ BMDSwitcherInputId substitute);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInputAuxShadow, GetSubstitution)
+        HRESULT ( STDMETHODCALLTYPE *GetSubstitution )( 
+            IBMDSwitcherInputAuxShadow * This,
+            /* [in] */ BMDSwitcherInputId source,
+            /* [out] */ BMDSwitcherInputId *substitute);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInputAuxShadow, SetSubstitutions)
+        HRESULT ( STDMETHODCALLTYPE *SetSubstitutions )( 
+            IBMDSwitcherInputAuxShadow * This,
+            /* [in] */ unsigned int count,
+            /* [in] */ const BMDSourceSubstitution *substitutes);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInputAuxShadow, GetSubstitutions)
+        HRESULT ( STDMETHODCALLTYPE *GetSubstitutions )( 
+            IBMDSwitcherInputAuxShadow * This,
+            /* [out][in] */ unsigned int *count,
+            /* [out] */ BMDSourceSubstitution *substitutes);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInputAuxShadow, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcherInputAuxShadow * This,
+            /* [in] */ IBMDSwitcherInputAuxShadowCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInputAuxShadow, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcherInputAuxShadow * This,
+            /* [in] */ IBMDSwitcherInputAuxShadowCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcherInputAuxShadowVtbl;
+
+    interface IBMDSwitcherInputAuxShadow
+    {
+        CONST_VTBL struct IBMDSwitcherInputAuxShadowVtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherInputAuxShadow_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherInputAuxShadow_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherInputAuxShadow_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherInputAuxShadow_GetShadowedMixEffectBlockIndex(This,meBlockIndex)	\
+    ( (This)->lpVtbl -> GetShadowedMixEffectBlockIndex(This,meBlockIndex) ) 
+
+#define IBMDSwitcherInputAuxShadow_SetEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> SetEnabled(This,enabled) ) 
+
+#define IBMDSwitcherInputAuxShadow_GetEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> GetEnabled(This,enabled) ) 
+
+#define IBMDSwitcherInputAuxShadow_SetSubstitution(This,source,substitute)	\
+    ( (This)->lpVtbl -> SetSubstitution(This,source,substitute) ) 
+
+#define IBMDSwitcherInputAuxShadow_GetSubstitution(This,source,substitute)	\
+    ( (This)->lpVtbl -> GetSubstitution(This,source,substitute) ) 
+
+#define IBMDSwitcherInputAuxShadow_SetSubstitutions(This,count,substitutes)	\
+    ( (This)->lpVtbl -> SetSubstitutions(This,count,substitutes) ) 
+
+#define IBMDSwitcherInputAuxShadow_GetSubstitutions(This,count,substitutes)	\
+    ( (This)->lpVtbl -> GetSubstitutions(This,count,substitutes) ) 
+
+#define IBMDSwitcherInputAuxShadow_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcherInputAuxShadow_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherInputAuxShadow_INTERFACE_DEFINED__ */
+
+
 #ifndef __IBMDSwitcherInputAuxCallback_INTERFACE_DEFINED__
 #define __IBMDSwitcherInputAuxCallback_INTERFACE_DEFINED__
 
@@ -17121,7 +18566,7 @@ EXTERN_C const IID IID_IBMDSwitcherInputAux;
 
 #if defined(__cplusplus) && !defined(CINTERFACE)
     
-    MIDL_INTERFACE("52C745A8-89B1-449A-A149-C43F5108DAE7")
+    MIDL_INTERFACE("7B8C4F2C-EB8C-4F8B-803C-D24007265E32")
     IBMDSwitcherInputAux : public IUnknown
     {
     public:
@@ -17133,6 +18578,10 @@ EXTERN_C const IID IID_IBMDSwitcherInputAux;
         
         virtual HRESULT STDMETHODCALLTYPE GetInputAvailabilityMask( 
             /* [out] */ BMDSwitcherInputAvailability *availabilityMask) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CreateIterator( 
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv) = 0;
         
         virtual HRESULT STDMETHODCALLTYPE AddCallback( 
             /* [in] */ IBMDSwitcherInputAuxCallback *callback) = 0;
@@ -17179,6 +18628,12 @@ EXTERN_C const IID IID_IBMDSwitcherInputAux;
             IBMDSwitcherInputAux * This,
             /* [out] */ BMDSwitcherInputAvailability *availabilityMask);
         
+        DECLSPEC_XFGVIRT(IBMDSwitcherInputAux, CreateIterator)
+        HRESULT ( STDMETHODCALLTYPE *CreateIterator )( 
+            IBMDSwitcherInputAux * This,
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv);
+        
         DECLSPEC_XFGVIRT(IBMDSwitcherInputAux, AddCallback)
         HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
             IBMDSwitcherInputAux * This,
@@ -17220,6 +18675,9 @@ EXTERN_C const IID IID_IBMDSwitcherInputAux;
 
 #define IBMDSwitcherInputAux_GetInputAvailabilityMask(This,availabilityMask)	\
     ( (This)->lpVtbl -> GetInputAvailabilityMask(This,availabilityMask) ) 
+
+#define IBMDSwitcherInputAux_CreateIterator(This,iid,ppv)	\
+    ( (This)->lpVtbl -> CreateIterator(This,iid,ppv) ) 
 
 #define IBMDSwitcherInputAux_AddCallback(This,callback)	\
     ( (This)->lpVtbl -> AddCallback(This,callback) ) 
@@ -17655,6 +19113,405 @@ EXTERN_C const IID IID_IBMDSwitcherSuperSourceBox;
 
 
 #endif 	/* __IBMDSwitcherSuperSourceBox_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherSuperSourceBoxBorderCallback_INTERFACE_DEFINED__
+#define __IBMDSwitcherSuperSourceBoxBorderCallback_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherSuperSourceBoxBorderCallback */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherSuperSourceBoxBorderCallback;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("9d33c944-d641-11ee-b853-c30c8796a4d1")
+    IBMDSwitcherSuperSourceBoxBorderCallback : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE Notify( 
+            /* [in] */ BMDSwitcherSuperSourceBoxBorderEventType eventType) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherSuperSourceBoxBorderCallbackVtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherSuperSourceBoxBorderCallback * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherSuperSourceBoxBorderCallback * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherSuperSourceBoxBorderCallback * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSuperSourceBoxBorderCallback, Notify)
+        HRESULT ( STDMETHODCALLTYPE *Notify )( 
+            IBMDSwitcherSuperSourceBoxBorderCallback * This,
+            /* [in] */ BMDSwitcherSuperSourceBoxBorderEventType eventType);
+        
+        END_INTERFACE
+    } IBMDSwitcherSuperSourceBoxBorderCallbackVtbl;
+
+    interface IBMDSwitcherSuperSourceBoxBorderCallback
+    {
+        CONST_VTBL struct IBMDSwitcherSuperSourceBoxBorderCallbackVtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherSuperSourceBoxBorderCallback_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherSuperSourceBoxBorderCallback_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherSuperSourceBoxBorderCallback_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherSuperSourceBoxBorderCallback_Notify(This,eventType)	\
+    ( (This)->lpVtbl -> Notify(This,eventType) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherSuperSourceBoxBorderCallback_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherSuperSourceBoxBorder_INTERFACE_DEFINED__
+#define __IBMDSwitcherSuperSourceBoxBorder_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherSuperSourceBoxBorder */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherSuperSourceBoxBorder;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("5a920e76-d5a0-11ee-99f7-d78da0928f56")
+    IBMDSwitcherSuperSourceBoxBorder : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE GetBorderEnabled( 
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetBorderEnabled( 
+            /* [in] */ BOOL enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetBorderWidthOutHorizontal( 
+            /* [out] */ double *WidthOutHorizontal) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetBorderWidthOutHorizontal( 
+            /* [in] */ double WidthOutHorizontal) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetBorderWidthOutVertical( 
+            /* [out] */ double *WidthOutVertical) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetBorderWidthOutVertical( 
+            /* [in] */ double WidthOutVertical) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetBorderWidthInLeft( 
+            /* [out] */ double *WidthInLeft) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetBorderWidthInLeft( 
+            /* [in] */ double WidthInLeft) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetBorderWidthInRight( 
+            /* [out] */ double *WidthInRight) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetBorderWidthInRight( 
+            /* [in] */ double WidthInRight) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetBorderWidthInTop( 
+            /* [out] */ double *WidthInTop) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetBorderWidthInTop( 
+            /* [in] */ double WidthInTop) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetBorderWidthInBottom( 
+            /* [out] */ double *WidthInBottom) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetBorderWidthInBottom( 
+            /* [in] */ double WidthInBottom) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetBorderHue( 
+            /* [out] */ double *hue) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetBorderHue( 
+            /* [in] */ double hue) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetBorderSaturation( 
+            /* [out] */ double *sat) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetBorderSaturation( 
+            /* [in] */ double sat) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetBorderLuma( 
+            /* [out] */ double *luma) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetBorderLuma( 
+            /* [in] */ double luma) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherSuperSourceBoxBorderCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherSuperSourceBoxBorderCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherSuperSourceBoxBorderVtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherSuperSourceBoxBorder * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherSuperSourceBoxBorder * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherSuperSourceBoxBorder * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSuperSourceBoxBorder, GetBorderEnabled)
+        HRESULT ( STDMETHODCALLTYPE *GetBorderEnabled )( 
+            IBMDSwitcherSuperSourceBoxBorder * This,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSuperSourceBoxBorder, SetBorderEnabled)
+        HRESULT ( STDMETHODCALLTYPE *SetBorderEnabled )( 
+            IBMDSwitcherSuperSourceBoxBorder * This,
+            /* [in] */ BOOL enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSuperSourceBoxBorder, GetBorderWidthOutHorizontal)
+        HRESULT ( STDMETHODCALLTYPE *GetBorderWidthOutHorizontal )( 
+            IBMDSwitcherSuperSourceBoxBorder * This,
+            /* [out] */ double *WidthOutHorizontal);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSuperSourceBoxBorder, SetBorderWidthOutHorizontal)
+        HRESULT ( STDMETHODCALLTYPE *SetBorderWidthOutHorizontal )( 
+            IBMDSwitcherSuperSourceBoxBorder * This,
+            /* [in] */ double WidthOutHorizontal);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSuperSourceBoxBorder, GetBorderWidthOutVertical)
+        HRESULT ( STDMETHODCALLTYPE *GetBorderWidthOutVertical )( 
+            IBMDSwitcherSuperSourceBoxBorder * This,
+            /* [out] */ double *WidthOutVertical);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSuperSourceBoxBorder, SetBorderWidthOutVertical)
+        HRESULT ( STDMETHODCALLTYPE *SetBorderWidthOutVertical )( 
+            IBMDSwitcherSuperSourceBoxBorder * This,
+            /* [in] */ double WidthOutVertical);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSuperSourceBoxBorder, GetBorderWidthInLeft)
+        HRESULT ( STDMETHODCALLTYPE *GetBorderWidthInLeft )( 
+            IBMDSwitcherSuperSourceBoxBorder * This,
+            /* [out] */ double *WidthInLeft);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSuperSourceBoxBorder, SetBorderWidthInLeft)
+        HRESULT ( STDMETHODCALLTYPE *SetBorderWidthInLeft )( 
+            IBMDSwitcherSuperSourceBoxBorder * This,
+            /* [in] */ double WidthInLeft);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSuperSourceBoxBorder, GetBorderWidthInRight)
+        HRESULT ( STDMETHODCALLTYPE *GetBorderWidthInRight )( 
+            IBMDSwitcherSuperSourceBoxBorder * This,
+            /* [out] */ double *WidthInRight);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSuperSourceBoxBorder, SetBorderWidthInRight)
+        HRESULT ( STDMETHODCALLTYPE *SetBorderWidthInRight )( 
+            IBMDSwitcherSuperSourceBoxBorder * This,
+            /* [in] */ double WidthInRight);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSuperSourceBoxBorder, GetBorderWidthInTop)
+        HRESULT ( STDMETHODCALLTYPE *GetBorderWidthInTop )( 
+            IBMDSwitcherSuperSourceBoxBorder * This,
+            /* [out] */ double *WidthInTop);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSuperSourceBoxBorder, SetBorderWidthInTop)
+        HRESULT ( STDMETHODCALLTYPE *SetBorderWidthInTop )( 
+            IBMDSwitcherSuperSourceBoxBorder * This,
+            /* [in] */ double WidthInTop);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSuperSourceBoxBorder, GetBorderWidthInBottom)
+        HRESULT ( STDMETHODCALLTYPE *GetBorderWidthInBottom )( 
+            IBMDSwitcherSuperSourceBoxBorder * This,
+            /* [out] */ double *WidthInBottom);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSuperSourceBoxBorder, SetBorderWidthInBottom)
+        HRESULT ( STDMETHODCALLTYPE *SetBorderWidthInBottom )( 
+            IBMDSwitcherSuperSourceBoxBorder * This,
+            /* [in] */ double WidthInBottom);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSuperSourceBoxBorder, GetBorderHue)
+        HRESULT ( STDMETHODCALLTYPE *GetBorderHue )( 
+            IBMDSwitcherSuperSourceBoxBorder * This,
+            /* [out] */ double *hue);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSuperSourceBoxBorder, SetBorderHue)
+        HRESULT ( STDMETHODCALLTYPE *SetBorderHue )( 
+            IBMDSwitcherSuperSourceBoxBorder * This,
+            /* [in] */ double hue);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSuperSourceBoxBorder, GetBorderSaturation)
+        HRESULT ( STDMETHODCALLTYPE *GetBorderSaturation )( 
+            IBMDSwitcherSuperSourceBoxBorder * This,
+            /* [out] */ double *sat);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSuperSourceBoxBorder, SetBorderSaturation)
+        HRESULT ( STDMETHODCALLTYPE *SetBorderSaturation )( 
+            IBMDSwitcherSuperSourceBoxBorder * This,
+            /* [in] */ double sat);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSuperSourceBoxBorder, GetBorderLuma)
+        HRESULT ( STDMETHODCALLTYPE *GetBorderLuma )( 
+            IBMDSwitcherSuperSourceBoxBorder * This,
+            /* [out] */ double *luma);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSuperSourceBoxBorder, SetBorderLuma)
+        HRESULT ( STDMETHODCALLTYPE *SetBorderLuma )( 
+            IBMDSwitcherSuperSourceBoxBorder * This,
+            /* [in] */ double luma);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSuperSourceBoxBorder, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcherSuperSourceBoxBorder * This,
+            /* [in] */ IBMDSwitcherSuperSourceBoxBorderCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSuperSourceBoxBorder, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcherSuperSourceBoxBorder * This,
+            /* [in] */ IBMDSwitcherSuperSourceBoxBorderCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcherSuperSourceBoxBorderVtbl;
+
+    interface IBMDSwitcherSuperSourceBoxBorder
+    {
+        CONST_VTBL struct IBMDSwitcherSuperSourceBoxBorderVtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherSuperSourceBoxBorder_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherSuperSourceBoxBorder_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherSuperSourceBoxBorder_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherSuperSourceBoxBorder_GetBorderEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> GetBorderEnabled(This,enabled) ) 
+
+#define IBMDSwitcherSuperSourceBoxBorder_SetBorderEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> SetBorderEnabled(This,enabled) ) 
+
+#define IBMDSwitcherSuperSourceBoxBorder_GetBorderWidthOutHorizontal(This,WidthOutHorizontal)	\
+    ( (This)->lpVtbl -> GetBorderWidthOutHorizontal(This,WidthOutHorizontal) ) 
+
+#define IBMDSwitcherSuperSourceBoxBorder_SetBorderWidthOutHorizontal(This,WidthOutHorizontal)	\
+    ( (This)->lpVtbl -> SetBorderWidthOutHorizontal(This,WidthOutHorizontal) ) 
+
+#define IBMDSwitcherSuperSourceBoxBorder_GetBorderWidthOutVertical(This,WidthOutVertical)	\
+    ( (This)->lpVtbl -> GetBorderWidthOutVertical(This,WidthOutVertical) ) 
+
+#define IBMDSwitcherSuperSourceBoxBorder_SetBorderWidthOutVertical(This,WidthOutVertical)	\
+    ( (This)->lpVtbl -> SetBorderWidthOutVertical(This,WidthOutVertical) ) 
+
+#define IBMDSwitcherSuperSourceBoxBorder_GetBorderWidthInLeft(This,WidthInLeft)	\
+    ( (This)->lpVtbl -> GetBorderWidthInLeft(This,WidthInLeft) ) 
+
+#define IBMDSwitcherSuperSourceBoxBorder_SetBorderWidthInLeft(This,WidthInLeft)	\
+    ( (This)->lpVtbl -> SetBorderWidthInLeft(This,WidthInLeft) ) 
+
+#define IBMDSwitcherSuperSourceBoxBorder_GetBorderWidthInRight(This,WidthInRight)	\
+    ( (This)->lpVtbl -> GetBorderWidthInRight(This,WidthInRight) ) 
+
+#define IBMDSwitcherSuperSourceBoxBorder_SetBorderWidthInRight(This,WidthInRight)	\
+    ( (This)->lpVtbl -> SetBorderWidthInRight(This,WidthInRight) ) 
+
+#define IBMDSwitcherSuperSourceBoxBorder_GetBorderWidthInTop(This,WidthInTop)	\
+    ( (This)->lpVtbl -> GetBorderWidthInTop(This,WidthInTop) ) 
+
+#define IBMDSwitcherSuperSourceBoxBorder_SetBorderWidthInTop(This,WidthInTop)	\
+    ( (This)->lpVtbl -> SetBorderWidthInTop(This,WidthInTop) ) 
+
+#define IBMDSwitcherSuperSourceBoxBorder_GetBorderWidthInBottom(This,WidthInBottom)	\
+    ( (This)->lpVtbl -> GetBorderWidthInBottom(This,WidthInBottom) ) 
+
+#define IBMDSwitcherSuperSourceBoxBorder_SetBorderWidthInBottom(This,WidthInBottom)	\
+    ( (This)->lpVtbl -> SetBorderWidthInBottom(This,WidthInBottom) ) 
+
+#define IBMDSwitcherSuperSourceBoxBorder_GetBorderHue(This,hue)	\
+    ( (This)->lpVtbl -> GetBorderHue(This,hue) ) 
+
+#define IBMDSwitcherSuperSourceBoxBorder_SetBorderHue(This,hue)	\
+    ( (This)->lpVtbl -> SetBorderHue(This,hue) ) 
+
+#define IBMDSwitcherSuperSourceBoxBorder_GetBorderSaturation(This,sat)	\
+    ( (This)->lpVtbl -> GetBorderSaturation(This,sat) ) 
+
+#define IBMDSwitcherSuperSourceBoxBorder_SetBorderSaturation(This,sat)	\
+    ( (This)->lpVtbl -> SetBorderSaturation(This,sat) ) 
+
+#define IBMDSwitcherSuperSourceBoxBorder_GetBorderLuma(This,luma)	\
+    ( (This)->lpVtbl -> GetBorderLuma(This,luma) ) 
+
+#define IBMDSwitcherSuperSourceBoxBorder_SetBorderLuma(This,luma)	\
+    ( (This)->lpVtbl -> SetBorderLuma(This,luma) ) 
+
+#define IBMDSwitcherSuperSourceBoxBorder_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcherSuperSourceBoxBorder_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherSuperSourceBoxBorder_INTERFACE_DEFINED__ */
 
 
 #ifndef __IBMDSwitcherSuperSourceBorderCallback_INTERFACE_DEFINED__
@@ -18598,7 +20455,7 @@ EXTERN_C const IID IID_IBMDSwitcherMultiView;
 
 #if defined(__cplusplus) && !defined(CINTERFACE)
     
-    MIDL_INTERFACE("38EC859F-5EC6-4EDE-BDF5-1AAC9E63B1EB")
+    MIDL_INTERFACE("72F8C5DA-7690-4FCA-885A-0CA3659495F4")
     IBMDSwitcherMultiView : public IUnknown
     {
     public:
@@ -18670,6 +20527,17 @@ EXTERN_C const IID IID_IBMDSwitcherMultiView;
             /* [in] */ unsigned int window,
             /* [in] */ BOOL enabled) = 0;
         
+        virtual HRESULT STDMETHODCALLTYPE GetSupportedSafeAreaTypes( 
+            /* [out] */ unsigned int *supportedSafeAreaTypeFlags) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetSafeAreaType( 
+            /* [in] */ unsigned int window,
+            /* [out] */ BMDSwitcherMultiViewSafeAreaType *type) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetSafeAreaType( 
+            /* [in] */ unsigned int window,
+            /* [in] */ BMDSwitcherMultiViewSafeAreaType type) = 0;
+        
         virtual HRESULT STDMETHODCALLTYPE SupportsProgramPreviewSwap( 
             /* [out] */ BOOL *supportsProgramPreviewSwap) = 0;
         
@@ -18678,6 +20546,41 @@ EXTERN_C const IID IID_IBMDSwitcherMultiView;
         
         virtual HRESULT STDMETHODCALLTYPE SetProgramPreviewSwapped( 
             /* [in] */ BOOL swapped) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CanChangeOverlayProperties( 
+            /* [out] */ BOOL *canChangeOverlay) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CurrentInputSupportsLabelOverlay( 
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *supportsLabelOverlay) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetLabelVisible( 
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *visible) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetLabelVisible( 
+            /* [in] */ unsigned int window,
+            /* [in] */ BOOL visible) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetBorderVisible( 
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *visible) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetBorderVisible( 
+            /* [in] */ unsigned int window,
+            /* [in] */ BOOL visible) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetBorderColor( 
+            /* [out] */ double *red,
+            /* [out] */ double *green,
+            /* [out] */ double *blue,
+            /* [out] */ double *alpha) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetBorderColor( 
+            /* [in] */ double red,
+            /* [in] */ double green,
+            /* [in] */ double blue,
+            /* [in] */ double alpha) = 0;
         
         virtual HRESULT STDMETHODCALLTYPE AddCallback( 
             /* [in] */ IBMDSwitcherMultiViewCallback *callback) = 0;
@@ -18817,6 +20720,23 @@ EXTERN_C const IID IID_IBMDSwitcherMultiView;
             /* [in] */ unsigned int window,
             /* [in] */ BOOL enabled);
         
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView, GetSupportedSafeAreaTypes)
+        HRESULT ( STDMETHODCALLTYPE *GetSupportedSafeAreaTypes )( 
+            IBMDSwitcherMultiView * This,
+            /* [out] */ unsigned int *supportedSafeAreaTypeFlags);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView, GetSafeAreaType)
+        HRESULT ( STDMETHODCALLTYPE *GetSafeAreaType )( 
+            IBMDSwitcherMultiView * This,
+            /* [in] */ unsigned int window,
+            /* [out] */ BMDSwitcherMultiViewSafeAreaType *type);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView, SetSafeAreaType)
+        HRESULT ( STDMETHODCALLTYPE *SetSafeAreaType )( 
+            IBMDSwitcherMultiView * This,
+            /* [in] */ unsigned int window,
+            /* [in] */ BMDSwitcherMultiViewSafeAreaType type);
+        
         DECLSPEC_XFGVIRT(IBMDSwitcherMultiView, SupportsProgramPreviewSwap)
         HRESULT ( STDMETHODCALLTYPE *SupportsProgramPreviewSwap )( 
             IBMDSwitcherMultiView * This,
@@ -18831,6 +20751,57 @@ EXTERN_C const IID IID_IBMDSwitcherMultiView;
         HRESULT ( STDMETHODCALLTYPE *SetProgramPreviewSwapped )( 
             IBMDSwitcherMultiView * This,
             /* [in] */ BOOL swapped);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView, CanChangeOverlayProperties)
+        HRESULT ( STDMETHODCALLTYPE *CanChangeOverlayProperties )( 
+            IBMDSwitcherMultiView * This,
+            /* [out] */ BOOL *canChangeOverlay);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView, CurrentInputSupportsLabelOverlay)
+        HRESULT ( STDMETHODCALLTYPE *CurrentInputSupportsLabelOverlay )( 
+            IBMDSwitcherMultiView * This,
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *supportsLabelOverlay);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView, GetLabelVisible)
+        HRESULT ( STDMETHODCALLTYPE *GetLabelVisible )( 
+            IBMDSwitcherMultiView * This,
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *visible);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView, SetLabelVisible)
+        HRESULT ( STDMETHODCALLTYPE *SetLabelVisible )( 
+            IBMDSwitcherMultiView * This,
+            /* [in] */ unsigned int window,
+            /* [in] */ BOOL visible);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView, GetBorderVisible)
+        HRESULT ( STDMETHODCALLTYPE *GetBorderVisible )( 
+            IBMDSwitcherMultiView * This,
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *visible);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView, SetBorderVisible)
+        HRESULT ( STDMETHODCALLTYPE *SetBorderVisible )( 
+            IBMDSwitcherMultiView * This,
+            /* [in] */ unsigned int window,
+            /* [in] */ BOOL visible);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView, GetBorderColor)
+        HRESULT ( STDMETHODCALLTYPE *GetBorderColor )( 
+            IBMDSwitcherMultiView * This,
+            /* [out] */ double *red,
+            /* [out] */ double *green,
+            /* [out] */ double *blue,
+            /* [out] */ double *alpha);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView, SetBorderColor)
+        HRESULT ( STDMETHODCALLTYPE *SetBorderColor )( 
+            IBMDSwitcherMultiView * This,
+            /* [in] */ double red,
+            /* [in] */ double green,
+            /* [in] */ double blue,
+            /* [in] */ double alpha);
         
         DECLSPEC_XFGVIRT(IBMDSwitcherMultiView, AddCallback)
         HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
@@ -18925,6 +20896,15 @@ EXTERN_C const IID IID_IBMDSwitcherMultiView;
 #define IBMDSwitcherMultiView_SetSafeAreaEnabled(This,window,enabled)	\
     ( (This)->lpVtbl -> SetSafeAreaEnabled(This,window,enabled) ) 
 
+#define IBMDSwitcherMultiView_GetSupportedSafeAreaTypes(This,supportedSafeAreaTypeFlags)	\
+    ( (This)->lpVtbl -> GetSupportedSafeAreaTypes(This,supportedSafeAreaTypeFlags) ) 
+
+#define IBMDSwitcherMultiView_GetSafeAreaType(This,window,type)	\
+    ( (This)->lpVtbl -> GetSafeAreaType(This,window,type) ) 
+
+#define IBMDSwitcherMultiView_SetSafeAreaType(This,window,type)	\
+    ( (This)->lpVtbl -> SetSafeAreaType(This,window,type) ) 
+
 #define IBMDSwitcherMultiView_SupportsProgramPreviewSwap(This,supportsProgramPreviewSwap)	\
     ( (This)->lpVtbl -> SupportsProgramPreviewSwap(This,supportsProgramPreviewSwap) ) 
 
@@ -18933,6 +20913,30 @@ EXTERN_C const IID IID_IBMDSwitcherMultiView;
 
 #define IBMDSwitcherMultiView_SetProgramPreviewSwapped(This,swapped)	\
     ( (This)->lpVtbl -> SetProgramPreviewSwapped(This,swapped) ) 
+
+#define IBMDSwitcherMultiView_CanChangeOverlayProperties(This,canChangeOverlay)	\
+    ( (This)->lpVtbl -> CanChangeOverlayProperties(This,canChangeOverlay) ) 
+
+#define IBMDSwitcherMultiView_CurrentInputSupportsLabelOverlay(This,window,supportsLabelOverlay)	\
+    ( (This)->lpVtbl -> CurrentInputSupportsLabelOverlay(This,window,supportsLabelOverlay) ) 
+
+#define IBMDSwitcherMultiView_GetLabelVisible(This,window,visible)	\
+    ( (This)->lpVtbl -> GetLabelVisible(This,window,visible) ) 
+
+#define IBMDSwitcherMultiView_SetLabelVisible(This,window,visible)	\
+    ( (This)->lpVtbl -> SetLabelVisible(This,window,visible) ) 
+
+#define IBMDSwitcherMultiView_GetBorderVisible(This,window,visible)	\
+    ( (This)->lpVtbl -> GetBorderVisible(This,window,visible) ) 
+
+#define IBMDSwitcherMultiView_SetBorderVisible(This,window,visible)	\
+    ( (This)->lpVtbl -> SetBorderVisible(This,window,visible) ) 
+
+#define IBMDSwitcherMultiView_GetBorderColor(This,red,green,blue,alpha)	\
+    ( (This)->lpVtbl -> GetBorderColor(This,red,green,blue,alpha) ) 
+
+#define IBMDSwitcherMultiView_SetBorderColor(This,red,green,blue,alpha)	\
+    ( (This)->lpVtbl -> SetBorderColor(This,red,green,blue,alpha) ) 
 
 #define IBMDSwitcherMultiView_AddCallback(This,callback)	\
     ( (This)->lpVtbl -> AddCallback(This,callback) ) 
@@ -19544,7 +21548,7 @@ EXTERN_C const IID IID_IBMDSwitcherInputIterator;
 
 #if defined(__cplusplus) && !defined(CINTERFACE)
     
-    MIDL_INTERFACE("5EA5F512-4E54-4595-9853-BA1FCA71CDAF")
+    MIDL_INTERFACE("759CFA56-DE34-43C6-8E85-A8B4108A7E80")
     IBMDSwitcherInputIterator : public IUnknown
     {
     public:
@@ -19725,7 +21729,7 @@ EXTERN_C const IID IID_IBMDSwitcherMixEffectBlockIterator;
 
 #if defined(__cplusplus) && !defined(CINTERFACE)
     
-    MIDL_INTERFACE("EA8D1E06-4A59-47EF-AF68-C7F074A35FE9")
+    MIDL_INTERFACE("09AEA418-EADF-4C89-AA1E-AEE39FB51CC7")
     IBMDSwitcherMixEffectBlockIterator : public IUnknown
     {
     public:
@@ -19966,6 +21970,174 @@ EXTERN_C const IID IID_IBMDSwitcherKeyIterator;
 #endif 	/* __IBMDSwitcherKeyIterator_INTERFACE_DEFINED__ */
 
 
+#ifndef __IBMDSwitcherMixEffectBlockShadowIterator_INTERFACE_DEFINED__
+#define __IBMDSwitcherMixEffectBlockShadowIterator_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherMixEffectBlockShadowIterator */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherMixEffectBlockShadowIterator;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("4B93F21A-1D79-4D11-917C-65F5AA0BCB86")
+    IBMDSwitcherMixEffectBlockShadowIterator : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE Next( 
+            /* [out] */ IBMDSwitcherMixEffectBlockShadow **mixEffectBlockShadow) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherMixEffectBlockShadowIteratorVtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherMixEffectBlockShadowIterator * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherMixEffectBlockShadowIterator * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherMixEffectBlockShadowIterator * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlockShadowIterator, Next)
+        HRESULT ( STDMETHODCALLTYPE *Next )( 
+            IBMDSwitcherMixEffectBlockShadowIterator * This,
+            /* [out] */ IBMDSwitcherMixEffectBlockShadow **mixEffectBlockShadow);
+        
+        END_INTERFACE
+    } IBMDSwitcherMixEffectBlockShadowIteratorVtbl;
+
+    interface IBMDSwitcherMixEffectBlockShadowIterator
+    {
+        CONST_VTBL struct IBMDSwitcherMixEffectBlockShadowIteratorVtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherMixEffectBlockShadowIterator_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherMixEffectBlockShadowIterator_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherMixEffectBlockShadowIterator_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherMixEffectBlockShadowIterator_Next(This,mixEffectBlockShadow)	\
+    ( (This)->lpVtbl -> Next(This,mixEffectBlockShadow) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherMixEffectBlockShadowIterator_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherInputAuxShadowIterator_INTERFACE_DEFINED__
+#define __IBMDSwitcherInputAuxShadowIterator_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherInputAuxShadowIterator */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherInputAuxShadowIterator;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("965E8834-BC22-4808-8061-8E4F17B18002")
+    IBMDSwitcherInputAuxShadowIterator : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE Next( 
+            /* [out] */ IBMDSwitcherInputAuxShadow **inputAuxShadow) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherInputAuxShadowIteratorVtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherInputAuxShadowIterator * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherInputAuxShadowIterator * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherInputAuxShadowIterator * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInputAuxShadowIterator, Next)
+        HRESULT ( STDMETHODCALLTYPE *Next )( 
+            IBMDSwitcherInputAuxShadowIterator * This,
+            /* [out] */ IBMDSwitcherInputAuxShadow **inputAuxShadow);
+        
+        END_INTERFACE
+    } IBMDSwitcherInputAuxShadowIteratorVtbl;
+
+    interface IBMDSwitcherInputAuxShadowIterator
+    {
+        CONST_VTBL struct IBMDSwitcherInputAuxShadowIteratorVtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherInputAuxShadowIterator_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherInputAuxShadowIterator_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherInputAuxShadowIterator_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherInputAuxShadowIterator_Next(This,inputAuxShadow)	\
+    ( (This)->lpVtbl -> Next(This,inputAuxShadow) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherInputAuxShadowIterator_INTERFACE_DEFINED__ */
+
+
 #ifndef __IBMDSwitcherMediaPlayerIterator_INTERFACE_DEFINED__
 #define __IBMDSwitcherMediaPlayerIterator_INTERFACE_DEFINED__
 
@@ -20061,7 +22233,7 @@ EXTERN_C const IID IID_IBMDSwitcherMultiViewIterator;
 
 #if defined(__cplusplus) && !defined(CINTERFACE)
     
-    MIDL_INTERFACE("B731477F-A85D-4003-9A89-9606309F3D34")
+    MIDL_INTERFACE("4501543C-E0FF-46F2-AC34-883E0796EB1D")
     IBMDSwitcherMultiViewIterator : public IUnknown
     {
     public:
@@ -20410,7 +22582,7 @@ EXTERN_C const IID IID_IBMDSwitcherSerialPortIterator;
 
 #if defined(__cplusplus) && !defined(CINTERFACE)
     
-    MIDL_INTERFACE("E3F0E3CE-5A1A-4D60-94A4-D3DBB2514763")
+    MIDL_INTERFACE("C403C7FB-9942-443D-A138-22C461408A0A")
     IBMDSwitcherSerialPortIterator : public IUnknown
     {
     public:
@@ -20483,6 +22655,90 @@ EXTERN_C const IID IID_IBMDSwitcherSerialPortIterator;
 #endif 	/* __IBMDSwitcherSerialPortIterator_INTERFACE_DEFINED__ */
 
 
+#ifndef __IBMDSwitcherUSBPortIterator_INTERFACE_DEFINED__
+#define __IBMDSwitcherUSBPortIterator_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherUSBPortIterator */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherUSBPortIterator;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("590B5202-7EE6-4A10-B62A-73956F201E4E")
+    IBMDSwitcherUSBPortIterator : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE Next( 
+            /* [out] */ IBMDSwitcherUSBPort **USBPort) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherUSBPortIteratorVtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherUSBPortIterator * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherUSBPortIterator * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherUSBPortIterator * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherUSBPortIterator, Next)
+        HRESULT ( STDMETHODCALLTYPE *Next )( 
+            IBMDSwitcherUSBPortIterator * This,
+            /* [out] */ IBMDSwitcherUSBPort **USBPort);
+        
+        END_INTERFACE
+    } IBMDSwitcherUSBPortIteratorVtbl;
+
+    interface IBMDSwitcherUSBPortIterator
+    {
+        CONST_VTBL struct IBMDSwitcherUSBPortIteratorVtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherUSBPortIterator_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherUSBPortIterator_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherUSBPortIterator_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherUSBPortIterator_Next(This,USBPort)	\
+    ( (This)->lpVtbl -> Next(This,USBPort) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherUSBPortIterator_INTERFACE_DEFINED__ */
+
+
 #ifndef __IBMDSwitcherHyperDeckIterator_INTERFACE_DEFINED__
 #define __IBMDSwitcherHyperDeckIterator_INTERFACE_DEFINED__
 
@@ -20494,7 +22750,7 @@ EXTERN_C const IID IID_IBMDSwitcherHyperDeckIterator;
 
 #if defined(__cplusplus) && !defined(CINTERFACE)
     
-    MIDL_INTERFACE("35879F23-168D-4AF2-80B0-6D72838E17F9")
+    MIDL_INTERFACE("D21B6DA6-579B-4630-9213-6D59925971C8")
     IBMDSwitcherHyperDeckIterator : public IUnknown
     {
     public:
@@ -20858,7 +23114,7 @@ EXTERN_C const IID IID_IBMDSwitcher;
 
 #if defined(__cplusplus) && !defined(CINTERFACE)
     
-    MIDL_INTERFACE("1EE9AE7F-8B15-4952-B2C2-BED98D553D09")
+    MIDL_INTERFACE("01F7477F-8F75-4812-9288-697DC41143A3")
     IBMDSwitcher : public IUnknown
     {
     public:
@@ -20917,6 +23173,15 @@ EXTERN_C const IID IID_IBMDSwitcher;
         virtual HRESULT STDMETHODCALLTYPE Set3GSDIOutputLevel( 
             /* [in] */ BMDSwitcher3GSDIOutputLevel outputLevel) = 0;
         
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportColorimetrySetting( 
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetColorimetryMode( 
+            /* [out] */ BMDSwitcherColorimetryMode *colorimetry) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetColorimetryMode( 
+            /* [in] */ BMDSwitcherColorimetryMode colorimetry) = 0;
+        
         virtual HRESULT STDMETHODCALLTYPE GetPowerStatus( 
             /* [out] */ BMDSwitcherPowerStatus *powerStatus) = 0;
         
@@ -20947,6 +23212,15 @@ EXTERN_C const IID IID_IBMDSwitcher;
         virtual HRESULT STDMETHODCALLTYPE SetTimeCodeMode( 
             /* [in] */ BMDSwitcherTimeCodeMode timeCodeMode) = 0;
         
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportTimecodeSdiOutputEnabledSetting( 
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTimecodeSdiOutputEnabled( 
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetTimecodeSdiOutputEnabled( 
+            /* [in] */ BOOL enabled) = 0;
+        
         virtual HRESULT STDMETHODCALLTYPE GetAreOutputsConfigurable( 
             /* [out] */ BOOL *configurable) = 0;
         
@@ -20972,6 +23246,36 @@ EXTERN_C const IID IID_IBMDSwitcher;
         
         virtual HRESULT STDMETHODCALLTYPE SetAutoVideoMode( 
             /* [in] */ BOOL enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportFadeToBlackEnabledSetting( 
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetFadeToBlackEnabled( 
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetFadeToBlackEnabled( 
+            /* [in] */ BOOL enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportDskTallyOverride( 
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetDskTallyOverrideEnabled( 
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetDskTallyOverrideEnabled( 
+            /* [in] */ BOOL enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportTallyConfig( 
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportExternalAudioControl( 
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetExternalAudioControlActive( 
+            /* [out] */ BOOL *active) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetExternalAudioControlActive( 
+            /* [in] */ BOOL active) = 0;
         
         virtual HRESULT STDMETHODCALLTYPE CreateIterator( 
             /* [in] */ REFIID iid,
@@ -21092,6 +23396,21 @@ EXTERN_C const IID IID_IBMDSwitcher;
             IBMDSwitcher * This,
             /* [in] */ BMDSwitcher3GSDIOutputLevel outputLevel);
         
+        DECLSPEC_XFGVIRT(IBMDSwitcher, DoesSupportColorimetrySetting)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportColorimetrySetting )( 
+            IBMDSwitcher * This,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher, GetColorimetryMode)
+        HRESULT ( STDMETHODCALLTYPE *GetColorimetryMode )( 
+            IBMDSwitcher * This,
+            /* [out] */ BMDSwitcherColorimetryMode *colorimetry);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher, SetColorimetryMode)
+        HRESULT ( STDMETHODCALLTYPE *SetColorimetryMode )( 
+            IBMDSwitcher * This,
+            /* [in] */ BMDSwitcherColorimetryMode colorimetry);
+        
         DECLSPEC_XFGVIRT(IBMDSwitcher, GetPowerStatus)
         HRESULT ( STDMETHODCALLTYPE *GetPowerStatus )( 
             IBMDSwitcher * This,
@@ -21138,6 +23457,21 @@ EXTERN_C const IID IID_IBMDSwitcher;
             IBMDSwitcher * This,
             /* [in] */ BMDSwitcherTimeCodeMode timeCodeMode);
         
+        DECLSPEC_XFGVIRT(IBMDSwitcher, DoesSupportTimecodeSdiOutputEnabledSetting)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportTimecodeSdiOutputEnabledSetting )( 
+            IBMDSwitcher * This,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher, GetTimecodeSdiOutputEnabled)
+        HRESULT ( STDMETHODCALLTYPE *GetTimecodeSdiOutputEnabled )( 
+            IBMDSwitcher * This,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher, SetTimecodeSdiOutputEnabled)
+        HRESULT ( STDMETHODCALLTYPE *SetTimecodeSdiOutputEnabled )( 
+            IBMDSwitcher * This,
+            /* [in] */ BOOL enabled);
+        
         DECLSPEC_XFGVIRT(IBMDSwitcher, GetAreOutputsConfigurable)
         HRESULT ( STDMETHODCALLTYPE *GetAreOutputsConfigurable )( 
             IBMDSwitcher * This,
@@ -21181,6 +23515,56 @@ EXTERN_C const IID IID_IBMDSwitcher;
         HRESULT ( STDMETHODCALLTYPE *SetAutoVideoMode )( 
             IBMDSwitcher * This,
             /* [in] */ BOOL enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher, DoesSupportFadeToBlackEnabledSetting)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportFadeToBlackEnabledSetting )( 
+            IBMDSwitcher * This,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher, GetFadeToBlackEnabled)
+        HRESULT ( STDMETHODCALLTYPE *GetFadeToBlackEnabled )( 
+            IBMDSwitcher * This,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher, SetFadeToBlackEnabled)
+        HRESULT ( STDMETHODCALLTYPE *SetFadeToBlackEnabled )( 
+            IBMDSwitcher * This,
+            /* [in] */ BOOL enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher, DoesSupportDskTallyOverride)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportDskTallyOverride )( 
+            IBMDSwitcher * This,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher, GetDskTallyOverrideEnabled)
+        HRESULT ( STDMETHODCALLTYPE *GetDskTallyOverrideEnabled )( 
+            IBMDSwitcher * This,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher, SetDskTallyOverrideEnabled)
+        HRESULT ( STDMETHODCALLTYPE *SetDskTallyOverrideEnabled )( 
+            IBMDSwitcher * This,
+            /* [in] */ BOOL enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher, DoesSupportTallyConfig)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportTallyConfig )( 
+            IBMDSwitcher * This,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher, DoesSupportExternalAudioControl)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportExternalAudioControl )( 
+            IBMDSwitcher * This,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher, GetExternalAudioControlActive)
+        HRESULT ( STDMETHODCALLTYPE *GetExternalAudioControlActive )( 
+            IBMDSwitcher * This,
+            /* [out] */ BOOL *active);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher, SetExternalAudioControlActive)
+        HRESULT ( STDMETHODCALLTYPE *SetExternalAudioControlActive )( 
+            IBMDSwitcher * This,
+            /* [in] */ BOOL active);
         
         DECLSPEC_XFGVIRT(IBMDSwitcher, CreateIterator)
         HRESULT ( STDMETHODCALLTYPE *CreateIterator )( 
@@ -21266,6 +23650,15 @@ EXTERN_C const IID IID_IBMDSwitcher;
 #define IBMDSwitcher_Set3GSDIOutputLevel(This,outputLevel)	\
     ( (This)->lpVtbl -> Set3GSDIOutputLevel(This,outputLevel) ) 
 
+#define IBMDSwitcher_DoesSupportColorimetrySetting(This,supported)	\
+    ( (This)->lpVtbl -> DoesSupportColorimetrySetting(This,supported) ) 
+
+#define IBMDSwitcher_GetColorimetryMode(This,colorimetry)	\
+    ( (This)->lpVtbl -> GetColorimetryMode(This,colorimetry) ) 
+
+#define IBMDSwitcher_SetColorimetryMode(This,colorimetry)	\
+    ( (This)->lpVtbl -> SetColorimetryMode(This,colorimetry) ) 
+
 #define IBMDSwitcher_GetPowerStatus(This,powerStatus)	\
     ( (This)->lpVtbl -> GetPowerStatus(This,powerStatus) ) 
 
@@ -21289,6 +23682,15 @@ EXTERN_C const IID IID_IBMDSwitcher;
 
 #define IBMDSwitcher_SetTimeCodeMode(This,timeCodeMode)	\
     ( (This)->lpVtbl -> SetTimeCodeMode(This,timeCodeMode) ) 
+
+#define IBMDSwitcher_DoesSupportTimecodeSdiOutputEnabledSetting(This,supported)	\
+    ( (This)->lpVtbl -> DoesSupportTimecodeSdiOutputEnabledSetting(This,supported) ) 
+
+#define IBMDSwitcher_GetTimecodeSdiOutputEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> GetTimecodeSdiOutputEnabled(This,enabled) ) 
+
+#define IBMDSwitcher_SetTimecodeSdiOutputEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> SetTimecodeSdiOutputEnabled(This,enabled) ) 
 
 #define IBMDSwitcher_GetAreOutputsConfigurable(This,configurable)	\
     ( (This)->lpVtbl -> GetAreOutputsConfigurable(This,configurable) ) 
@@ -21316,6 +23718,36 @@ EXTERN_C const IID IID_IBMDSwitcher;
 
 #define IBMDSwitcher_SetAutoVideoMode(This,enabled)	\
     ( (This)->lpVtbl -> SetAutoVideoMode(This,enabled) ) 
+
+#define IBMDSwitcher_DoesSupportFadeToBlackEnabledSetting(This,supported)	\
+    ( (This)->lpVtbl -> DoesSupportFadeToBlackEnabledSetting(This,supported) ) 
+
+#define IBMDSwitcher_GetFadeToBlackEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> GetFadeToBlackEnabled(This,enabled) ) 
+
+#define IBMDSwitcher_SetFadeToBlackEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> SetFadeToBlackEnabled(This,enabled) ) 
+
+#define IBMDSwitcher_DoesSupportDskTallyOverride(This,supported)	\
+    ( (This)->lpVtbl -> DoesSupportDskTallyOverride(This,supported) ) 
+
+#define IBMDSwitcher_GetDskTallyOverrideEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> GetDskTallyOverrideEnabled(This,enabled) ) 
+
+#define IBMDSwitcher_SetDskTallyOverrideEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> SetDskTallyOverrideEnabled(This,enabled) ) 
+
+#define IBMDSwitcher_DoesSupportTallyConfig(This,supported)	\
+    ( (This)->lpVtbl -> DoesSupportTallyConfig(This,supported) ) 
+
+#define IBMDSwitcher_DoesSupportExternalAudioControl(This,supported)	\
+    ( (This)->lpVtbl -> DoesSupportExternalAudioControl(This,supported) ) 
+
+#define IBMDSwitcher_GetExternalAudioControlActive(This,active)	\
+    ( (This)->lpVtbl -> GetExternalAudioControlActive(This,active) ) 
+
+#define IBMDSwitcher_SetExternalAudioControlActive(This,active)	\
+    ( (This)->lpVtbl -> SetExternalAudioControlActive(This,active) ) 
 
 #define IBMDSwitcher_CreateIterator(This,iid,ppv)	\
     ( (This)->lpVtbl -> CreateIterator(This,iid,ppv) ) 
@@ -21348,7 +23780,7 @@ EXTERN_C const IID IID_IBMDSwitcherDiscovery;
 
 #if defined(__cplusplus) && !defined(CINTERFACE)
     
-    MIDL_INTERFACE("1A031A26-3E3B-49D5-BB16-0FD78E22BCE4")
+    MIDL_INTERFACE("28449053-AC7A-49EB-ACD2-D1E0C57DC627")
     IBMDSwitcherDiscovery : public IUnknown
     {
     public:
@@ -23102,7 +25534,7 @@ EXTERN_C const IID IID_IBMDSwitcherRecordDiskIterator;
 
 #if defined(__cplusplus) && !defined(CINTERFACE)
     
-    MIDL_INTERFACE("777B5A46-83EF-4615-9722-146C79436927")
+    MIDL_INTERFACE("5146441D-AAE0-47D5-9B83-64F2147E18E6")
     IBMDSwitcherRecordDiskIterator : public IUnknown
     {
     public:
@@ -23199,7 +25631,7 @@ EXTERN_C const IID IID_IBMDSwitcherRecordDisk;
 
 #if defined(__cplusplus) && !defined(CINTERFACE)
     
-    MIDL_INTERFACE("2F2046BD-E6FC-4CC0-8689-94454F027997")
+    MIDL_INTERFACE("51F00CF6-DDDF-4708-9BF7-B666699EBCCB")
     IBMDSwitcherRecordDisk : public IUnknown
     {
     public:
@@ -23214,6 +25646,9 @@ EXTERN_C const IID IID_IBMDSwitcherRecordDisk;
         
         virtual HRESULT STDMETHODCALLTYPE GetStatus( 
             /* [out] */ BMDSwitcherRecordDiskStatus *diskStatus) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetProperties( 
+            /* [out] */ BMDSwitcherRecordDiskProperties *diskProperties) = 0;
         
         virtual HRESULT STDMETHODCALLTYPE AddCallback( 
             /* [in] */ IBMDSwitcherRecordDiskCallback *callback) = 0;
@@ -23265,6 +25700,11 @@ EXTERN_C const IID IID_IBMDSwitcherRecordDisk;
             IBMDSwitcherRecordDisk * This,
             /* [out] */ BMDSwitcherRecordDiskStatus *diskStatus);
         
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordDisk, GetProperties)
+        HRESULT ( STDMETHODCALLTYPE *GetProperties )( 
+            IBMDSwitcherRecordDisk * This,
+            /* [out] */ BMDSwitcherRecordDiskProperties *diskProperties);
+        
         DECLSPEC_XFGVIRT(IBMDSwitcherRecordDisk, AddCallback)
         HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
             IBMDSwitcherRecordDisk * This,
@@ -23309,6 +25749,9 @@ EXTERN_C const IID IID_IBMDSwitcherRecordDisk;
 
 #define IBMDSwitcherRecordDisk_GetStatus(This,diskStatus)	\
     ( (This)->lpVtbl -> GetStatus(This,diskStatus) ) 
+
+#define IBMDSwitcherRecordDisk_GetProperties(This,diskProperties)	\
+    ( (This)->lpVtbl -> GetProperties(This,diskProperties) ) 
 
 #define IBMDSwitcherRecordDisk_AddCallback(This,callback)	\
     ( (This)->lpVtbl -> AddCallback(This,callback) ) 
@@ -23424,7 +25867,7 @@ EXTERN_C const IID IID_IBMDSwitcherRecordAV;
 
 #if defined(__cplusplus) && !defined(CINTERFACE)
     
-    MIDL_INTERFACE("916580BA-8655-4195-8138-EA038981A1FE")
+    MIDL_INTERFACE("0BFADE70-D2AC-48E0-8C59-3148D14A9BED")
     IBMDSwitcherRecordAV : public IUnknown
     {
     public:
@@ -23490,6 +25933,12 @@ EXTERN_C const IID IID_IBMDSwitcherRecordAV;
         
         virtual HRESULT STDMETHODCALLTYPE GetTotalRecordingTimeAvailable( 
             /* [out] */ unsigned int *totalRecordingTimeAvailable) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE IsProgramRecordingAvailable( 
+            /* [out] */ BOOL *recordingAvailable) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE IsISORecordingAvailable( 
+            /* [out] */ BOOL *available) = 0;
         
         virtual HRESULT STDMETHODCALLTYPE CreateIterator( 
             /* [in] */ REFIID iid,
@@ -23628,6 +26077,16 @@ EXTERN_C const IID IID_IBMDSwitcherRecordAV;
             IBMDSwitcherRecordAV * This,
             /* [out] */ unsigned int *totalRecordingTimeAvailable);
         
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordAV, IsProgramRecordingAvailable)
+        HRESULT ( STDMETHODCALLTYPE *IsProgramRecordingAvailable )( 
+            IBMDSwitcherRecordAV * This,
+            /* [out] */ BOOL *recordingAvailable);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordAV, IsISORecordingAvailable)
+        HRESULT ( STDMETHODCALLTYPE *IsISORecordingAvailable )( 
+            IBMDSwitcherRecordAV * This,
+            /* [out] */ BOOL *available);
+        
         DECLSPEC_XFGVIRT(IBMDSwitcherRecordAV, CreateIterator)
         HRESULT ( STDMETHODCALLTYPE *CreateIterator )( 
             IBMDSwitcherRecordAV * This,
@@ -23726,6 +26185,12 @@ EXTERN_C const IID IID_IBMDSwitcherRecordAV;
 
 #define IBMDSwitcherRecordAV_GetTotalRecordingTimeAvailable(This,totalRecordingTimeAvailable)	\
     ( (This)->lpVtbl -> GetTotalRecordingTimeAvailable(This,totalRecordingTimeAvailable) ) 
+
+#define IBMDSwitcherRecordAV_IsProgramRecordingAvailable(This,recordingAvailable)	\
+    ( (This)->lpVtbl -> IsProgramRecordingAvailable(This,recordingAvailable) ) 
+
+#define IBMDSwitcherRecordAV_IsISORecordingAvailable(This,available)	\
+    ( (This)->lpVtbl -> IsISORecordingAvailable(This,available) ) 
 
 #define IBMDSwitcherRecordAV_CreateIterator(This,iid,ppv)	\
     ( (This)->lpVtbl -> CreateIterator(This,iid,ppv) ) 
@@ -23881,7 +26346,7 @@ EXTERN_C const IID IID_IBMDSwitcherStreamRTMP;
 
 #if defined(__cplusplus) && !defined(CINTERFACE)
     
-    MIDL_INTERFACE("30CC3D23-DE0A-48CE-B46F-854D0C630549")
+    MIDL_INTERFACE("D076393C-B34B-4D7D-B68E-5A606C23FFE0")
     IBMDSwitcherStreamRTMP : public IUnknown
     {
     public:
@@ -23892,9 +26357,27 @@ EXTERN_C const IID IID_IBMDSwitcherStreamRTMP;
         virtual HRESULT STDMETHODCALLTYPE IsStreaming( 
             /* [out] */ BOOL *streaming) = 0;
         
+        virtual HRESULT STDMETHODCALLTYPE IsStreamingAvailable( 
+            /* [out] */ BOOL *available) = 0;
+        
         virtual HRESULT STDMETHODCALLTYPE GetStatus( 
             /* [out] */ BMDSwitcherStreamRTMPState *state,
             /* [out] */ BMDSwitcherStreamRTMPError *error) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CanStreamRTMP( 
+            /* [out] */ BOOL *canStreamRTMP) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CanStreamRTMPS( 
+            /* [out] */ BOOL *canStreamRTMPS) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CanStreamSRT( 
+            /* [out] */ BOOL *canStreamSRT) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CanStream4K( 
+            /* [out] */ BOOL *canStream4K) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CanDownConvert( 
+            /* [out] */ BOOL *canDownConvert) = 0;
         
         virtual HRESULT STDMETHODCALLTYPE SetServiceName( 
             /* [in] */ BSTR serviceName) = 0;
@@ -23914,6 +26397,11 @@ EXTERN_C const IID IID_IBMDSwitcherStreamRTMP;
         virtual HRESULT STDMETHODCALLTYPE GetKey( 
             /* [out] */ BSTR *key) = 0;
         
+        virtual HRESULT STDMETHODCALLTYPE SetBMDCloudDestination( 
+            /* [in] */ unsigned int slotID) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE ClearBMDCloudDestination( void) = 0;
+        
         virtual HRESULT STDMETHODCALLTYPE SetVideoBitrates( 
             /* [in] */ unsigned int lowBitrate,
             /* [in] */ unsigned int highBitrate) = 0;
@@ -23929,6 +26417,12 @@ EXTERN_C const IID IID_IBMDSwitcherStreamRTMP;
         virtual HRESULT STDMETHODCALLTYPE GetAudioBitrates( 
             /* [out] */ unsigned int *lowBitRate,
             /* [out] */ unsigned int *highBitRate) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetDownConvertMode( 
+            /* [in] */ BMDSwitcherStreamDownConvertMode downConvertMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetDownConvertMode( 
+            /* [out] */ BMDSwitcherStreamDownConvertMode *downConvertMode) = 0;
         
         virtual HRESULT STDMETHODCALLTYPE RequestDuration( void) = 0;
         
@@ -23962,11 +26456,35 @@ EXTERN_C const IID IID_IBMDSwitcherStreamRTMP;
         virtual HRESULT STDMETHODCALLTYPE GetLowLatency( 
             /* [out] */ BOOL *lowLatency) = 0;
         
+        virtual HRESULT STDMETHODCALLTYPE SetSRTExtensions( 
+            /* [in] */ BSTR extensions) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetSRTExtensions( 
+            /* [out] */ BSTR *extensions) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetProfileXml( 
+            /* [in] */ BSTR xml) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetProfile( 
+            /* [out] */ BSTR *profileName,
+            /* [out] */ unsigned int *lowVideoBitrates,
+            /* [out] */ unsigned int *highVideoBitrates,
+            /* [out] */ unsigned int *lowAudioBitrates,
+            /* [out] */ unsigned int *highAudioBitrates,
+            /* [out] */ BOOL *lowLatency,
+            /* [out] */ BMDSwitcherVideoMode *videoMode,
+            /* [out] */ BMDSwitcherVideoCodec *videoCodec,
+            /* [out] */ unsigned int *keyFrameInterval) = 0;
+        
         virtual HRESULT STDMETHODCALLTYPE AddCallback( 
             /* [in] */ IBMDSwitcherStreamRTMPCallback *callback) = 0;
         
         virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
             /* [in] */ IBMDSwitcherStreamRTMPCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CreateIterator( 
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv) = 0;
         
     };
     
@@ -24005,11 +26523,41 @@ EXTERN_C const IID IID_IBMDSwitcherStreamRTMP;
             IBMDSwitcherStreamRTMP * This,
             /* [out] */ BOOL *streaming);
         
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP, IsStreamingAvailable)
+        HRESULT ( STDMETHODCALLTYPE *IsStreamingAvailable )( 
+            IBMDSwitcherStreamRTMP * This,
+            /* [out] */ BOOL *available);
+        
         DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP, GetStatus)
         HRESULT ( STDMETHODCALLTYPE *GetStatus )( 
             IBMDSwitcherStreamRTMP * This,
             /* [out] */ BMDSwitcherStreamRTMPState *state,
             /* [out] */ BMDSwitcherStreamRTMPError *error);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP, CanStreamRTMP)
+        HRESULT ( STDMETHODCALLTYPE *CanStreamRTMP )( 
+            IBMDSwitcherStreamRTMP * This,
+            /* [out] */ BOOL *canStreamRTMP);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP, CanStreamRTMPS)
+        HRESULT ( STDMETHODCALLTYPE *CanStreamRTMPS )( 
+            IBMDSwitcherStreamRTMP * This,
+            /* [out] */ BOOL *canStreamRTMPS);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP, CanStreamSRT)
+        HRESULT ( STDMETHODCALLTYPE *CanStreamSRT )( 
+            IBMDSwitcherStreamRTMP * This,
+            /* [out] */ BOOL *canStreamSRT);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP, CanStream4K)
+        HRESULT ( STDMETHODCALLTYPE *CanStream4K )( 
+            IBMDSwitcherStreamRTMP * This,
+            /* [out] */ BOOL *canStream4K);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP, CanDownConvert)
+        HRESULT ( STDMETHODCALLTYPE *CanDownConvert )( 
+            IBMDSwitcherStreamRTMP * This,
+            /* [out] */ BOOL *canDownConvert);
         
         DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP, SetServiceName)
         HRESULT ( STDMETHODCALLTYPE *SetServiceName )( 
@@ -24041,6 +26589,15 @@ EXTERN_C const IID IID_IBMDSwitcherStreamRTMP;
             IBMDSwitcherStreamRTMP * This,
             /* [out] */ BSTR *key);
         
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP, SetBMDCloudDestination)
+        HRESULT ( STDMETHODCALLTYPE *SetBMDCloudDestination )( 
+            IBMDSwitcherStreamRTMP * This,
+            /* [in] */ unsigned int slotID);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP, ClearBMDCloudDestination)
+        HRESULT ( STDMETHODCALLTYPE *ClearBMDCloudDestination )( 
+            IBMDSwitcherStreamRTMP * This);
+        
         DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP, SetVideoBitrates)
         HRESULT ( STDMETHODCALLTYPE *SetVideoBitrates )( 
             IBMDSwitcherStreamRTMP * This,
@@ -24064,6 +26621,16 @@ EXTERN_C const IID IID_IBMDSwitcherStreamRTMP;
             IBMDSwitcherStreamRTMP * This,
             /* [out] */ unsigned int *lowBitRate,
             /* [out] */ unsigned int *highBitRate);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP, SetDownConvertMode)
+        HRESULT ( STDMETHODCALLTYPE *SetDownConvertMode )( 
+            IBMDSwitcherStreamRTMP * This,
+            /* [in] */ BMDSwitcherStreamDownConvertMode downConvertMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP, GetDownConvertMode)
+        HRESULT ( STDMETHODCALLTYPE *GetDownConvertMode )( 
+            IBMDSwitcherStreamRTMP * This,
+            /* [out] */ BMDSwitcherStreamDownConvertMode *downConvertMode);
         
         DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP, RequestDuration)
         HRESULT ( STDMETHODCALLTYPE *RequestDuration )( 
@@ -24115,6 +26682,34 @@ EXTERN_C const IID IID_IBMDSwitcherStreamRTMP;
             IBMDSwitcherStreamRTMP * This,
             /* [out] */ BOOL *lowLatency);
         
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP, SetSRTExtensions)
+        HRESULT ( STDMETHODCALLTYPE *SetSRTExtensions )( 
+            IBMDSwitcherStreamRTMP * This,
+            /* [in] */ BSTR extensions);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP, GetSRTExtensions)
+        HRESULT ( STDMETHODCALLTYPE *GetSRTExtensions )( 
+            IBMDSwitcherStreamRTMP * This,
+            /* [out] */ BSTR *extensions);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP, SetProfileXml)
+        HRESULT ( STDMETHODCALLTYPE *SetProfileXml )( 
+            IBMDSwitcherStreamRTMP * This,
+            /* [in] */ BSTR xml);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP, GetProfile)
+        HRESULT ( STDMETHODCALLTYPE *GetProfile )( 
+            IBMDSwitcherStreamRTMP * This,
+            /* [out] */ BSTR *profileName,
+            /* [out] */ unsigned int *lowVideoBitrates,
+            /* [out] */ unsigned int *highVideoBitrates,
+            /* [out] */ unsigned int *lowAudioBitrates,
+            /* [out] */ unsigned int *highAudioBitrates,
+            /* [out] */ BOOL *lowLatency,
+            /* [out] */ BMDSwitcherVideoMode *videoMode,
+            /* [out] */ BMDSwitcherVideoCodec *videoCodec,
+            /* [out] */ unsigned int *keyFrameInterval);
+        
         DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP, AddCallback)
         HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
             IBMDSwitcherStreamRTMP * This,
@@ -24124,6 +26719,12 @@ EXTERN_C const IID IID_IBMDSwitcherStreamRTMP;
         HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
             IBMDSwitcherStreamRTMP * This,
             /* [in] */ IBMDSwitcherStreamRTMPCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP, CreateIterator)
+        HRESULT ( STDMETHODCALLTYPE *CreateIterator )( 
+            IBMDSwitcherStreamRTMP * This,
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv);
         
         END_INTERFACE
     } IBMDSwitcherStreamRTMPVtbl;
@@ -24157,8 +26758,26 @@ EXTERN_C const IID IID_IBMDSwitcherStreamRTMP;
 #define IBMDSwitcherStreamRTMP_IsStreaming(This,streaming)	\
     ( (This)->lpVtbl -> IsStreaming(This,streaming) ) 
 
+#define IBMDSwitcherStreamRTMP_IsStreamingAvailable(This,available)	\
+    ( (This)->lpVtbl -> IsStreamingAvailable(This,available) ) 
+
 #define IBMDSwitcherStreamRTMP_GetStatus(This,state,error)	\
     ( (This)->lpVtbl -> GetStatus(This,state,error) ) 
+
+#define IBMDSwitcherStreamRTMP_CanStreamRTMP(This,canStreamRTMP)	\
+    ( (This)->lpVtbl -> CanStreamRTMP(This,canStreamRTMP) ) 
+
+#define IBMDSwitcherStreamRTMP_CanStreamRTMPS(This,canStreamRTMPS)	\
+    ( (This)->lpVtbl -> CanStreamRTMPS(This,canStreamRTMPS) ) 
+
+#define IBMDSwitcherStreamRTMP_CanStreamSRT(This,canStreamSRT)	\
+    ( (This)->lpVtbl -> CanStreamSRT(This,canStreamSRT) ) 
+
+#define IBMDSwitcherStreamRTMP_CanStream4K(This,canStream4K)	\
+    ( (This)->lpVtbl -> CanStream4K(This,canStream4K) ) 
+
+#define IBMDSwitcherStreamRTMP_CanDownConvert(This,canDownConvert)	\
+    ( (This)->lpVtbl -> CanDownConvert(This,canDownConvert) ) 
 
 #define IBMDSwitcherStreamRTMP_SetServiceName(This,serviceName)	\
     ( (This)->lpVtbl -> SetServiceName(This,serviceName) ) 
@@ -24178,6 +26797,12 @@ EXTERN_C const IID IID_IBMDSwitcherStreamRTMP;
 #define IBMDSwitcherStreamRTMP_GetKey(This,key)	\
     ( (This)->lpVtbl -> GetKey(This,key) ) 
 
+#define IBMDSwitcherStreamRTMP_SetBMDCloudDestination(This,slotID)	\
+    ( (This)->lpVtbl -> SetBMDCloudDestination(This,slotID) ) 
+
+#define IBMDSwitcherStreamRTMP_ClearBMDCloudDestination(This)	\
+    ( (This)->lpVtbl -> ClearBMDCloudDestination(This) ) 
+
 #define IBMDSwitcherStreamRTMP_SetVideoBitrates(This,lowBitrate,highBitrate)	\
     ( (This)->lpVtbl -> SetVideoBitrates(This,lowBitrate,highBitrate) ) 
 
@@ -24189,6 +26814,12 @@ EXTERN_C const IID IID_IBMDSwitcherStreamRTMP;
 
 #define IBMDSwitcherStreamRTMP_GetAudioBitrates(This,lowBitRate,highBitRate)	\
     ( (This)->lpVtbl -> GetAudioBitrates(This,lowBitRate,highBitRate) ) 
+
+#define IBMDSwitcherStreamRTMP_SetDownConvertMode(This,downConvertMode)	\
+    ( (This)->lpVtbl -> SetDownConvertMode(This,downConvertMode) ) 
+
+#define IBMDSwitcherStreamRTMP_GetDownConvertMode(This,downConvertMode)	\
+    ( (This)->lpVtbl -> GetDownConvertMode(This,downConvertMode) ) 
 
 #define IBMDSwitcherStreamRTMP_RequestDuration(This)	\
     ( (This)->lpVtbl -> RequestDuration(This) ) 
@@ -24217,11 +26848,26 @@ EXTERN_C const IID IID_IBMDSwitcherStreamRTMP;
 #define IBMDSwitcherStreamRTMP_GetLowLatency(This,lowLatency)	\
     ( (This)->lpVtbl -> GetLowLatency(This,lowLatency) ) 
 
+#define IBMDSwitcherStreamRTMP_SetSRTExtensions(This,extensions)	\
+    ( (This)->lpVtbl -> SetSRTExtensions(This,extensions) ) 
+
+#define IBMDSwitcherStreamRTMP_GetSRTExtensions(This,extensions)	\
+    ( (This)->lpVtbl -> GetSRTExtensions(This,extensions) ) 
+
+#define IBMDSwitcherStreamRTMP_SetProfileXml(This,xml)	\
+    ( (This)->lpVtbl -> SetProfileXml(This,xml) ) 
+
+#define IBMDSwitcherStreamRTMP_GetProfile(This,profileName,lowVideoBitrates,highVideoBitrates,lowAudioBitrates,highAudioBitrates,lowLatency,videoMode,videoCodec,keyFrameInterval)	\
+    ( (This)->lpVtbl -> GetProfile(This,profileName,lowVideoBitrates,highVideoBitrates,lowAudioBitrates,highAudioBitrates,lowLatency,videoMode,videoCodec,keyFrameInterval) ) 
+
 #define IBMDSwitcherStreamRTMP_AddCallback(This,callback)	\
     ( (This)->lpVtbl -> AddCallback(This,callback) ) 
 
 #define IBMDSwitcherStreamRTMP_RemoveCallback(This,callback)	\
     ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#define IBMDSwitcherStreamRTMP_CreateIterator(This,iid,ppv)	\
+    ( (This)->lpVtbl -> CreateIterator(This,iid,ppv) ) 
 
 #endif /* COBJMACROS */
 
@@ -24245,7 +26891,7 @@ EXTERN_C const IID IID_IBMDSwitcherStreamRTMPCallback;
 
 #if defined(__cplusplus) && !defined(CINTERFACE)
     
-    MIDL_INTERFACE("0A7F37FF-3195-4EF2-82C9-AA3751906059")
+    MIDL_INTERFACE("ADA3BF12-9FA5-4666-BCCD-688E87CABC64")
     IBMDSwitcherStreamRTMPCallback : public IUnknown
     {
     public:
@@ -24255,6 +26901,10 @@ EXTERN_C const IID IID_IBMDSwitcherStreamRTMPCallback;
         virtual HRESULT STDMETHODCALLTYPE NotifyStatus( 
             /* [in] */ BMDSwitcherStreamRTMPState stateType,
             /* [in] */ BMDSwitcherStreamRTMPError error) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE NotifyCloudStreamingDestination( 
+            /* [in] */ BMDSwitcherCloudStreamDestinationConfigurationEventType eventType,
+            /* [in] */ unsigned int id) = 0;
         
     };
     
@@ -24291,6 +26941,12 @@ EXTERN_C const IID IID_IBMDSwitcherStreamRTMPCallback;
             /* [in] */ BMDSwitcherStreamRTMPState stateType,
             /* [in] */ BMDSwitcherStreamRTMPError error);
         
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMPCallback, NotifyCloudStreamingDestination)
+        HRESULT ( STDMETHODCALLTYPE *NotifyCloudStreamingDestination )( 
+            IBMDSwitcherStreamRTMPCallback * This,
+            /* [in] */ BMDSwitcherCloudStreamDestinationConfigurationEventType eventType,
+            /* [in] */ unsigned int id);
+        
         END_INTERFACE
     } IBMDSwitcherStreamRTMPCallbackVtbl;
 
@@ -24320,6 +26976,9 @@ EXTERN_C const IID IID_IBMDSwitcherStreamRTMPCallback;
 #define IBMDSwitcherStreamRTMPCallback_NotifyStatus(This,stateType,error)	\
     ( (This)->lpVtbl -> NotifyStatus(This,stateType,error) ) 
 
+#define IBMDSwitcherStreamRTMPCallback_NotifyCloudStreamingDestination(This,eventType,id)	\
+    ( (This)->lpVtbl -> NotifyCloudStreamingDestination(This,eventType,id) ) 
+
 #endif /* COBJMACROS */
 
 
@@ -24329,6 +26988,337 @@ EXTERN_C const IID IID_IBMDSwitcherStreamRTMPCallback;
 
 
 #endif 	/* __IBMDSwitcherStreamRTMPCallback_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherCloudStreamDestination_INTERFACE_DEFINED__
+#define __IBMDSwitcherCloudStreamDestination_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherCloudStreamDestination */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherCloudStreamDestination;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("0F22BB0C-D097-4271-98F6-856EE6247323")
+    IBMDSwitcherCloudStreamDestination : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE GetId( 
+            /* [out] */ unsigned int *id) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetRouterId( 
+            /* [out] */ unsigned int *routerID) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetName( 
+            /* [out] */ BSTR *destinationName) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetRouterName( 
+            /* [out] */ BSTR *routerName) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetClaimStatus( 
+            /* [out] */ BMDSwitcherCloudStreamRouterSlotClaimStatus *claimStatus) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherCloudStreamDestinationCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherCloudStreamDestinationCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherCloudStreamDestinationVtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherCloudStreamDestination * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherCloudStreamDestination * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherCloudStreamDestination * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherCloudStreamDestination, GetId)
+        HRESULT ( STDMETHODCALLTYPE *GetId )( 
+            IBMDSwitcherCloudStreamDestination * This,
+            /* [out] */ unsigned int *id);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherCloudStreamDestination, GetRouterId)
+        HRESULT ( STDMETHODCALLTYPE *GetRouterId )( 
+            IBMDSwitcherCloudStreamDestination * This,
+            /* [out] */ unsigned int *routerID);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherCloudStreamDestination, GetName)
+        HRESULT ( STDMETHODCALLTYPE *GetName )( 
+            IBMDSwitcherCloudStreamDestination * This,
+            /* [out] */ BSTR *destinationName);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherCloudStreamDestination, GetRouterName)
+        HRESULT ( STDMETHODCALLTYPE *GetRouterName )( 
+            IBMDSwitcherCloudStreamDestination * This,
+            /* [out] */ BSTR *routerName);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherCloudStreamDestination, GetClaimStatus)
+        HRESULT ( STDMETHODCALLTYPE *GetClaimStatus )( 
+            IBMDSwitcherCloudStreamDestination * This,
+            /* [out] */ BMDSwitcherCloudStreamRouterSlotClaimStatus *claimStatus);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherCloudStreamDestination, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcherCloudStreamDestination * This,
+            /* [in] */ IBMDSwitcherCloudStreamDestinationCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherCloudStreamDestination, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcherCloudStreamDestination * This,
+            /* [in] */ IBMDSwitcherCloudStreamDestinationCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcherCloudStreamDestinationVtbl;
+
+    interface IBMDSwitcherCloudStreamDestination
+    {
+        CONST_VTBL struct IBMDSwitcherCloudStreamDestinationVtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherCloudStreamDestination_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherCloudStreamDestination_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherCloudStreamDestination_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherCloudStreamDestination_GetId(This,id)	\
+    ( (This)->lpVtbl -> GetId(This,id) ) 
+
+#define IBMDSwitcherCloudStreamDestination_GetRouterId(This,routerID)	\
+    ( (This)->lpVtbl -> GetRouterId(This,routerID) ) 
+
+#define IBMDSwitcherCloudStreamDestination_GetName(This,destinationName)	\
+    ( (This)->lpVtbl -> GetName(This,destinationName) ) 
+
+#define IBMDSwitcherCloudStreamDestination_GetRouterName(This,routerName)	\
+    ( (This)->lpVtbl -> GetRouterName(This,routerName) ) 
+
+#define IBMDSwitcherCloudStreamDestination_GetClaimStatus(This,claimStatus)	\
+    ( (This)->lpVtbl -> GetClaimStatus(This,claimStatus) ) 
+
+#define IBMDSwitcherCloudStreamDestination_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcherCloudStreamDestination_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherCloudStreamDestination_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherCloudStreamDestinationCallback_INTERFACE_DEFINED__
+#define __IBMDSwitcherCloudStreamDestinationCallback_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherCloudStreamDestinationCallback */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherCloudStreamDestinationCallback;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("B458A399-511F-4B33-982D-FF2D86B0BA6D")
+    IBMDSwitcherCloudStreamDestinationCallback : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE Notify( 
+            /* [in] */ BMDSwitcherCloudStreamDestinationEventType eventType) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherCloudStreamDestinationCallbackVtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherCloudStreamDestinationCallback * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherCloudStreamDestinationCallback * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherCloudStreamDestinationCallback * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherCloudStreamDestinationCallback, Notify)
+        HRESULT ( STDMETHODCALLTYPE *Notify )( 
+            IBMDSwitcherCloudStreamDestinationCallback * This,
+            /* [in] */ BMDSwitcherCloudStreamDestinationEventType eventType);
+        
+        END_INTERFACE
+    } IBMDSwitcherCloudStreamDestinationCallbackVtbl;
+
+    interface IBMDSwitcherCloudStreamDestinationCallback
+    {
+        CONST_VTBL struct IBMDSwitcherCloudStreamDestinationCallbackVtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherCloudStreamDestinationCallback_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherCloudStreamDestinationCallback_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherCloudStreamDestinationCallback_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherCloudStreamDestinationCallback_Notify(This,eventType)	\
+    ( (This)->lpVtbl -> Notify(This,eventType) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherCloudStreamDestinationCallback_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherCloudStreamDestinationIterator_INTERFACE_DEFINED__
+#define __IBMDSwitcherCloudStreamDestinationIterator_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherCloudStreamDestinationIterator */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherCloudStreamDestinationIterator;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("A6F67684-F24A-428A-AE4D-35665B2727E5")
+    IBMDSwitcherCloudStreamDestinationIterator : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE Next( 
+            /* [out] */ IBMDSwitcherCloudStreamDestination **destination) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetById( 
+            /* [in] */ unsigned int destinationID,
+            /* [out] */ IBMDSwitcherCloudStreamDestination **destination) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherCloudStreamDestinationIteratorVtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherCloudStreamDestinationIterator * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherCloudStreamDestinationIterator * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherCloudStreamDestinationIterator * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherCloudStreamDestinationIterator, Next)
+        HRESULT ( STDMETHODCALLTYPE *Next )( 
+            IBMDSwitcherCloudStreamDestinationIterator * This,
+            /* [out] */ IBMDSwitcherCloudStreamDestination **destination);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherCloudStreamDestinationIterator, GetById)
+        HRESULT ( STDMETHODCALLTYPE *GetById )( 
+            IBMDSwitcherCloudStreamDestinationIterator * This,
+            /* [in] */ unsigned int destinationID,
+            /* [out] */ IBMDSwitcherCloudStreamDestination **destination);
+        
+        END_INTERFACE
+    } IBMDSwitcherCloudStreamDestinationIteratorVtbl;
+
+    interface IBMDSwitcherCloudStreamDestinationIterator
+    {
+        CONST_VTBL struct IBMDSwitcherCloudStreamDestinationIteratorVtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherCloudStreamDestinationIterator_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherCloudStreamDestinationIterator_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherCloudStreamDestinationIterator_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherCloudStreamDestinationIterator_Next(This,destination)	\
+    ( (This)->lpVtbl -> Next(This,destination) ) 
+
+#define IBMDSwitcherCloudStreamDestinationIterator_GetById(This,destinationID,destination)	\
+    ( (This)->lpVtbl -> GetById(This,destinationID,destination) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherCloudStreamDestinationIterator_INTERFACE_DEFINED__ */
 
 
 #ifndef __IBMDSwitcherRemoteSourceConfiguration_INTERFACE_DEFINED__
@@ -24342,14 +27332,10 @@ EXTERN_C const IID IID_IBMDSwitcherRemoteSourceConfiguration;
 
 #if defined(__cplusplus) && !defined(CINTERFACE)
     
-    MIDL_INTERFACE("4F61EB94-1D24-4344-8EDB-E2946921F5EE")
+    MIDL_INTERFACE("54EB41F1-3D2F-4B99-A611-E6C9D4733AEA")
     IBMDSwitcherRemoteSourceConfiguration : public IUnknown
     {
     public:
-        virtual HRESULT STDMETHODCALLTYPE CreateIterator( 
-            /* [in] */ REFIID iid,
-            /* [out] */ LPVOID *ppv) = 0;
-        
         virtual HRESULT STDMETHODCALLTYPE AddExternalSource( 
             /* [in] */ BSTR key,
             /* [in] */ BSTR name,
@@ -24369,11 +27355,11 @@ EXTERN_C const IID IID_IBMDSwitcherRemoteSourceConfiguration;
         virtual HRESULT STDMETHODCALLTYPE GetInternetAddress( 
             /* [out] */ BSTR *internetAddress) = 0;
         
-        virtual HRESULT STDMETHODCALLTYPE GetInternetPort( 
-            /* [out] */ unsigned short *internetPort) = 0;
-        
         virtual HRESULT STDMETHODCALLTYPE SetInternetAddress( 
             /* [in] */ BSTR internetAddress) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetInternetPort( 
+            /* [out] */ unsigned short *internetPort) = 0;
         
         virtual HRESULT STDMETHODCALLTYPE SetInternetPort( 
             /* [in] */ unsigned short internetPort) = 0;
@@ -24383,6 +27369,13 @@ EXTERN_C const IID IID_IBMDSwitcherRemoteSourceConfiguration;
         
         virtual HRESULT STDMETHODCALLTYPE GetPortStatus( 
             /* [out] */ BMDSwitcherRemoteSourcePortStatusType *portStatus) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetMaxSources( 
+            /* [out] */ unsigned char *maxRemoteSources) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CreateIterator( 
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv) = 0;
         
         virtual HRESULT STDMETHODCALLTYPE AddCallback( 
             /* [in] */ IBMDSwitcherRemoteSourceConfigurationCallback *callback) = 0;
@@ -24413,12 +27406,6 @@ EXTERN_C const IID IID_IBMDSwitcherRemoteSourceConfiguration;
         DECLSPEC_XFGVIRT(IUnknown, Release)
         ULONG ( STDMETHODCALLTYPE *Release )( 
             IBMDSwitcherRemoteSourceConfiguration * This);
-        
-        DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceConfiguration, CreateIterator)
-        HRESULT ( STDMETHODCALLTYPE *CreateIterator )( 
-            IBMDSwitcherRemoteSourceConfiguration * This,
-            /* [in] */ REFIID iid,
-            /* [out] */ LPVOID *ppv);
         
         DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceConfiguration, AddExternalSource)
         HRESULT ( STDMETHODCALLTYPE *AddExternalSource )( 
@@ -24451,15 +27438,15 @@ EXTERN_C const IID IID_IBMDSwitcherRemoteSourceConfiguration;
             IBMDSwitcherRemoteSourceConfiguration * This,
             /* [out] */ BSTR *internetAddress);
         
-        DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceConfiguration, GetInternetPort)
-        HRESULT ( STDMETHODCALLTYPE *GetInternetPort )( 
-            IBMDSwitcherRemoteSourceConfiguration * This,
-            /* [out] */ unsigned short *internetPort);
-        
         DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceConfiguration, SetInternetAddress)
         HRESULT ( STDMETHODCALLTYPE *SetInternetAddress )( 
             IBMDSwitcherRemoteSourceConfiguration * This,
             /* [in] */ BSTR internetAddress);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceConfiguration, GetInternetPort)
+        HRESULT ( STDMETHODCALLTYPE *GetInternetPort )( 
+            IBMDSwitcherRemoteSourceConfiguration * This,
+            /* [out] */ unsigned short *internetPort);
         
         DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceConfiguration, SetInternetPort)
         HRESULT ( STDMETHODCALLTYPE *SetInternetPort )( 
@@ -24475,6 +27462,17 @@ EXTERN_C const IID IID_IBMDSwitcherRemoteSourceConfiguration;
         HRESULT ( STDMETHODCALLTYPE *GetPortStatus )( 
             IBMDSwitcherRemoteSourceConfiguration * This,
             /* [out] */ BMDSwitcherRemoteSourcePortStatusType *portStatus);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceConfiguration, GetMaxSources)
+        HRESULT ( STDMETHODCALLTYPE *GetMaxSources )( 
+            IBMDSwitcherRemoteSourceConfiguration * This,
+            /* [out] */ unsigned char *maxRemoteSources);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceConfiguration, CreateIterator)
+        HRESULT ( STDMETHODCALLTYPE *CreateIterator )( 
+            IBMDSwitcherRemoteSourceConfiguration * This,
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv);
         
         DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceConfiguration, AddCallback)
         HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
@@ -24509,9 +27507,6 @@ EXTERN_C const IID IID_IBMDSwitcherRemoteSourceConfiguration;
     ( (This)->lpVtbl -> Release(This) ) 
 
 
-#define IBMDSwitcherRemoteSourceConfiguration_CreateIterator(This,iid,ppv)	\
-    ( (This)->lpVtbl -> CreateIterator(This,iid,ppv) ) 
-
 #define IBMDSwitcherRemoteSourceConfiguration_AddExternalSource(This,key,name,enabled)	\
     ( (This)->lpVtbl -> AddExternalSource(This,key,name,enabled) ) 
 
@@ -24530,11 +27525,11 @@ EXTERN_C const IID IID_IBMDSwitcherRemoteSourceConfiguration;
 #define IBMDSwitcherRemoteSourceConfiguration_GetInternetAddress(This,internetAddress)	\
     ( (This)->lpVtbl -> GetInternetAddress(This,internetAddress) ) 
 
-#define IBMDSwitcherRemoteSourceConfiguration_GetInternetPort(This,internetPort)	\
-    ( (This)->lpVtbl -> GetInternetPort(This,internetPort) ) 
-
 #define IBMDSwitcherRemoteSourceConfiguration_SetInternetAddress(This,internetAddress)	\
     ( (This)->lpVtbl -> SetInternetAddress(This,internetAddress) ) 
+
+#define IBMDSwitcherRemoteSourceConfiguration_GetInternetPort(This,internetPort)	\
+    ( (This)->lpVtbl -> GetInternetPort(This,internetPort) ) 
 
 #define IBMDSwitcherRemoteSourceConfiguration_SetInternetPort(This,internetPort)	\
     ( (This)->lpVtbl -> SetInternetPort(This,internetPort) ) 
@@ -24544,6 +27539,12 @@ EXTERN_C const IID IID_IBMDSwitcherRemoteSourceConfiguration;
 
 #define IBMDSwitcherRemoteSourceConfiguration_GetPortStatus(This,portStatus)	\
     ( (This)->lpVtbl -> GetPortStatus(This,portStatus) ) 
+
+#define IBMDSwitcherRemoteSourceConfiguration_GetMaxSources(This,maxRemoteSources)	\
+    ( (This)->lpVtbl -> GetMaxSources(This,maxRemoteSources) ) 
+
+#define IBMDSwitcherRemoteSourceConfiguration_CreateIterator(This,iid,ppv)	\
+    ( (This)->lpVtbl -> CreateIterator(This,iid,ppv) ) 
 
 #define IBMDSwitcherRemoteSourceConfiguration_AddCallback(This,callback)	\
     ( (This)->lpVtbl -> AddCallback(This,callback) ) 
@@ -24577,12 +27578,12 @@ EXTERN_C const IID IID_IBMDSwitcherRemoteSourceConfigurationCallback;
     IBMDSwitcherRemoteSourceConfigurationCallback : public IUnknown
     {
     public:
+        virtual HRESULT STDMETHODCALLTYPE Notify( 
+            /* [in] */ BMDSwitcherRemoteSourceConfigurationEventType eventType) = 0;
+        
         virtual HRESULT STDMETHODCALLTYPE NotifySource( 
             /* [in] */ BMDSwitcherRemoteSourceConfigurationSourceEventType sourceEventType,
             /* [in] */ unsigned int sourceId) = 0;
-        
-        virtual HRESULT STDMETHODCALLTYPE Notify( 
-            /* [in] */ BMDSwitcherRemoteSourceConfigurationEventType eventType) = 0;
         
     };
     
@@ -24608,16 +27609,16 @@ EXTERN_C const IID IID_IBMDSwitcherRemoteSourceConfigurationCallback;
         ULONG ( STDMETHODCALLTYPE *Release )( 
             IBMDSwitcherRemoteSourceConfigurationCallback * This);
         
+        DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceConfigurationCallback, Notify)
+        HRESULT ( STDMETHODCALLTYPE *Notify )( 
+            IBMDSwitcherRemoteSourceConfigurationCallback * This,
+            /* [in] */ BMDSwitcherRemoteSourceConfigurationEventType eventType);
+        
         DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceConfigurationCallback, NotifySource)
         HRESULT ( STDMETHODCALLTYPE *NotifySource )( 
             IBMDSwitcherRemoteSourceConfigurationCallback * This,
             /* [in] */ BMDSwitcherRemoteSourceConfigurationSourceEventType sourceEventType,
             /* [in] */ unsigned int sourceId);
-        
-        DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceConfigurationCallback, Notify)
-        HRESULT ( STDMETHODCALLTYPE *Notify )( 
-            IBMDSwitcherRemoteSourceConfigurationCallback * This,
-            /* [in] */ BMDSwitcherRemoteSourceConfigurationEventType eventType);
         
         END_INTERFACE
     } IBMDSwitcherRemoteSourceConfigurationCallbackVtbl;
@@ -24642,11 +27643,11 @@ EXTERN_C const IID IID_IBMDSwitcherRemoteSourceConfigurationCallback;
     ( (This)->lpVtbl -> Release(This) ) 
 
 
-#define IBMDSwitcherRemoteSourceConfigurationCallback_NotifySource(This,sourceEventType,sourceId)	\
-    ( (This)->lpVtbl -> NotifySource(This,sourceEventType,sourceId) ) 
-
 #define IBMDSwitcherRemoteSourceConfigurationCallback_Notify(This,eventType)	\
     ( (This)->lpVtbl -> Notify(This,eventType) ) 
+
+#define IBMDSwitcherRemoteSourceConfigurationCallback_NotifySource(This,sourceEventType,sourceId)	\
+    ( (This)->lpVtbl -> NotifySource(This,sourceEventType,sourceId) ) 
 
 #endif /* COBJMACROS */
 
@@ -25313,6 +28314,196 @@ EXTERN_C const IID IID_IBMDSwitcherRemoteSourceExternalCallback;
 
 
 #endif 	/* __IBMDSwitcherRemoteSourceExternalCallback_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherRemoteSourceCloud_INTERFACE_DEFINED__
+#define __IBMDSwitcherRemoteSourceCloud_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherRemoteSourceCloud */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherRemoteSourceCloud;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("8382FDCF-4C1F-4324-8C3D-846F429B3465")
+    IBMDSwitcherRemoteSourceCloud : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE GetClaimStatus( 
+            /* [out] */ BMDSwitcherCloudStreamRouterSlotClaimStatus *claimStatus) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherRemoteSourceCloudCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherRemoteSourceCloudCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherRemoteSourceCloudVtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherRemoteSourceCloud * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherRemoteSourceCloud * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherRemoteSourceCloud * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceCloud, GetClaimStatus)
+        HRESULT ( STDMETHODCALLTYPE *GetClaimStatus )( 
+            IBMDSwitcherRemoteSourceCloud * This,
+            /* [out] */ BMDSwitcherCloudStreamRouterSlotClaimStatus *claimStatus);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceCloud, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcherRemoteSourceCloud * This,
+            /* [in] */ IBMDSwitcherRemoteSourceCloudCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceCloud, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcherRemoteSourceCloud * This,
+            /* [in] */ IBMDSwitcherRemoteSourceCloudCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcherRemoteSourceCloudVtbl;
+
+    interface IBMDSwitcherRemoteSourceCloud
+    {
+        CONST_VTBL struct IBMDSwitcherRemoteSourceCloudVtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherRemoteSourceCloud_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherRemoteSourceCloud_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherRemoteSourceCloud_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherRemoteSourceCloud_GetClaimStatus(This,claimStatus)	\
+    ( (This)->lpVtbl -> GetClaimStatus(This,claimStatus) ) 
+
+#define IBMDSwitcherRemoteSourceCloud_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcherRemoteSourceCloud_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherRemoteSourceCloud_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherRemoteSourceCloudCallback_INTERFACE_DEFINED__
+#define __IBMDSwitcherRemoteSourceCloudCallback_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherRemoteSourceCloudCallback */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherRemoteSourceCloudCallback;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("EF2CB6DD-D46E-4889-B116-260F15E8D667")
+    IBMDSwitcherRemoteSourceCloudCallback : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE Notify( 
+            /* [in] */ BMDSwitcherRemoteSourceCloudEventType eventType) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherRemoteSourceCloudCallbackVtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherRemoteSourceCloudCallback * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherRemoteSourceCloudCallback * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherRemoteSourceCloudCallback * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceCloudCallback, Notify)
+        HRESULT ( STDMETHODCALLTYPE *Notify )( 
+            IBMDSwitcherRemoteSourceCloudCallback * This,
+            /* [in] */ BMDSwitcherRemoteSourceCloudEventType eventType);
+        
+        END_INTERFACE
+    } IBMDSwitcherRemoteSourceCloudCallbackVtbl;
+
+    interface IBMDSwitcherRemoteSourceCloudCallback
+    {
+        CONST_VTBL struct IBMDSwitcherRemoteSourceCloudCallbackVtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherRemoteSourceCloudCallback_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherRemoteSourceCloudCallback_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherRemoteSourceCloudCallback_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherRemoteSourceCloudCallback_Notify(This,eventType)	\
+    ( (This)->lpVtbl -> Notify(This,eventType) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherRemoteSourceCloudCallback_INTERFACE_DEFINED__ */
 
 
 #ifndef __IBMDSwitcherCameraControlParameterIterator_INTERFACE_DEFINED__
@@ -26974,7 +30165,7 @@ EXTERN_C const IID IID_IBMDSwitcherSerialPort;
 
 #if defined(__cplusplus) && !defined(CINTERFACE)
     
-    MIDL_INTERFACE("14BEA77D-3F69-4FBF-A331-F5EA9FF6A42E")
+    MIDL_INTERFACE("C8739013-9317-4979-92FB-43D9450FE6A7")
     IBMDSwitcherSerialPort : public IUnknown
     {
     public:
@@ -26987,6 +30178,12 @@ EXTERN_C const IID IID_IBMDSwitcherSerialPort;
         virtual HRESULT STDMETHODCALLTYPE DoesSupportFunction( 
             /* [in] */ BMDSwitcherSerialPortFunction function,
             /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetBaudRate( 
+            /* [in] */ BMDSwitcherSerialPortBaudRate baudRate) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetBaudRate( 
+            /* [out] */ BMDSwitcherSerialPortBaudRate *baudRate) = 0;
         
         virtual HRESULT STDMETHODCALLTYPE AddCallback( 
             /* [in] */ IBMDSwitcherSerialPortCallback *callback) = 0;
@@ -27034,6 +30231,16 @@ EXTERN_C const IID IID_IBMDSwitcherSerialPort;
             /* [in] */ BMDSwitcherSerialPortFunction function,
             /* [out] */ BOOL *supported);
         
+        DECLSPEC_XFGVIRT(IBMDSwitcherSerialPort, SetBaudRate)
+        HRESULT ( STDMETHODCALLTYPE *SetBaudRate )( 
+            IBMDSwitcherSerialPort * This,
+            /* [in] */ BMDSwitcherSerialPortBaudRate baudRate);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSerialPort, GetBaudRate)
+        HRESULT ( STDMETHODCALLTYPE *GetBaudRate )( 
+            IBMDSwitcherSerialPort * This,
+            /* [out] */ BMDSwitcherSerialPortBaudRate *baudRate);
+        
         DECLSPEC_XFGVIRT(IBMDSwitcherSerialPort, AddCallback)
         HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
             IBMDSwitcherSerialPort * This,
@@ -27076,6 +30283,12 @@ EXTERN_C const IID IID_IBMDSwitcherSerialPort;
 #define IBMDSwitcherSerialPort_DoesSupportFunction(This,function,supported)	\
     ( (This)->lpVtbl -> DoesSupportFunction(This,function,supported) ) 
 
+#define IBMDSwitcherSerialPort_SetBaudRate(This,baudRate)	\
+    ( (This)->lpVtbl -> SetBaudRate(This,baudRate) ) 
+
+#define IBMDSwitcherSerialPort_GetBaudRate(This,baudRate)	\
+    ( (This)->lpVtbl -> GetBaudRate(This,baudRate) ) 
+
 #define IBMDSwitcherSerialPort_AddCallback(This,callback)	\
     ( (This)->lpVtbl -> AddCallback(This,callback) ) 
 
@@ -27091,6 +30304,220 @@ EXTERN_C const IID IID_IBMDSwitcherSerialPort;
 
 
 #endif 	/* __IBMDSwitcherSerialPort_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherUSBPortCallback_INTERFACE_DEFINED__
+#define __IBMDSwitcherUSBPortCallback_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherUSBPortCallback */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherUSBPortCallback;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("770490CC-569A-4114-8DEA-499678213E10")
+    IBMDSwitcherUSBPortCallback : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE Notify( 
+            /* [in] */ BMDSwitcherUSBPortEventType eventType) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherUSBPortCallbackVtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherUSBPortCallback * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherUSBPortCallback * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherUSBPortCallback * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherUSBPortCallback, Notify)
+        HRESULT ( STDMETHODCALLTYPE *Notify )( 
+            IBMDSwitcherUSBPortCallback * This,
+            /* [in] */ BMDSwitcherUSBPortEventType eventType);
+        
+        END_INTERFACE
+    } IBMDSwitcherUSBPortCallbackVtbl;
+
+    interface IBMDSwitcherUSBPortCallback
+    {
+        CONST_VTBL struct IBMDSwitcherUSBPortCallbackVtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherUSBPortCallback_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherUSBPortCallback_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherUSBPortCallback_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherUSBPortCallback_Notify(This,eventType)	\
+    ( (This)->lpVtbl -> Notify(This,eventType) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherUSBPortCallback_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherUSBPort_INTERFACE_DEFINED__
+#define __IBMDSwitcherUSBPort_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherUSBPort */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherUSBPort;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("C724B245-0B14-496C-9CD1-FA29795313CB")
+    IBMDSwitcherUSBPort : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE SetFunction( 
+            /* [in] */ BMDSwitcherUSBPortFunction function) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetFunction( 
+            /* [out] */ BMDSwitcherUSBPortFunction *function) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportFunction( 
+            /* [in] */ BMDSwitcherUSBPortFunction function,
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherUSBPortCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherUSBPortCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherUSBPortVtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherUSBPort * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherUSBPort * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherUSBPort * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherUSBPort, SetFunction)
+        HRESULT ( STDMETHODCALLTYPE *SetFunction )( 
+            IBMDSwitcherUSBPort * This,
+            /* [in] */ BMDSwitcherUSBPortFunction function);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherUSBPort, GetFunction)
+        HRESULT ( STDMETHODCALLTYPE *GetFunction )( 
+            IBMDSwitcherUSBPort * This,
+            /* [out] */ BMDSwitcherUSBPortFunction *function);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherUSBPort, DoesSupportFunction)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportFunction )( 
+            IBMDSwitcherUSBPort * This,
+            /* [in] */ BMDSwitcherUSBPortFunction function,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherUSBPort, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcherUSBPort * This,
+            /* [in] */ IBMDSwitcherUSBPortCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherUSBPort, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcherUSBPort * This,
+            /* [in] */ IBMDSwitcherUSBPortCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcherUSBPortVtbl;
+
+    interface IBMDSwitcherUSBPort
+    {
+        CONST_VTBL struct IBMDSwitcherUSBPortVtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherUSBPort_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherUSBPort_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherUSBPort_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherUSBPort_SetFunction(This,function)	\
+    ( (This)->lpVtbl -> SetFunction(This,function) ) 
+
+#define IBMDSwitcherUSBPort_GetFunction(This,function)	\
+    ( (This)->lpVtbl -> GetFunction(This,function) ) 
+
+#define IBMDSwitcherUSBPort_DoesSupportFunction(This,function,supported)	\
+    ( (This)->lpVtbl -> DoesSupportFunction(This,function,supported) ) 
+
+#define IBMDSwitcherUSBPort_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcherUSBPort_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherUSBPort_INTERFACE_DEFINED__ */
 
 
 #ifndef __IBMDSwitcherHyperDeckClipCallback_INTERFACE_DEFINED__
@@ -27466,6 +30893,687 @@ EXTERN_C const IID IID_IBMDSwitcherHyperDeckClipIterator;
 #endif 	/* __IBMDSwitcherHyperDeckClipIterator_INTERFACE_DEFINED__ */
 
 
+#ifndef __IBMDSwitcherVisca_INTERFACE_DEFINED__
+#define __IBMDSwitcherVisca_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherVisca */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherVisca;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("33A7054B-AA40-4806-B5C2-0A62BBDD52C2")
+    IBMDSwitcherVisca : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportIP( 
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportSerial( 
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE MaxIPDevices( 
+            /* [out] */ unsigned int *maxDevices) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE MaxSerialDevices( 
+            /* [out] */ unsigned int *maxDevices) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddIPDevice( 
+            /* [in] */ BSTR url,
+            /* [in] */ BSTR name) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveDevice( 
+            /* [in] */ BMDSwitcherViscaDeviceId id) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE PingIPAddress( 
+            /* [in] */ BSTR url) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE ScanSerialDevices( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CreateIterator( 
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherViscaCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherViscaCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherViscaVtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherVisca * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherVisca * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherVisca * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherVisca, DoesSupportIP)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportIP )( 
+            IBMDSwitcherVisca * This,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherVisca, DoesSupportSerial)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportSerial )( 
+            IBMDSwitcherVisca * This,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherVisca, MaxIPDevices)
+        HRESULT ( STDMETHODCALLTYPE *MaxIPDevices )( 
+            IBMDSwitcherVisca * This,
+            /* [out] */ unsigned int *maxDevices);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherVisca, MaxSerialDevices)
+        HRESULT ( STDMETHODCALLTYPE *MaxSerialDevices )( 
+            IBMDSwitcherVisca * This,
+            /* [out] */ unsigned int *maxDevices);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherVisca, AddIPDevice)
+        HRESULT ( STDMETHODCALLTYPE *AddIPDevice )( 
+            IBMDSwitcherVisca * This,
+            /* [in] */ BSTR url,
+            /* [in] */ BSTR name);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherVisca, RemoveDevice)
+        HRESULT ( STDMETHODCALLTYPE *RemoveDevice )( 
+            IBMDSwitcherVisca * This,
+            /* [in] */ BMDSwitcherViscaDeviceId id);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherVisca, PingIPAddress)
+        HRESULT ( STDMETHODCALLTYPE *PingIPAddress )( 
+            IBMDSwitcherVisca * This,
+            /* [in] */ BSTR url);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherVisca, ScanSerialDevices)
+        HRESULT ( STDMETHODCALLTYPE *ScanSerialDevices )( 
+            IBMDSwitcherVisca * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherVisca, CreateIterator)
+        HRESULT ( STDMETHODCALLTYPE *CreateIterator )( 
+            IBMDSwitcherVisca * This,
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherVisca, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcherVisca * This,
+            /* [in] */ IBMDSwitcherViscaCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherVisca, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcherVisca * This,
+            /* [in] */ IBMDSwitcherViscaCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcherViscaVtbl;
+
+    interface IBMDSwitcherVisca
+    {
+        CONST_VTBL struct IBMDSwitcherViscaVtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherVisca_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherVisca_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherVisca_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherVisca_DoesSupportIP(This,supported)	\
+    ( (This)->lpVtbl -> DoesSupportIP(This,supported) ) 
+
+#define IBMDSwitcherVisca_DoesSupportSerial(This,supported)	\
+    ( (This)->lpVtbl -> DoesSupportSerial(This,supported) ) 
+
+#define IBMDSwitcherVisca_MaxIPDevices(This,maxDevices)	\
+    ( (This)->lpVtbl -> MaxIPDevices(This,maxDevices) ) 
+
+#define IBMDSwitcherVisca_MaxSerialDevices(This,maxDevices)	\
+    ( (This)->lpVtbl -> MaxSerialDevices(This,maxDevices) ) 
+
+#define IBMDSwitcherVisca_AddIPDevice(This,url,name)	\
+    ( (This)->lpVtbl -> AddIPDevice(This,url,name) ) 
+
+#define IBMDSwitcherVisca_RemoveDevice(This,id)	\
+    ( (This)->lpVtbl -> RemoveDevice(This,id) ) 
+
+#define IBMDSwitcherVisca_PingIPAddress(This,url)	\
+    ( (This)->lpVtbl -> PingIPAddress(This,url) ) 
+
+#define IBMDSwitcherVisca_ScanSerialDevices(This)	\
+    ( (This)->lpVtbl -> ScanSerialDevices(This) ) 
+
+#define IBMDSwitcherVisca_CreateIterator(This,iid,ppv)	\
+    ( (This)->lpVtbl -> CreateIterator(This,iid,ppv) ) 
+
+#define IBMDSwitcherVisca_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcherVisca_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherVisca_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherViscaCallback_INTERFACE_DEFINED__
+#define __IBMDSwitcherViscaCallback_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherViscaCallback */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherViscaCallback;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("2B758A1B-0A3F-4860-A812-897D8497B53E")
+    IBMDSwitcherViscaCallback : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE Notify( 
+            /* [in] */ BMDSwitcherViscaEventType eventType,
+            /* [in] */ BMDSwitcherViscaDeviceId id) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE PingResponse( 
+            /* [in] */ BSTR url,
+            /* [in] */ BMDSwitcherViscaPingResult result) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherViscaCallbackVtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherViscaCallback * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherViscaCallback * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherViscaCallback * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherViscaCallback, Notify)
+        HRESULT ( STDMETHODCALLTYPE *Notify )( 
+            IBMDSwitcherViscaCallback * This,
+            /* [in] */ BMDSwitcherViscaEventType eventType,
+            /* [in] */ BMDSwitcherViscaDeviceId id);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherViscaCallback, PingResponse)
+        HRESULT ( STDMETHODCALLTYPE *PingResponse )( 
+            IBMDSwitcherViscaCallback * This,
+            /* [in] */ BSTR url,
+            /* [in] */ BMDSwitcherViscaPingResult result);
+        
+        END_INTERFACE
+    } IBMDSwitcherViscaCallbackVtbl;
+
+    interface IBMDSwitcherViscaCallback
+    {
+        CONST_VTBL struct IBMDSwitcherViscaCallbackVtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherViscaCallback_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherViscaCallback_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherViscaCallback_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherViscaCallback_Notify(This,eventType,id)	\
+    ( (This)->lpVtbl -> Notify(This,eventType,id) ) 
+
+#define IBMDSwitcherViscaCallback_PingResponse(This,url,result)	\
+    ( (This)->lpVtbl -> PingResponse(This,url,result) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherViscaCallback_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherViscaDevice_INTERFACE_DEFINED__
+#define __IBMDSwitcherViscaDevice_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherViscaDevice */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherViscaDevice;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("691E235C-84F0-4DFA-91A5-4EA3A45EFF68")
+    IBMDSwitcherViscaDevice : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE GetId( 
+            /* [out] */ BMDSwitcherViscaDeviceId *id) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetConnectionType( 
+            /* [out] */ BMDSwitcherViscaDeviceConnectionType *connection) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetState( 
+            /* [out] */ BMDSwitcherViscaDeviceState *state) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetEnabled( 
+            /* [in] */ BOOL enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetEnabled( 
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetName( 
+            /* [in] */ BSTR name) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetName( 
+            /* [out] */ BSTR *name) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetSerialAddress( 
+            /* [out] */ unsigned char *address) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetURL( 
+            /* [in] */ BSTR url) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetURL( 
+            /* [out] */ BSTR *url) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherViscaDeviceCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherViscaDeviceCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherViscaDeviceVtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherViscaDevice * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherViscaDevice * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherViscaDevice * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherViscaDevice, GetId)
+        HRESULT ( STDMETHODCALLTYPE *GetId )( 
+            IBMDSwitcherViscaDevice * This,
+            /* [out] */ BMDSwitcherViscaDeviceId *id);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherViscaDevice, GetConnectionType)
+        HRESULT ( STDMETHODCALLTYPE *GetConnectionType )( 
+            IBMDSwitcherViscaDevice * This,
+            /* [out] */ BMDSwitcherViscaDeviceConnectionType *connection);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherViscaDevice, GetState)
+        HRESULT ( STDMETHODCALLTYPE *GetState )( 
+            IBMDSwitcherViscaDevice * This,
+            /* [out] */ BMDSwitcherViscaDeviceState *state);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherViscaDevice, SetEnabled)
+        HRESULT ( STDMETHODCALLTYPE *SetEnabled )( 
+            IBMDSwitcherViscaDevice * This,
+            /* [in] */ BOOL enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherViscaDevice, GetEnabled)
+        HRESULT ( STDMETHODCALLTYPE *GetEnabled )( 
+            IBMDSwitcherViscaDevice * This,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherViscaDevice, SetName)
+        HRESULT ( STDMETHODCALLTYPE *SetName )( 
+            IBMDSwitcherViscaDevice * This,
+            /* [in] */ BSTR name);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherViscaDevice, GetName)
+        HRESULT ( STDMETHODCALLTYPE *GetName )( 
+            IBMDSwitcherViscaDevice * This,
+            /* [out] */ BSTR *name);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherViscaDevice, GetSerialAddress)
+        HRESULT ( STDMETHODCALLTYPE *GetSerialAddress )( 
+            IBMDSwitcherViscaDevice * This,
+            /* [out] */ unsigned char *address);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherViscaDevice, SetURL)
+        HRESULT ( STDMETHODCALLTYPE *SetURL )( 
+            IBMDSwitcherViscaDevice * This,
+            /* [in] */ BSTR url);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherViscaDevice, GetURL)
+        HRESULT ( STDMETHODCALLTYPE *GetURL )( 
+            IBMDSwitcherViscaDevice * This,
+            /* [out] */ BSTR *url);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherViscaDevice, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcherViscaDevice * This,
+            /* [in] */ IBMDSwitcherViscaDeviceCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherViscaDevice, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcherViscaDevice * This,
+            /* [in] */ IBMDSwitcherViscaDeviceCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcherViscaDeviceVtbl;
+
+    interface IBMDSwitcherViscaDevice
+    {
+        CONST_VTBL struct IBMDSwitcherViscaDeviceVtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherViscaDevice_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherViscaDevice_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherViscaDevice_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherViscaDevice_GetId(This,id)	\
+    ( (This)->lpVtbl -> GetId(This,id) ) 
+
+#define IBMDSwitcherViscaDevice_GetConnectionType(This,connection)	\
+    ( (This)->lpVtbl -> GetConnectionType(This,connection) ) 
+
+#define IBMDSwitcherViscaDevice_GetState(This,state)	\
+    ( (This)->lpVtbl -> GetState(This,state) ) 
+
+#define IBMDSwitcherViscaDevice_SetEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> SetEnabled(This,enabled) ) 
+
+#define IBMDSwitcherViscaDevice_GetEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> GetEnabled(This,enabled) ) 
+
+#define IBMDSwitcherViscaDevice_SetName(This,name)	\
+    ( (This)->lpVtbl -> SetName(This,name) ) 
+
+#define IBMDSwitcherViscaDevice_GetName(This,name)	\
+    ( (This)->lpVtbl -> GetName(This,name) ) 
+
+#define IBMDSwitcherViscaDevice_GetSerialAddress(This,address)	\
+    ( (This)->lpVtbl -> GetSerialAddress(This,address) ) 
+
+#define IBMDSwitcherViscaDevice_SetURL(This,url)	\
+    ( (This)->lpVtbl -> SetURL(This,url) ) 
+
+#define IBMDSwitcherViscaDevice_GetURL(This,url)	\
+    ( (This)->lpVtbl -> GetURL(This,url) ) 
+
+#define IBMDSwitcherViscaDevice_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcherViscaDevice_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherViscaDevice_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherViscaDeviceCallback_INTERFACE_DEFINED__
+#define __IBMDSwitcherViscaDeviceCallback_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherViscaDeviceCallback */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherViscaDeviceCallback;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("0F22E88E-68FC-4366-9D9B-C9F7D0125734")
+    IBMDSwitcherViscaDeviceCallback : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE Notify( 
+            /* [in] */ BMDSwitcherViscaDeviceEventType eventType) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherViscaDeviceCallbackVtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherViscaDeviceCallback * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherViscaDeviceCallback * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherViscaDeviceCallback * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherViscaDeviceCallback, Notify)
+        HRESULT ( STDMETHODCALLTYPE *Notify )( 
+            IBMDSwitcherViscaDeviceCallback * This,
+            /* [in] */ BMDSwitcherViscaDeviceEventType eventType);
+        
+        END_INTERFACE
+    } IBMDSwitcherViscaDeviceCallbackVtbl;
+
+    interface IBMDSwitcherViscaDeviceCallback
+    {
+        CONST_VTBL struct IBMDSwitcherViscaDeviceCallbackVtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherViscaDeviceCallback_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherViscaDeviceCallback_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherViscaDeviceCallback_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherViscaDeviceCallback_Notify(This,eventType)	\
+    ( (This)->lpVtbl -> Notify(This,eventType) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherViscaDeviceCallback_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherViscaDeviceIterator_INTERFACE_DEFINED__
+#define __IBMDSwitcherViscaDeviceIterator_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherViscaDeviceIterator */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherViscaDeviceIterator;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("3EC42564-EAEA-464B-A60E-A86C3EDBBD41")
+    IBMDSwitcherViscaDeviceIterator : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE Next( 
+            /* [out] */ IBMDSwitcherViscaDevice **device) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetById( 
+            /* [in] */ BMDSwitcherViscaDeviceId viscaId,
+            /* [out] */ IBMDSwitcherViscaDevice **device) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherViscaDeviceIteratorVtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherViscaDeviceIterator * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherViscaDeviceIterator * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherViscaDeviceIterator * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherViscaDeviceIterator, Next)
+        HRESULT ( STDMETHODCALLTYPE *Next )( 
+            IBMDSwitcherViscaDeviceIterator * This,
+            /* [out] */ IBMDSwitcherViscaDevice **device);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherViscaDeviceIterator, GetById)
+        HRESULT ( STDMETHODCALLTYPE *GetById )( 
+            IBMDSwitcherViscaDeviceIterator * This,
+            /* [in] */ BMDSwitcherViscaDeviceId viscaId,
+            /* [out] */ IBMDSwitcherViscaDevice **device);
+        
+        END_INTERFACE
+    } IBMDSwitcherViscaDeviceIteratorVtbl;
+
+    interface IBMDSwitcherViscaDeviceIterator
+    {
+        CONST_VTBL struct IBMDSwitcherViscaDeviceIteratorVtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherViscaDeviceIterator_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherViscaDeviceIterator_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherViscaDeviceIterator_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherViscaDeviceIterator_Next(This,device)	\
+    ( (This)->lpVtbl -> Next(This,device) ) 
+
+#define IBMDSwitcherViscaDeviceIterator_GetById(This,viscaId,device)	\
+    ( (This)->lpVtbl -> GetById(This,viscaId,device) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherViscaDeviceIterator_INTERFACE_DEFINED__ */
+
+
 #ifndef __IBMDSwitcherHyperDeckCallback_INTERFACE_DEFINED__
 #define __IBMDSwitcherHyperDeckCallback_INTERFACE_DEFINED__
 
@@ -27572,7 +31680,7 @@ EXTERN_C const IID IID_IBMDSwitcherHyperDeck;
 
 #if defined(__cplusplus) && !defined(CINTERFACE)
     
-    MIDL_INTERFACE("6BB0F7E1-2013-4C8F-A4C0-1016B0C37D14")
+    MIDL_INTERFACE("03BD07F8-B5F4-41D4-B456-0AE39F023CC0")
     IBMDSwitcherHyperDeck : public IUnknown
     {
     public:
@@ -27704,6 +31812,14 @@ EXTERN_C const IID IID_IBMDSwitcherHyperDeck;
         
         virtual HRESULT STDMETHODCALLTYPE SetNetworkAddress( 
             /* [in] */ unsigned int address) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetModelName( 
+            /* [out] */ BSTR *model) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetStorageMediaInfo( 
+            /* [in] */ short slotIndex,
+            /* [out] */ BSTR *slotName,
+            /* [out] */ BSTR *volumeName) = 0;
         
         virtual HRESULT STDMETHODCALLTYPE AddCallback( 
             /* [in] */ IBMDSwitcherHyperDeckCallback *callback) = 0;
@@ -27940,6 +32056,18 @@ EXTERN_C const IID IID_IBMDSwitcherHyperDeck;
             IBMDSwitcherHyperDeck * This,
             /* [in] */ unsigned int address);
         
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck, GetModelName)
+        HRESULT ( STDMETHODCALLTYPE *GetModelName )( 
+            IBMDSwitcherHyperDeck * This,
+            /* [out] */ BSTR *model);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck, GetStorageMediaInfo)
+        HRESULT ( STDMETHODCALLTYPE *GetStorageMediaInfo )( 
+            IBMDSwitcherHyperDeck * This,
+            /* [in] */ short slotIndex,
+            /* [out] */ BSTR *slotName,
+            /* [out] */ BSTR *volumeName);
+        
         DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck, AddCallback)
         HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
             IBMDSwitcherHyperDeck * This,
@@ -28086,6 +32214,12 @@ EXTERN_C const IID IID_IBMDSwitcherHyperDeck;
 
 #define IBMDSwitcherHyperDeck_SetNetworkAddress(This,address)	\
     ( (This)->lpVtbl -> SetNetworkAddress(This,address) ) 
+
+#define IBMDSwitcherHyperDeck_GetModelName(This,model)	\
+    ( (This)->lpVtbl -> GetModelName(This,model) ) 
+
+#define IBMDSwitcherHyperDeck_GetStorageMediaInfo(This,slotIndex,slotName,volumeName)	\
+    ( (This)->lpVtbl -> GetStorageMediaInfo(This,slotIndex,slotName,volumeName) ) 
 
 #define IBMDSwitcherHyperDeck_AddCallback(This,callback)	\
     ( (This)->lpVtbl -> AddCallback(This,callback) ) 
@@ -29451,7 +33585,7 @@ EXTERN_C const IID IID_IBMDSwitcherAudioRoutingOutput;
 
 #if defined(__cplusplus) && !defined(CINTERFACE)
     
-    MIDL_INTERFACE("DCA2A029-8E82-47D0-9D5A-CD46EB0D72DE")
+    MIDL_INTERFACE("4BF96D21-9832-4077-8C10-4E0B2BE11C12")
     IBMDSwitcherAudioRoutingOutput : public IUnknown
     {
     public:
@@ -29469,6 +33603,8 @@ EXTERN_C const IID IID_IBMDSwitcherAudioRoutingOutput;
         
         virtual HRESULT STDMETHODCALLTYPE GetSource( 
             /* [out] */ BMDSwitcherAudioRoutingSourceId *sourceId) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetDefaultSource( void) = 0;
         
         virtual HRESULT STDMETHODCALLTYPE SetName( 
             /* [in] */ BSTR name) = 0;
@@ -29539,6 +33675,10 @@ EXTERN_C const IID IID_IBMDSwitcherAudioRoutingOutput;
         HRESULT ( STDMETHODCALLTYPE *GetSource )( 
             IBMDSwitcherAudioRoutingOutput * This,
             /* [out] */ BMDSwitcherAudioRoutingSourceId *sourceId);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherAudioRoutingOutput, SetDefaultSource)
+        HRESULT ( STDMETHODCALLTYPE *SetDefaultSource )( 
+            IBMDSwitcherAudioRoutingOutput * This);
         
         DECLSPEC_XFGVIRT(IBMDSwitcherAudioRoutingOutput, SetName)
         HRESULT ( STDMETHODCALLTYPE *SetName )( 
@@ -29613,6 +33753,9 @@ EXTERN_C const IID IID_IBMDSwitcherAudioRoutingOutput;
 #define IBMDSwitcherAudioRoutingOutput_GetSource(This,sourceId)	\
     ( (This)->lpVtbl -> GetSource(This,sourceId) ) 
 
+#define IBMDSwitcherAudioRoutingOutput_SetDefaultSource(This)	\
+    ( (This)->lpVtbl -> SetDefaultSource(This) ) 
+
 #define IBMDSwitcherAudioRoutingOutput_SetName(This,name)	\
     ( (This)->lpVtbl -> SetName(This,name) ) 
 
@@ -29656,7 +33799,7 @@ EXTERN_C const IID IID_IBMDSwitcherAudioRoutingOutputIterator;
 
 #if defined(__cplusplus) && !defined(CINTERFACE)
     
-    MIDL_INTERFACE("A1F44017-F822-4777-8740-556082CB4CE9")
+    MIDL_INTERFACE("18F4FEFB-0839-43F7-A727-3A8FFE07E358")
     IBMDSwitcherAudioRoutingOutputIterator : public IUnknown
     {
     public:
@@ -29965,11 +34108,301 @@ EXTERN_C const IID IID_IBMDSwitcherIdentityInformation;
 #endif 	/* __IBMDSwitcherIdentityInformation_INTERFACE_DEFINED__ */
 
 
+#ifndef __IBMDSwitcherFairlightAudioLoudnessMeters_INTERFACE_DEFINED__
+#define __IBMDSwitcherFairlightAudioLoudnessMeters_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherFairlightAudioLoudnessMeters */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherFairlightAudioLoudnessMeters;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("8b768bec-728a-11f0-971f-03846fc01734")
+    IBMDSwitcherFairlightAudioLoudnessMeters : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE GetStandardData( 
+            /* [in] */ unsigned short standardIndex,
+            /* [out] */ BSTR *label,
+            /* [out] */ double *fixedTarget,
+            /* [out] */ BOOL *hasDefaultScaleRange,
+            /* [out] */ BMDSwitcherFairlightAudioLoudnessScaleRange *defaultScaleRange,
+            /* [out] */ BOOL *hasDefaultAbsolute,
+            /* [out] */ BOOL *defaultAbsolute) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetStandardIndex( 
+            /* [out] */ unsigned short *standardIndex) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetStandardIndex( 
+            /* [in] */ unsigned short standardIndex) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetScaleRange( 
+            /* [out] */ BMDSwitcherFairlightAudioLoudnessScaleRange *scaleRange) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetScaleRange( 
+            /* [in] */ BMDSwitcherFairlightAudioLoudnessScaleRange scaleRange) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetScaleAbsolute( 
+            /* [out] */ BOOL *absolute) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetScaleAbsolute( 
+            /* [in] */ BOOL absolute) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTarget( 
+            /* [out] */ double *target) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetTarget( 
+            /* [in] */ double target) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherFairlightAudioLoudnessMetersCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherFairlightAudioLoudnessMetersCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherFairlightAudioLoudnessMetersVtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherFairlightAudioLoudnessMeters * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherFairlightAudioLoudnessMeters * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherFairlightAudioLoudnessMeters * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherFairlightAudioLoudnessMeters, GetStandardData)
+        HRESULT ( STDMETHODCALLTYPE *GetStandardData )( 
+            IBMDSwitcherFairlightAudioLoudnessMeters * This,
+            /* [in] */ unsigned short standardIndex,
+            /* [out] */ BSTR *label,
+            /* [out] */ double *fixedTarget,
+            /* [out] */ BOOL *hasDefaultScaleRange,
+            /* [out] */ BMDSwitcherFairlightAudioLoudnessScaleRange *defaultScaleRange,
+            /* [out] */ BOOL *hasDefaultAbsolute,
+            /* [out] */ BOOL *defaultAbsolute);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherFairlightAudioLoudnessMeters, GetStandardIndex)
+        HRESULT ( STDMETHODCALLTYPE *GetStandardIndex )( 
+            IBMDSwitcherFairlightAudioLoudnessMeters * This,
+            /* [out] */ unsigned short *standardIndex);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherFairlightAudioLoudnessMeters, SetStandardIndex)
+        HRESULT ( STDMETHODCALLTYPE *SetStandardIndex )( 
+            IBMDSwitcherFairlightAudioLoudnessMeters * This,
+            /* [in] */ unsigned short standardIndex);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherFairlightAudioLoudnessMeters, GetScaleRange)
+        HRESULT ( STDMETHODCALLTYPE *GetScaleRange )( 
+            IBMDSwitcherFairlightAudioLoudnessMeters * This,
+            /* [out] */ BMDSwitcherFairlightAudioLoudnessScaleRange *scaleRange);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherFairlightAudioLoudnessMeters, SetScaleRange)
+        HRESULT ( STDMETHODCALLTYPE *SetScaleRange )( 
+            IBMDSwitcherFairlightAudioLoudnessMeters * This,
+            /* [in] */ BMDSwitcherFairlightAudioLoudnessScaleRange scaleRange);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherFairlightAudioLoudnessMeters, GetScaleAbsolute)
+        HRESULT ( STDMETHODCALLTYPE *GetScaleAbsolute )( 
+            IBMDSwitcherFairlightAudioLoudnessMeters * This,
+            /* [out] */ BOOL *absolute);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherFairlightAudioLoudnessMeters, SetScaleAbsolute)
+        HRESULT ( STDMETHODCALLTYPE *SetScaleAbsolute )( 
+            IBMDSwitcherFairlightAudioLoudnessMeters * This,
+            /* [in] */ BOOL absolute);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherFairlightAudioLoudnessMeters, GetTarget)
+        HRESULT ( STDMETHODCALLTYPE *GetTarget )( 
+            IBMDSwitcherFairlightAudioLoudnessMeters * This,
+            /* [out] */ double *target);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherFairlightAudioLoudnessMeters, SetTarget)
+        HRESULT ( STDMETHODCALLTYPE *SetTarget )( 
+            IBMDSwitcherFairlightAudioLoudnessMeters * This,
+            /* [in] */ double target);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherFairlightAudioLoudnessMeters, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcherFairlightAudioLoudnessMeters * This,
+            /* [in] */ IBMDSwitcherFairlightAudioLoudnessMetersCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherFairlightAudioLoudnessMeters, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcherFairlightAudioLoudnessMeters * This,
+            /* [in] */ IBMDSwitcherFairlightAudioLoudnessMetersCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcherFairlightAudioLoudnessMetersVtbl;
+
+    interface IBMDSwitcherFairlightAudioLoudnessMeters
+    {
+        CONST_VTBL struct IBMDSwitcherFairlightAudioLoudnessMetersVtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherFairlightAudioLoudnessMeters_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherFairlightAudioLoudnessMeters_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherFairlightAudioLoudnessMeters_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherFairlightAudioLoudnessMeters_GetStandardData(This,standardIndex,label,fixedTarget,hasDefaultScaleRange,defaultScaleRange,hasDefaultAbsolute,defaultAbsolute)	\
+    ( (This)->lpVtbl -> GetStandardData(This,standardIndex,label,fixedTarget,hasDefaultScaleRange,defaultScaleRange,hasDefaultAbsolute,defaultAbsolute) ) 
+
+#define IBMDSwitcherFairlightAudioLoudnessMeters_GetStandardIndex(This,standardIndex)	\
+    ( (This)->lpVtbl -> GetStandardIndex(This,standardIndex) ) 
+
+#define IBMDSwitcherFairlightAudioLoudnessMeters_SetStandardIndex(This,standardIndex)	\
+    ( (This)->lpVtbl -> SetStandardIndex(This,standardIndex) ) 
+
+#define IBMDSwitcherFairlightAudioLoudnessMeters_GetScaleRange(This,scaleRange)	\
+    ( (This)->lpVtbl -> GetScaleRange(This,scaleRange) ) 
+
+#define IBMDSwitcherFairlightAudioLoudnessMeters_SetScaleRange(This,scaleRange)	\
+    ( (This)->lpVtbl -> SetScaleRange(This,scaleRange) ) 
+
+#define IBMDSwitcherFairlightAudioLoudnessMeters_GetScaleAbsolute(This,absolute)	\
+    ( (This)->lpVtbl -> GetScaleAbsolute(This,absolute) ) 
+
+#define IBMDSwitcherFairlightAudioLoudnessMeters_SetScaleAbsolute(This,absolute)	\
+    ( (This)->lpVtbl -> SetScaleAbsolute(This,absolute) ) 
+
+#define IBMDSwitcherFairlightAudioLoudnessMeters_GetTarget(This,target)	\
+    ( (This)->lpVtbl -> GetTarget(This,target) ) 
+
+#define IBMDSwitcherFairlightAudioLoudnessMeters_SetTarget(This,target)	\
+    ( (This)->lpVtbl -> SetTarget(This,target) ) 
+
+#define IBMDSwitcherFairlightAudioLoudnessMeters_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcherFairlightAudioLoudnessMeters_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherFairlightAudioLoudnessMeters_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherFairlightAudioLoudnessMetersCallback_INTERFACE_DEFINED__
+#define __IBMDSwitcherFairlightAudioLoudnessMetersCallback_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherFairlightAudioLoudnessMetersCallback */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherFairlightAudioLoudnessMetersCallback;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("cc70acda-7290-11f0-b45a-5b0fbd9357ef")
+    IBMDSwitcherFairlightAudioLoudnessMetersCallback : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE Notify( 
+            /* [in] */ BMDSwitcherFairlightAudioLoudnessMetersEventType eventType) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherFairlightAudioLoudnessMetersCallbackVtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherFairlightAudioLoudnessMetersCallback * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherFairlightAudioLoudnessMetersCallback * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherFairlightAudioLoudnessMetersCallback * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherFairlightAudioLoudnessMetersCallback, Notify)
+        HRESULT ( STDMETHODCALLTYPE *Notify )( 
+            IBMDSwitcherFairlightAudioLoudnessMetersCallback * This,
+            /* [in] */ BMDSwitcherFairlightAudioLoudnessMetersEventType eventType);
+        
+        END_INTERFACE
+    } IBMDSwitcherFairlightAudioLoudnessMetersCallbackVtbl;
+
+    interface IBMDSwitcherFairlightAudioLoudnessMetersCallback
+    {
+        CONST_VTBL struct IBMDSwitcherFairlightAudioLoudnessMetersCallbackVtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherFairlightAudioLoudnessMetersCallback_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherFairlightAudioLoudnessMetersCallback_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherFairlightAudioLoudnessMetersCallback_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherFairlightAudioLoudnessMetersCallback_Notify(This,eventType)	\
+    ( (This)->lpVtbl -> Notify(This,eventType) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherFairlightAudioLoudnessMetersCallback_INTERFACE_DEFINED__ */
+
+
 EXTERN_C const CLSID CLSID_CBMDSwitcherDiscovery;
 
 #ifdef __cplusplus
 
-class DECLSPEC_UUID("4DB07DF8-72BE-4C0D-BBE6-03B9DFF59B3C")
+class DECLSPEC_UUID("A9CDC765-3787-409D-A1E5-29F4F034A599")
 CBMDSwitcherDiscovery;
 #endif
 
@@ -48367,6 +52800,10369 @@ EXTERN_C const IID IID_IBMDSwitcherFairlightAudioMixer_v8_10;
 
 #endif 	/* __IBMDSwitcherFairlightAudioMixer_v8_10_INTERFACE_DEFINED__ */
 
+
+#ifndef __IBMDSwitcherHyperDeck_v9_0_1_INTERFACE_DEFINED__
+#define __IBMDSwitcherHyperDeck_v9_0_1_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherHyperDeck_v9_0_1 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherHyperDeck_v9_0_1;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("6BB0F7E1-2013-4C8F-A4C0-1016B0C37D14")
+    IBMDSwitcherHyperDeck_v9_0_1 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE GetId( 
+            /* [out] */ BMDSwitcherHyperDeckId *hyperDeckId) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetConnectionStatus( 
+            /* [out] */ BMDSwitcherHyperDeckConnectionStatus *status) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE IsRemoteAccessEnabled( 
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetStorageMediaCount( 
+            /* [out] */ unsigned int *count) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetStorageMediaState( 
+            /* [in] */ unsigned int storageMediaId,
+            /* [out] */ BMDSwitcherHyperDeckStorageMediaState *state) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetActiveStorageMedia( 
+            /* [out] */ int *index) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetActiveStorageMedia( 
+            /* [in] */ int index) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetClipCount( 
+            /* [out] */ unsigned int *count) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CreateIterator( 
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetSwitcherInput( 
+            /* [out] */ BMDSwitcherInputId *inputId) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetSwitcherInput( 
+            /* [in] */ BMDSwitcherInputId inputId) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetFrameRate( 
+            /* [out] */ unsigned int *frameRate,
+            /* [out] */ unsigned int *timeScale) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE IsInterlacedVideo( 
+            /* [out] */ BOOL *isInterlaced) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE IsDropFrameTimeCode( 
+            /* [out] */ BOOL *isDropFrame) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetPlayerState( 
+            /* [out] */ BMDSwitcherHyperDeckPlayerState *state) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetCurrentClip( 
+            /* [out] */ BMDSwitcherHyperDeckClipId *clipId) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetCurrentClip( 
+            /* [in] */ BMDSwitcherHyperDeckClipId clipId) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetCurrentClipTime( 
+            /* [out] */ unsigned short *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetCurrentClipTime( 
+            /* [in] */ unsigned short hours,
+            /* [in] */ unsigned char minutes,
+            /* [in] */ unsigned char seconds,
+            /* [in] */ unsigned char frames) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetCurrentTimelineTime( 
+            /* [out] */ unsigned short *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetCurrentTimelineTime( 
+            /* [in] */ unsigned short hours,
+            /* [in] */ unsigned char minutes,
+            /* [in] */ unsigned char seconds,
+            /* [in] */ unsigned char frames) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetEstimatedRecordTimeRemaining( 
+            /* [out] */ unsigned short *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE Play( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE Record( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE Stop( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE Shuttle( 
+            /* [in] */ int speedPercent) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetShuttleSpeed( 
+            /* [out] */ int *speedPercent) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE Jog( 
+            /* [in] */ int frameDelta) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetLoopedPlayback( 
+            /* [out] */ BOOL *loop) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetLoopedPlayback( 
+            /* [in] */ BOOL loop) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetSingleClipPlayback( 
+            /* [out] */ BOOL *single) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetSingleClipPlayback( 
+            /* [in] */ BOOL single) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAutoRollOnTake( 
+            /* [out] */ BOOL *autoRollOnTake) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetAutoRollOnTake( 
+            /* [in] */ BOOL autoRollOnTake) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAutoRollOnTakeFrameDelay( 
+            /* [out] */ unsigned short *frameDelay) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetAutoRollOnTakeFrameDelay( 
+            /* [in] */ unsigned short frameDelay) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetNetworkAddress( 
+            /* [out] */ unsigned int *address) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetNetworkAddress( 
+            /* [in] */ unsigned int address) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherHyperDeckCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherHyperDeckCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherHyperDeck_v9_0_1Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, GetId)
+        HRESULT ( STDMETHODCALLTYPE *GetId )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [out] */ BMDSwitcherHyperDeckId *hyperDeckId);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, GetConnectionStatus)
+        HRESULT ( STDMETHODCALLTYPE *GetConnectionStatus )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [out] */ BMDSwitcherHyperDeckConnectionStatus *status);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, IsRemoteAccessEnabled)
+        HRESULT ( STDMETHODCALLTYPE *IsRemoteAccessEnabled )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, GetStorageMediaCount)
+        HRESULT ( STDMETHODCALLTYPE *GetStorageMediaCount )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [out] */ unsigned int *count);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, GetStorageMediaState)
+        HRESULT ( STDMETHODCALLTYPE *GetStorageMediaState )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [in] */ unsigned int storageMediaId,
+            /* [out] */ BMDSwitcherHyperDeckStorageMediaState *state);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, GetActiveStorageMedia)
+        HRESULT ( STDMETHODCALLTYPE *GetActiveStorageMedia )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [out] */ int *index);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, SetActiveStorageMedia)
+        HRESULT ( STDMETHODCALLTYPE *SetActiveStorageMedia )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [in] */ int index);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, GetClipCount)
+        HRESULT ( STDMETHODCALLTYPE *GetClipCount )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [out] */ unsigned int *count);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, CreateIterator)
+        HRESULT ( STDMETHODCALLTYPE *CreateIterator )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, GetSwitcherInput)
+        HRESULT ( STDMETHODCALLTYPE *GetSwitcherInput )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [out] */ BMDSwitcherInputId *inputId);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, SetSwitcherInput)
+        HRESULT ( STDMETHODCALLTYPE *SetSwitcherInput )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [in] */ BMDSwitcherInputId inputId);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, GetFrameRate)
+        HRESULT ( STDMETHODCALLTYPE *GetFrameRate )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [out] */ unsigned int *frameRate,
+            /* [out] */ unsigned int *timeScale);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, IsInterlacedVideo)
+        HRESULT ( STDMETHODCALLTYPE *IsInterlacedVideo )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [out] */ BOOL *isInterlaced);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, IsDropFrameTimeCode)
+        HRESULT ( STDMETHODCALLTYPE *IsDropFrameTimeCode )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [out] */ BOOL *isDropFrame);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, GetPlayerState)
+        HRESULT ( STDMETHODCALLTYPE *GetPlayerState )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [out] */ BMDSwitcherHyperDeckPlayerState *state);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, GetCurrentClip)
+        HRESULT ( STDMETHODCALLTYPE *GetCurrentClip )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [out] */ BMDSwitcherHyperDeckClipId *clipId);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, SetCurrentClip)
+        HRESULT ( STDMETHODCALLTYPE *SetCurrentClip )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [in] */ BMDSwitcherHyperDeckClipId clipId);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, GetCurrentClipTime)
+        HRESULT ( STDMETHODCALLTYPE *GetCurrentClipTime )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [out] */ unsigned short *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, SetCurrentClipTime)
+        HRESULT ( STDMETHODCALLTYPE *SetCurrentClipTime )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [in] */ unsigned short hours,
+            /* [in] */ unsigned char minutes,
+            /* [in] */ unsigned char seconds,
+            /* [in] */ unsigned char frames);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, GetCurrentTimelineTime)
+        HRESULT ( STDMETHODCALLTYPE *GetCurrentTimelineTime )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [out] */ unsigned short *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, SetCurrentTimelineTime)
+        HRESULT ( STDMETHODCALLTYPE *SetCurrentTimelineTime )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [in] */ unsigned short hours,
+            /* [in] */ unsigned char minutes,
+            /* [in] */ unsigned char seconds,
+            /* [in] */ unsigned char frames);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, GetEstimatedRecordTimeRemaining)
+        HRESULT ( STDMETHODCALLTYPE *GetEstimatedRecordTimeRemaining )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [out] */ unsigned short *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, Play)
+        HRESULT ( STDMETHODCALLTYPE *Play )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, Record)
+        HRESULT ( STDMETHODCALLTYPE *Record )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, Stop)
+        HRESULT ( STDMETHODCALLTYPE *Stop )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, Shuttle)
+        HRESULT ( STDMETHODCALLTYPE *Shuttle )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [in] */ int speedPercent);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, GetShuttleSpeed)
+        HRESULT ( STDMETHODCALLTYPE *GetShuttleSpeed )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [out] */ int *speedPercent);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, Jog)
+        HRESULT ( STDMETHODCALLTYPE *Jog )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [in] */ int frameDelta);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, GetLoopedPlayback)
+        HRESULT ( STDMETHODCALLTYPE *GetLoopedPlayback )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [out] */ BOOL *loop);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, SetLoopedPlayback)
+        HRESULT ( STDMETHODCALLTYPE *SetLoopedPlayback )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [in] */ BOOL loop);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, GetSingleClipPlayback)
+        HRESULT ( STDMETHODCALLTYPE *GetSingleClipPlayback )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [out] */ BOOL *single);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, SetSingleClipPlayback)
+        HRESULT ( STDMETHODCALLTYPE *SetSingleClipPlayback )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [in] */ BOOL single);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, GetAutoRollOnTake)
+        HRESULT ( STDMETHODCALLTYPE *GetAutoRollOnTake )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [out] */ BOOL *autoRollOnTake);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, SetAutoRollOnTake)
+        HRESULT ( STDMETHODCALLTYPE *SetAutoRollOnTake )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [in] */ BOOL autoRollOnTake);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, GetAutoRollOnTakeFrameDelay)
+        HRESULT ( STDMETHODCALLTYPE *GetAutoRollOnTakeFrameDelay )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [out] */ unsigned short *frameDelay);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, SetAutoRollOnTakeFrameDelay)
+        HRESULT ( STDMETHODCALLTYPE *SetAutoRollOnTakeFrameDelay )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [in] */ unsigned short frameDelay);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, GetNetworkAddress)
+        HRESULT ( STDMETHODCALLTYPE *GetNetworkAddress )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [out] */ unsigned int *address);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, SetNetworkAddress)
+        HRESULT ( STDMETHODCALLTYPE *SetNetworkAddress )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [in] */ unsigned int address);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [in] */ IBMDSwitcherHyperDeckCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_1, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcherHyperDeck_v9_0_1 * This,
+            /* [in] */ IBMDSwitcherHyperDeckCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcherHyperDeck_v9_0_1Vtbl;
+
+    interface IBMDSwitcherHyperDeck_v9_0_1
+    {
+        CONST_VTBL struct IBMDSwitcherHyperDeck_v9_0_1Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherHyperDeck_v9_0_1_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherHyperDeck_v9_0_1_GetId(This,hyperDeckId)	\
+    ( (This)->lpVtbl -> GetId(This,hyperDeckId) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_GetConnectionStatus(This,status)	\
+    ( (This)->lpVtbl -> GetConnectionStatus(This,status) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_IsRemoteAccessEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> IsRemoteAccessEnabled(This,enabled) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_GetStorageMediaCount(This,count)	\
+    ( (This)->lpVtbl -> GetStorageMediaCount(This,count) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_GetStorageMediaState(This,storageMediaId,state)	\
+    ( (This)->lpVtbl -> GetStorageMediaState(This,storageMediaId,state) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_GetActiveStorageMedia(This,index)	\
+    ( (This)->lpVtbl -> GetActiveStorageMedia(This,index) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_SetActiveStorageMedia(This,index)	\
+    ( (This)->lpVtbl -> SetActiveStorageMedia(This,index) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_GetClipCount(This,count)	\
+    ( (This)->lpVtbl -> GetClipCount(This,count) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_CreateIterator(This,iid,ppv)	\
+    ( (This)->lpVtbl -> CreateIterator(This,iid,ppv) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_GetSwitcherInput(This,inputId)	\
+    ( (This)->lpVtbl -> GetSwitcherInput(This,inputId) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_SetSwitcherInput(This,inputId)	\
+    ( (This)->lpVtbl -> SetSwitcherInput(This,inputId) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_GetFrameRate(This,frameRate,timeScale)	\
+    ( (This)->lpVtbl -> GetFrameRate(This,frameRate,timeScale) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_IsInterlacedVideo(This,isInterlaced)	\
+    ( (This)->lpVtbl -> IsInterlacedVideo(This,isInterlaced) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_IsDropFrameTimeCode(This,isDropFrame)	\
+    ( (This)->lpVtbl -> IsDropFrameTimeCode(This,isDropFrame) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_GetPlayerState(This,state)	\
+    ( (This)->lpVtbl -> GetPlayerState(This,state) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_GetCurrentClip(This,clipId)	\
+    ( (This)->lpVtbl -> GetCurrentClip(This,clipId) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_SetCurrentClip(This,clipId)	\
+    ( (This)->lpVtbl -> SetCurrentClip(This,clipId) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_GetCurrentClipTime(This,hours,minutes,seconds,frames)	\
+    ( (This)->lpVtbl -> GetCurrentClipTime(This,hours,minutes,seconds,frames) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_SetCurrentClipTime(This,hours,minutes,seconds,frames)	\
+    ( (This)->lpVtbl -> SetCurrentClipTime(This,hours,minutes,seconds,frames) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_GetCurrentTimelineTime(This,hours,minutes,seconds,frames)	\
+    ( (This)->lpVtbl -> GetCurrentTimelineTime(This,hours,minutes,seconds,frames) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_SetCurrentTimelineTime(This,hours,minutes,seconds,frames)	\
+    ( (This)->lpVtbl -> SetCurrentTimelineTime(This,hours,minutes,seconds,frames) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_GetEstimatedRecordTimeRemaining(This,hours,minutes,seconds,frames)	\
+    ( (This)->lpVtbl -> GetEstimatedRecordTimeRemaining(This,hours,minutes,seconds,frames) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_Play(This)	\
+    ( (This)->lpVtbl -> Play(This) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_Record(This)	\
+    ( (This)->lpVtbl -> Record(This) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_Stop(This)	\
+    ( (This)->lpVtbl -> Stop(This) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_Shuttle(This,speedPercent)	\
+    ( (This)->lpVtbl -> Shuttle(This,speedPercent) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_GetShuttleSpeed(This,speedPercent)	\
+    ( (This)->lpVtbl -> GetShuttleSpeed(This,speedPercent) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_Jog(This,frameDelta)	\
+    ( (This)->lpVtbl -> Jog(This,frameDelta) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_GetLoopedPlayback(This,loop)	\
+    ( (This)->lpVtbl -> GetLoopedPlayback(This,loop) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_SetLoopedPlayback(This,loop)	\
+    ( (This)->lpVtbl -> SetLoopedPlayback(This,loop) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_GetSingleClipPlayback(This,single)	\
+    ( (This)->lpVtbl -> GetSingleClipPlayback(This,single) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_SetSingleClipPlayback(This,single)	\
+    ( (This)->lpVtbl -> SetSingleClipPlayback(This,single) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_GetAutoRollOnTake(This,autoRollOnTake)	\
+    ( (This)->lpVtbl -> GetAutoRollOnTake(This,autoRollOnTake) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_SetAutoRollOnTake(This,autoRollOnTake)	\
+    ( (This)->lpVtbl -> SetAutoRollOnTake(This,autoRollOnTake) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_GetAutoRollOnTakeFrameDelay(This,frameDelay)	\
+    ( (This)->lpVtbl -> GetAutoRollOnTakeFrameDelay(This,frameDelay) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_SetAutoRollOnTakeFrameDelay(This,frameDelay)	\
+    ( (This)->lpVtbl -> SetAutoRollOnTakeFrameDelay(This,frameDelay) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_GetNetworkAddress(This,address)	\
+    ( (This)->lpVtbl -> GetNetworkAddress(This,address) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_SetNetworkAddress(This,address)	\
+    ( (This)->lpVtbl -> SetNetworkAddress(This,address) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_1_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherHyperDeck_v9_0_1_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherHyperDeckIterator_v9_0_1_INTERFACE_DEFINED__
+#define __IBMDSwitcherHyperDeckIterator_v9_0_1_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherHyperDeckIterator_v9_0_1 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherHyperDeckIterator_v9_0_1;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("35879F23-168D-4AF2-80B0-6D72838E17F9")
+    IBMDSwitcherHyperDeckIterator_v9_0_1 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE Next( 
+            /* [out] */ IBMDSwitcherHyperDeck_v9_0_1 **hyperDeck) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetById( 
+            /* [in] */ BMDSwitcherHyperDeckId hyperDeckId,
+            /* [out] */ IBMDSwitcherHyperDeck_v9_0_1 **hyperDeck) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherHyperDeckIterator_v9_0_1Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherHyperDeckIterator_v9_0_1 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherHyperDeckIterator_v9_0_1 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherHyperDeckIterator_v9_0_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeckIterator_v9_0_1, Next)
+        HRESULT ( STDMETHODCALLTYPE *Next )( 
+            IBMDSwitcherHyperDeckIterator_v9_0_1 * This,
+            /* [out] */ IBMDSwitcherHyperDeck_v9_0_1 **hyperDeck);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeckIterator_v9_0_1, GetById)
+        HRESULT ( STDMETHODCALLTYPE *GetById )( 
+            IBMDSwitcherHyperDeckIterator_v9_0_1 * This,
+            /* [in] */ BMDSwitcherHyperDeckId hyperDeckId,
+            /* [out] */ IBMDSwitcherHyperDeck_v9_0_1 **hyperDeck);
+        
+        END_INTERFACE
+    } IBMDSwitcherHyperDeckIterator_v9_0_1Vtbl;
+
+    interface IBMDSwitcherHyperDeckIterator_v9_0_1
+    {
+        CONST_VTBL struct IBMDSwitcherHyperDeckIterator_v9_0_1Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherHyperDeckIterator_v9_0_1_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherHyperDeckIterator_v9_0_1_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherHyperDeckIterator_v9_0_1_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherHyperDeckIterator_v9_0_1_Next(This,hyperDeck)	\
+    ( (This)->lpVtbl -> Next(This,hyperDeck) ) 
+
+#define IBMDSwitcherHyperDeckIterator_v9_0_1_GetById(This,hyperDeckId,hyperDeck)	\
+    ( (This)->lpVtbl -> GetById(This,hyperDeckId,hyperDeck) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherHyperDeckIterator_v9_0_1_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherRecordDisk_v9_0_1_INTERFACE_DEFINED__
+#define __IBMDSwitcherRecordDisk_v9_0_1_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherRecordDisk_v9_0_1 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherRecordDisk_v9_0_1;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("2F2046BD-E6FC-4CC0-8689-94454F027997")
+    IBMDSwitcherRecordDisk_v9_0_1 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE GetId( 
+            /* [out] */ BMDSwitcherRecordDiskId *diskId) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetVolumeName( 
+            /* [out] */ BSTR *volumeName) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetRecordingTimeAvailable( 
+            /* [out] */ unsigned int *recordingTimeAvailable) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetStatus( 
+            /* [out] */ BMDSwitcherRecordDiskStatus *diskStatus) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherRecordDiskCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherRecordDiskCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherRecordDisk_v9_0_1Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherRecordDisk_v9_0_1 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherRecordDisk_v9_0_1 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherRecordDisk_v9_0_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordDisk_v9_0_1, GetId)
+        HRESULT ( STDMETHODCALLTYPE *GetId )( 
+            IBMDSwitcherRecordDisk_v9_0_1 * This,
+            /* [out] */ BMDSwitcherRecordDiskId *diskId);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordDisk_v9_0_1, GetVolumeName)
+        HRESULT ( STDMETHODCALLTYPE *GetVolumeName )( 
+            IBMDSwitcherRecordDisk_v9_0_1 * This,
+            /* [out] */ BSTR *volumeName);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordDisk_v9_0_1, GetRecordingTimeAvailable)
+        HRESULT ( STDMETHODCALLTYPE *GetRecordingTimeAvailable )( 
+            IBMDSwitcherRecordDisk_v9_0_1 * This,
+            /* [out] */ unsigned int *recordingTimeAvailable);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordDisk_v9_0_1, GetStatus)
+        HRESULT ( STDMETHODCALLTYPE *GetStatus )( 
+            IBMDSwitcherRecordDisk_v9_0_1 * This,
+            /* [out] */ BMDSwitcherRecordDiskStatus *diskStatus);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordDisk_v9_0_1, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcherRecordDisk_v9_0_1 * This,
+            /* [in] */ IBMDSwitcherRecordDiskCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordDisk_v9_0_1, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcherRecordDisk_v9_0_1 * This,
+            /* [in] */ IBMDSwitcherRecordDiskCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcherRecordDisk_v9_0_1Vtbl;
+
+    interface IBMDSwitcherRecordDisk_v9_0_1
+    {
+        CONST_VTBL struct IBMDSwitcherRecordDisk_v9_0_1Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherRecordDisk_v9_0_1_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherRecordDisk_v9_0_1_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherRecordDisk_v9_0_1_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherRecordDisk_v9_0_1_GetId(This,diskId)	\
+    ( (This)->lpVtbl -> GetId(This,diskId) ) 
+
+#define IBMDSwitcherRecordDisk_v9_0_1_GetVolumeName(This,volumeName)	\
+    ( (This)->lpVtbl -> GetVolumeName(This,volumeName) ) 
+
+#define IBMDSwitcherRecordDisk_v9_0_1_GetRecordingTimeAvailable(This,recordingTimeAvailable)	\
+    ( (This)->lpVtbl -> GetRecordingTimeAvailable(This,recordingTimeAvailable) ) 
+
+#define IBMDSwitcherRecordDisk_v9_0_1_GetStatus(This,diskStatus)	\
+    ( (This)->lpVtbl -> GetStatus(This,diskStatus) ) 
+
+#define IBMDSwitcherRecordDisk_v9_0_1_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcherRecordDisk_v9_0_1_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherRecordDisk_v9_0_1_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherRecordDiskIterator_v9_0_1_INTERFACE_DEFINED__
+#define __IBMDSwitcherRecordDiskIterator_v9_0_1_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherRecordDiskIterator_v9_0_1 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherRecordDiskIterator_v9_0_1;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("777B5A46-83EF-4615-9722-146C79436927")
+    IBMDSwitcherRecordDiskIterator_v9_0_1 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE Next( 
+            /* [out] */ IBMDSwitcherRecordDisk_v9_0_1 **recordDisk) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetById( 
+            /* [in] */ BMDSwitcherRecordDiskId diskId,
+            /* [out] */ IBMDSwitcherRecordDisk_v9_0_1 **disk) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherRecordDiskIterator_v9_0_1Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherRecordDiskIterator_v9_0_1 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherRecordDiskIterator_v9_0_1 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherRecordDiskIterator_v9_0_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordDiskIterator_v9_0_1, Next)
+        HRESULT ( STDMETHODCALLTYPE *Next )( 
+            IBMDSwitcherRecordDiskIterator_v9_0_1 * This,
+            /* [out] */ IBMDSwitcherRecordDisk_v9_0_1 **recordDisk);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordDiskIterator_v9_0_1, GetById)
+        HRESULT ( STDMETHODCALLTYPE *GetById )( 
+            IBMDSwitcherRecordDiskIterator_v9_0_1 * This,
+            /* [in] */ BMDSwitcherRecordDiskId diskId,
+            /* [out] */ IBMDSwitcherRecordDisk_v9_0_1 **disk);
+        
+        END_INTERFACE
+    } IBMDSwitcherRecordDiskIterator_v9_0_1Vtbl;
+
+    interface IBMDSwitcherRecordDiskIterator_v9_0_1
+    {
+        CONST_VTBL struct IBMDSwitcherRecordDiskIterator_v9_0_1Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherRecordDiskIterator_v9_0_1_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherRecordDiskIterator_v9_0_1_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherRecordDiskIterator_v9_0_1_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherRecordDiskIterator_v9_0_1_Next(This,recordDisk)	\
+    ( (This)->lpVtbl -> Next(This,recordDisk) ) 
+
+#define IBMDSwitcherRecordDiskIterator_v9_0_1_GetById(This,diskId,disk)	\
+    ( (This)->lpVtbl -> GetById(This,diskId,disk) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherRecordDiskIterator_v9_0_1_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherRecordAV_v9_0_1_INTERFACE_DEFINED__
+#define __IBMDSwitcherRecordAV_v9_0_1_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherRecordAV_v9_0_1 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherRecordAV_v9_0_1;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("916580BA-8655-4195-8138-EA038981A1FE")
+    IBMDSwitcherRecordAV_v9_0_1 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE StartRecording( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE StopRecording( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SwitchDisk( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE IsRecording( 
+            /* [out] */ BOOL *recording) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetStatus( 
+            /* [out] */ BMDSwitcherRecordAVState *state,
+            /* [out] */ BMDSwitcherRecordAVError *error) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetFilename( 
+            /* [in] */ BSTR filename) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetFilename( 
+            /* [out] */ BSTR *filename) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetRecordInAllCameras( 
+            /* [in] */ BOOL recordInAllCameras) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetRecordInAllCameras( 
+            /* [out] */ BOOL *recordInAllCameras) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportISORecording( 
+            /* [out] */ BOOL *supportsISORecording) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetRecordAllISOInputs( 
+            /* [in] */ BOOL recordAllISOInputs) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetRecordAllISOInputs( 
+            /* [out] */ BOOL *recordAllISOInputs) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetWorkingSetLimit( 
+            /* [out] */ unsigned int *workingSetLimit) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetWorkingSetDisk( 
+            /* [in] */ unsigned int workingSetIndex,
+            /* [in] */ BMDSwitcherRecordDiskId diskId) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetWorkingSetDisk( 
+            /* [in] */ unsigned int workingSetIndex,
+            /* [out] */ BMDSwitcherRecordDiskId *diskId) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetActiveDiskIndex( 
+            /* [out] */ unsigned int *workingSetIndex) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RequestDuration( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetDuration( 
+            /* [out] */ unsigned long long *duration) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTimecode( 
+            /* [out] */ unsigned char *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames,
+            /* [out] */ BOOL *dropFrame) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTotalRecordingTimeAvailable( 
+            /* [out] */ unsigned int *totalRecordingTimeAvailable) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CreateIterator( 
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherRecordAVCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherRecordAVCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherRecordAV_v9_0_1Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherRecordAV_v9_0_1 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherRecordAV_v9_0_1 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherRecordAV_v9_0_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordAV_v9_0_1, StartRecording)
+        HRESULT ( STDMETHODCALLTYPE *StartRecording )( 
+            IBMDSwitcherRecordAV_v9_0_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordAV_v9_0_1, StopRecording)
+        HRESULT ( STDMETHODCALLTYPE *StopRecording )( 
+            IBMDSwitcherRecordAV_v9_0_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordAV_v9_0_1, SwitchDisk)
+        HRESULT ( STDMETHODCALLTYPE *SwitchDisk )( 
+            IBMDSwitcherRecordAV_v9_0_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordAV_v9_0_1, IsRecording)
+        HRESULT ( STDMETHODCALLTYPE *IsRecording )( 
+            IBMDSwitcherRecordAV_v9_0_1 * This,
+            /* [out] */ BOOL *recording);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordAV_v9_0_1, GetStatus)
+        HRESULT ( STDMETHODCALLTYPE *GetStatus )( 
+            IBMDSwitcherRecordAV_v9_0_1 * This,
+            /* [out] */ BMDSwitcherRecordAVState *state,
+            /* [out] */ BMDSwitcherRecordAVError *error);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordAV_v9_0_1, SetFilename)
+        HRESULT ( STDMETHODCALLTYPE *SetFilename )( 
+            IBMDSwitcherRecordAV_v9_0_1 * This,
+            /* [in] */ BSTR filename);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordAV_v9_0_1, GetFilename)
+        HRESULT ( STDMETHODCALLTYPE *GetFilename )( 
+            IBMDSwitcherRecordAV_v9_0_1 * This,
+            /* [out] */ BSTR *filename);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordAV_v9_0_1, SetRecordInAllCameras)
+        HRESULT ( STDMETHODCALLTYPE *SetRecordInAllCameras )( 
+            IBMDSwitcherRecordAV_v9_0_1 * This,
+            /* [in] */ BOOL recordInAllCameras);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordAV_v9_0_1, GetRecordInAllCameras)
+        HRESULT ( STDMETHODCALLTYPE *GetRecordInAllCameras )( 
+            IBMDSwitcherRecordAV_v9_0_1 * This,
+            /* [out] */ BOOL *recordInAllCameras);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordAV_v9_0_1, DoesSupportISORecording)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportISORecording )( 
+            IBMDSwitcherRecordAV_v9_0_1 * This,
+            /* [out] */ BOOL *supportsISORecording);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordAV_v9_0_1, SetRecordAllISOInputs)
+        HRESULT ( STDMETHODCALLTYPE *SetRecordAllISOInputs )( 
+            IBMDSwitcherRecordAV_v9_0_1 * This,
+            /* [in] */ BOOL recordAllISOInputs);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordAV_v9_0_1, GetRecordAllISOInputs)
+        HRESULT ( STDMETHODCALLTYPE *GetRecordAllISOInputs )( 
+            IBMDSwitcherRecordAV_v9_0_1 * This,
+            /* [out] */ BOOL *recordAllISOInputs);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordAV_v9_0_1, GetWorkingSetLimit)
+        HRESULT ( STDMETHODCALLTYPE *GetWorkingSetLimit )( 
+            IBMDSwitcherRecordAV_v9_0_1 * This,
+            /* [out] */ unsigned int *workingSetLimit);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordAV_v9_0_1, SetWorkingSetDisk)
+        HRESULT ( STDMETHODCALLTYPE *SetWorkingSetDisk )( 
+            IBMDSwitcherRecordAV_v9_0_1 * This,
+            /* [in] */ unsigned int workingSetIndex,
+            /* [in] */ BMDSwitcherRecordDiskId diskId);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordAV_v9_0_1, GetWorkingSetDisk)
+        HRESULT ( STDMETHODCALLTYPE *GetWorkingSetDisk )( 
+            IBMDSwitcherRecordAV_v9_0_1 * This,
+            /* [in] */ unsigned int workingSetIndex,
+            /* [out] */ BMDSwitcherRecordDiskId *diskId);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordAV_v9_0_1, GetActiveDiskIndex)
+        HRESULT ( STDMETHODCALLTYPE *GetActiveDiskIndex )( 
+            IBMDSwitcherRecordAV_v9_0_1 * This,
+            /* [out] */ unsigned int *workingSetIndex);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordAV_v9_0_1, RequestDuration)
+        HRESULT ( STDMETHODCALLTYPE *RequestDuration )( 
+            IBMDSwitcherRecordAV_v9_0_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordAV_v9_0_1, GetDuration)
+        HRESULT ( STDMETHODCALLTYPE *GetDuration )( 
+            IBMDSwitcherRecordAV_v9_0_1 * This,
+            /* [out] */ unsigned long long *duration);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordAV_v9_0_1, GetTimecode)
+        HRESULT ( STDMETHODCALLTYPE *GetTimecode )( 
+            IBMDSwitcherRecordAV_v9_0_1 * This,
+            /* [out] */ unsigned char *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames,
+            /* [out] */ BOOL *dropFrame);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordAV_v9_0_1, GetTotalRecordingTimeAvailable)
+        HRESULT ( STDMETHODCALLTYPE *GetTotalRecordingTimeAvailable )( 
+            IBMDSwitcherRecordAV_v9_0_1 * This,
+            /* [out] */ unsigned int *totalRecordingTimeAvailable);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordAV_v9_0_1, CreateIterator)
+        HRESULT ( STDMETHODCALLTYPE *CreateIterator )( 
+            IBMDSwitcherRecordAV_v9_0_1 * This,
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordAV_v9_0_1, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcherRecordAV_v9_0_1 * This,
+            /* [in] */ IBMDSwitcherRecordAVCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRecordAV_v9_0_1, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcherRecordAV_v9_0_1 * This,
+            /* [in] */ IBMDSwitcherRecordAVCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcherRecordAV_v9_0_1Vtbl;
+
+    interface IBMDSwitcherRecordAV_v9_0_1
+    {
+        CONST_VTBL struct IBMDSwitcherRecordAV_v9_0_1Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherRecordAV_v9_0_1_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherRecordAV_v9_0_1_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherRecordAV_v9_0_1_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherRecordAV_v9_0_1_StartRecording(This)	\
+    ( (This)->lpVtbl -> StartRecording(This) ) 
+
+#define IBMDSwitcherRecordAV_v9_0_1_StopRecording(This)	\
+    ( (This)->lpVtbl -> StopRecording(This) ) 
+
+#define IBMDSwitcherRecordAV_v9_0_1_SwitchDisk(This)	\
+    ( (This)->lpVtbl -> SwitchDisk(This) ) 
+
+#define IBMDSwitcherRecordAV_v9_0_1_IsRecording(This,recording)	\
+    ( (This)->lpVtbl -> IsRecording(This,recording) ) 
+
+#define IBMDSwitcherRecordAV_v9_0_1_GetStatus(This,state,error)	\
+    ( (This)->lpVtbl -> GetStatus(This,state,error) ) 
+
+#define IBMDSwitcherRecordAV_v9_0_1_SetFilename(This,filename)	\
+    ( (This)->lpVtbl -> SetFilename(This,filename) ) 
+
+#define IBMDSwitcherRecordAV_v9_0_1_GetFilename(This,filename)	\
+    ( (This)->lpVtbl -> GetFilename(This,filename) ) 
+
+#define IBMDSwitcherRecordAV_v9_0_1_SetRecordInAllCameras(This,recordInAllCameras)	\
+    ( (This)->lpVtbl -> SetRecordInAllCameras(This,recordInAllCameras) ) 
+
+#define IBMDSwitcherRecordAV_v9_0_1_GetRecordInAllCameras(This,recordInAllCameras)	\
+    ( (This)->lpVtbl -> GetRecordInAllCameras(This,recordInAllCameras) ) 
+
+#define IBMDSwitcherRecordAV_v9_0_1_DoesSupportISORecording(This,supportsISORecording)	\
+    ( (This)->lpVtbl -> DoesSupportISORecording(This,supportsISORecording) ) 
+
+#define IBMDSwitcherRecordAV_v9_0_1_SetRecordAllISOInputs(This,recordAllISOInputs)	\
+    ( (This)->lpVtbl -> SetRecordAllISOInputs(This,recordAllISOInputs) ) 
+
+#define IBMDSwitcherRecordAV_v9_0_1_GetRecordAllISOInputs(This,recordAllISOInputs)	\
+    ( (This)->lpVtbl -> GetRecordAllISOInputs(This,recordAllISOInputs) ) 
+
+#define IBMDSwitcherRecordAV_v9_0_1_GetWorkingSetLimit(This,workingSetLimit)	\
+    ( (This)->lpVtbl -> GetWorkingSetLimit(This,workingSetLimit) ) 
+
+#define IBMDSwitcherRecordAV_v9_0_1_SetWorkingSetDisk(This,workingSetIndex,diskId)	\
+    ( (This)->lpVtbl -> SetWorkingSetDisk(This,workingSetIndex,diskId) ) 
+
+#define IBMDSwitcherRecordAV_v9_0_1_GetWorkingSetDisk(This,workingSetIndex,diskId)	\
+    ( (This)->lpVtbl -> GetWorkingSetDisk(This,workingSetIndex,diskId) ) 
+
+#define IBMDSwitcherRecordAV_v9_0_1_GetActiveDiskIndex(This,workingSetIndex)	\
+    ( (This)->lpVtbl -> GetActiveDiskIndex(This,workingSetIndex) ) 
+
+#define IBMDSwitcherRecordAV_v9_0_1_RequestDuration(This)	\
+    ( (This)->lpVtbl -> RequestDuration(This) ) 
+
+#define IBMDSwitcherRecordAV_v9_0_1_GetDuration(This,duration)	\
+    ( (This)->lpVtbl -> GetDuration(This,duration) ) 
+
+#define IBMDSwitcherRecordAV_v9_0_1_GetTimecode(This,hours,minutes,seconds,frames,dropFrame)	\
+    ( (This)->lpVtbl -> GetTimecode(This,hours,minutes,seconds,frames,dropFrame) ) 
+
+#define IBMDSwitcherRecordAV_v9_0_1_GetTotalRecordingTimeAvailable(This,totalRecordingTimeAvailable)	\
+    ( (This)->lpVtbl -> GetTotalRecordingTimeAvailable(This,totalRecordingTimeAvailable) ) 
+
+#define IBMDSwitcherRecordAV_v9_0_1_CreateIterator(This,iid,ppv)	\
+    ( (This)->lpVtbl -> CreateIterator(This,iid,ppv) ) 
+
+#define IBMDSwitcherRecordAV_v9_0_1_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcherRecordAV_v9_0_1_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherRecordAV_v9_0_1_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherStreamRTMP_v9_0_1_INTERFACE_DEFINED__
+#define __IBMDSwitcherStreamRTMP_v9_0_1_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherStreamRTMP_v9_0_1 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherStreamRTMP_v9_0_1;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("30CC3D23-DE0A-48CE-B46F-854D0C630549")
+    IBMDSwitcherStreamRTMP_v9_0_1 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE StartStreaming( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE StopStreaming( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE IsStreaming( 
+            /* [out] */ BOOL *streaming) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetStatus( 
+            /* [out] */ BMDSwitcherStreamRTMPState *state,
+            /* [out] */ BMDSwitcherStreamRTMPError *error) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetServiceName( 
+            /* [in] */ BSTR serviceName) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetServiceName( 
+            /* [out] */ BSTR *serviceName) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetUrl( 
+            /* [in] */ BSTR url) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetUrl( 
+            /* [out] */ BSTR *url) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetKey( 
+            /* [in] */ BSTR url) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetKey( 
+            /* [out] */ BSTR *key) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetVideoBitrates( 
+            /* [in] */ unsigned int lowBitrate,
+            /* [in] */ unsigned int highBitrate) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetVideoBitrates( 
+            /* [out] */ unsigned int *lowBitRate,
+            /* [out] */ unsigned int *highBitRate) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetAudioBitrates( 
+            /* [in] */ unsigned int lowBitrate,
+            /* [in] */ unsigned int highBitrate) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAudioBitrates( 
+            /* [out] */ unsigned int *lowBitRate,
+            /* [out] */ unsigned int *highBitRate) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RequestDuration( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetDuration( 
+            /* [out] */ unsigned long long *duration) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTimecode( 
+            /* [out] */ unsigned char *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames,
+            /* [out] */ BOOL *dropFrame) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetEncodingBitrate( 
+            /* [out] */ unsigned int *encodingBitrate) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetCacheUsed( 
+            /* [out] */ double *cacheUsed) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetAuthentication( 
+            /* [in] */ BSTR username,
+            /* [in] */ BSTR password) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAuthentication( 
+            /* [out] */ BSTR *username,
+            /* [out] */ BSTR *password) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetLowLatency( 
+            /* [in] */ BOOL lowLatency) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetLowLatency( 
+            /* [out] */ BOOL *lowLatency) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherStreamRTMPCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherStreamRTMPCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherStreamRTMP_v9_0_1Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_0_1, StartStreaming)
+        HRESULT ( STDMETHODCALLTYPE *StartStreaming )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_0_1, StopStreaming)
+        HRESULT ( STDMETHODCALLTYPE *StopStreaming )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_0_1, IsStreaming)
+        HRESULT ( STDMETHODCALLTYPE *IsStreaming )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This,
+            /* [out] */ BOOL *streaming);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_0_1, GetStatus)
+        HRESULT ( STDMETHODCALLTYPE *GetStatus )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This,
+            /* [out] */ BMDSwitcherStreamRTMPState *state,
+            /* [out] */ BMDSwitcherStreamRTMPError *error);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_0_1, SetServiceName)
+        HRESULT ( STDMETHODCALLTYPE *SetServiceName )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This,
+            /* [in] */ BSTR serviceName);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_0_1, GetServiceName)
+        HRESULT ( STDMETHODCALLTYPE *GetServiceName )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This,
+            /* [out] */ BSTR *serviceName);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_0_1, SetUrl)
+        HRESULT ( STDMETHODCALLTYPE *SetUrl )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This,
+            /* [in] */ BSTR url);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_0_1, GetUrl)
+        HRESULT ( STDMETHODCALLTYPE *GetUrl )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This,
+            /* [out] */ BSTR *url);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_0_1, SetKey)
+        HRESULT ( STDMETHODCALLTYPE *SetKey )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This,
+            /* [in] */ BSTR url);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_0_1, GetKey)
+        HRESULT ( STDMETHODCALLTYPE *GetKey )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This,
+            /* [out] */ BSTR *key);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_0_1, SetVideoBitrates)
+        HRESULT ( STDMETHODCALLTYPE *SetVideoBitrates )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This,
+            /* [in] */ unsigned int lowBitrate,
+            /* [in] */ unsigned int highBitrate);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_0_1, GetVideoBitrates)
+        HRESULT ( STDMETHODCALLTYPE *GetVideoBitrates )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This,
+            /* [out] */ unsigned int *lowBitRate,
+            /* [out] */ unsigned int *highBitRate);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_0_1, SetAudioBitrates)
+        HRESULT ( STDMETHODCALLTYPE *SetAudioBitrates )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This,
+            /* [in] */ unsigned int lowBitrate,
+            /* [in] */ unsigned int highBitrate);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_0_1, GetAudioBitrates)
+        HRESULT ( STDMETHODCALLTYPE *GetAudioBitrates )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This,
+            /* [out] */ unsigned int *lowBitRate,
+            /* [out] */ unsigned int *highBitRate);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_0_1, RequestDuration)
+        HRESULT ( STDMETHODCALLTYPE *RequestDuration )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_0_1, GetDuration)
+        HRESULT ( STDMETHODCALLTYPE *GetDuration )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This,
+            /* [out] */ unsigned long long *duration);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_0_1, GetTimecode)
+        HRESULT ( STDMETHODCALLTYPE *GetTimecode )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This,
+            /* [out] */ unsigned char *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames,
+            /* [out] */ BOOL *dropFrame);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_0_1, GetEncodingBitrate)
+        HRESULT ( STDMETHODCALLTYPE *GetEncodingBitrate )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This,
+            /* [out] */ unsigned int *encodingBitrate);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_0_1, GetCacheUsed)
+        HRESULT ( STDMETHODCALLTYPE *GetCacheUsed )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This,
+            /* [out] */ double *cacheUsed);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_0_1, SetAuthentication)
+        HRESULT ( STDMETHODCALLTYPE *SetAuthentication )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This,
+            /* [in] */ BSTR username,
+            /* [in] */ BSTR password);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_0_1, GetAuthentication)
+        HRESULT ( STDMETHODCALLTYPE *GetAuthentication )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This,
+            /* [out] */ BSTR *username,
+            /* [out] */ BSTR *password);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_0_1, SetLowLatency)
+        HRESULT ( STDMETHODCALLTYPE *SetLowLatency )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This,
+            /* [in] */ BOOL lowLatency);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_0_1, GetLowLatency)
+        HRESULT ( STDMETHODCALLTYPE *GetLowLatency )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This,
+            /* [out] */ BOOL *lowLatency);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_0_1, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This,
+            /* [in] */ IBMDSwitcherStreamRTMPCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_0_1, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcherStreamRTMP_v9_0_1 * This,
+            /* [in] */ IBMDSwitcherStreamRTMPCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcherStreamRTMP_v9_0_1Vtbl;
+
+    interface IBMDSwitcherStreamRTMP_v9_0_1
+    {
+        CONST_VTBL struct IBMDSwitcherStreamRTMP_v9_0_1Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_StartStreaming(This)	\
+    ( (This)->lpVtbl -> StartStreaming(This) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_StopStreaming(This)	\
+    ( (This)->lpVtbl -> StopStreaming(This) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_IsStreaming(This,streaming)	\
+    ( (This)->lpVtbl -> IsStreaming(This,streaming) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_GetStatus(This,state,error)	\
+    ( (This)->lpVtbl -> GetStatus(This,state,error) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_SetServiceName(This,serviceName)	\
+    ( (This)->lpVtbl -> SetServiceName(This,serviceName) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_GetServiceName(This,serviceName)	\
+    ( (This)->lpVtbl -> GetServiceName(This,serviceName) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_SetUrl(This,url)	\
+    ( (This)->lpVtbl -> SetUrl(This,url) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_GetUrl(This,url)	\
+    ( (This)->lpVtbl -> GetUrl(This,url) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_SetKey(This,url)	\
+    ( (This)->lpVtbl -> SetKey(This,url) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_GetKey(This,key)	\
+    ( (This)->lpVtbl -> GetKey(This,key) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_SetVideoBitrates(This,lowBitrate,highBitrate)	\
+    ( (This)->lpVtbl -> SetVideoBitrates(This,lowBitrate,highBitrate) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_GetVideoBitrates(This,lowBitRate,highBitRate)	\
+    ( (This)->lpVtbl -> GetVideoBitrates(This,lowBitRate,highBitRate) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_SetAudioBitrates(This,lowBitrate,highBitrate)	\
+    ( (This)->lpVtbl -> SetAudioBitrates(This,lowBitrate,highBitrate) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_GetAudioBitrates(This,lowBitRate,highBitRate)	\
+    ( (This)->lpVtbl -> GetAudioBitrates(This,lowBitRate,highBitRate) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_RequestDuration(This)	\
+    ( (This)->lpVtbl -> RequestDuration(This) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_GetDuration(This,duration)	\
+    ( (This)->lpVtbl -> GetDuration(This,duration) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_GetTimecode(This,hours,minutes,seconds,frames,dropFrame)	\
+    ( (This)->lpVtbl -> GetTimecode(This,hours,minutes,seconds,frames,dropFrame) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_GetEncodingBitrate(This,encodingBitrate)	\
+    ( (This)->lpVtbl -> GetEncodingBitrate(This,encodingBitrate) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_GetCacheUsed(This,cacheUsed)	\
+    ( (This)->lpVtbl -> GetCacheUsed(This,cacheUsed) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_SetAuthentication(This,username,password)	\
+    ( (This)->lpVtbl -> SetAuthentication(This,username,password) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_GetAuthentication(This,username,password)	\
+    ( (This)->lpVtbl -> GetAuthentication(This,username,password) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_SetLowLatency(This,lowLatency)	\
+    ( (This)->lpVtbl -> SetLowLatency(This,lowLatency) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_GetLowLatency(This,lowLatency)	\
+    ( (This)->lpVtbl -> GetLowLatency(This,lowLatency) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_0_1_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherStreamRTMP_v9_0_1_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcher_v9_0_2_INTERFACE_DEFINED__
+#define __IBMDSwitcher_v9_0_2_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcher_v9_0_2 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcher_v9_0_2;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("1EE9AE7F-8B15-4952-B2C2-BED98D553D09")
+    IBMDSwitcher_v9_0_2 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE GetProductName( 
+            /* [out] */ BSTR *productName) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetVideoMode( 
+            /* [out] */ BMDSwitcherVideoMode *videoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode videoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode videoMode,
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesVideoModeChangeRequireReconfiguration( 
+            /* [in] */ BMDSwitcherVideoMode videoMode,
+            /* [out] */ BOOL *required) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetMethodForDownConvertedSD( 
+            /* [out] */ BMDSwitcherDownConversionMethod *method) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetMethodForDownConvertedSD( 
+            /* [in] */ BMDSwitcherDownConversionMethod method) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetDownConvertedHDVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [out] */ BMDSwitcherVideoMode *downConvertedHDVideoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetDownConvertedHDVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode downConvertedHDVideoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportDownConvertedHDVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode downConvertedHDVideoMode,
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetMultiViewVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [out] */ BMDSwitcherVideoMode *multiviewVideoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetMultiViewVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode multiviewVideoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportMultiViewVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode multiviewVideoMode,
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE Get3GSDIOutputLevel( 
+            /* [out] */ BMDSwitcher3GSDIOutputLevel *outputLevel) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE Set3GSDIOutputLevel( 
+            /* [in] */ BMDSwitcher3GSDIOutputLevel outputLevel) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetPowerStatus( 
+            /* [out] */ BMDSwitcherPowerStatus *powerStatus) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTimeCode( 
+            /* [out] */ unsigned char *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames,
+            /* [out] */ BOOL *dropFrame) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetTimeCode( 
+            /* [in] */ unsigned char hours,
+            /* [in] */ unsigned char minutes,
+            /* [in] */ unsigned char seconds,
+            /* [in] */ unsigned char frames) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RequestTimeCode( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTimeCodeLocked( 
+            /* [out] */ BOOL *timeCodeLocked) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTimeCodeExternal( 
+            /* [out] */ BOOL *timeCodeExternal) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTimeCodeMode( 
+            /* [out] */ BMDSwitcherTimeCodeMode *timeCodeMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetTimeCodeMode( 
+            /* [in] */ BMDSwitcherTimeCodeMode timeCodeMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAreOutputsConfigurable( 
+            /* [out] */ BOOL *configurable) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetSuperSourceCascade( 
+            /* [out] */ BOOL *cascade) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetSuperSourceCascade( 
+            /* [in] */ BOOL cascade) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SuspendStreaming( 
+            /* [in] */ unsigned int durationMs) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AllowStreamingToResume( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportAutoVideoMode( 
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAutoVideoMode( 
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAutoVideoModeDetected( 
+            /* [out] */ BOOL *detected) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetAutoVideoMode( 
+            /* [in] */ BOOL enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CreateIterator( 
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcher_v9_0_2Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcher_v9_0_2 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcher_v9_0_2 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, GetProductName)
+        HRESULT ( STDMETHODCALLTYPE *GetProductName )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [out] */ BSTR *productName);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, GetVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *GetVideoMode )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [out] */ BMDSwitcherVideoMode *videoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, SetVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *SetVideoMode )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [in] */ BMDSwitcherVideoMode videoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, DoesSupportVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportVideoMode )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [in] */ BMDSwitcherVideoMode videoMode,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, DoesVideoModeChangeRequireReconfiguration)
+        HRESULT ( STDMETHODCALLTYPE *DoesVideoModeChangeRequireReconfiguration )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [in] */ BMDSwitcherVideoMode videoMode,
+            /* [out] */ BOOL *required);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, GetMethodForDownConvertedSD)
+        HRESULT ( STDMETHODCALLTYPE *GetMethodForDownConvertedSD )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [out] */ BMDSwitcherDownConversionMethod *method);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, SetMethodForDownConvertedSD)
+        HRESULT ( STDMETHODCALLTYPE *SetMethodForDownConvertedSD )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [in] */ BMDSwitcherDownConversionMethod method);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, GetDownConvertedHDVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *GetDownConvertedHDVideoMode )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [out] */ BMDSwitcherVideoMode *downConvertedHDVideoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, SetDownConvertedHDVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *SetDownConvertedHDVideoMode )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode downConvertedHDVideoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, DoesSupportDownConvertedHDVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportDownConvertedHDVideoMode )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode downConvertedHDVideoMode,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, GetMultiViewVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *GetMultiViewVideoMode )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [out] */ BMDSwitcherVideoMode *multiviewVideoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, SetMultiViewVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *SetMultiViewVideoMode )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode multiviewVideoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, DoesSupportMultiViewVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportMultiViewVideoMode )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode multiviewVideoMode,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, Get3GSDIOutputLevel)
+        HRESULT ( STDMETHODCALLTYPE *Get3GSDIOutputLevel )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [out] */ BMDSwitcher3GSDIOutputLevel *outputLevel);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, Set3GSDIOutputLevel)
+        HRESULT ( STDMETHODCALLTYPE *Set3GSDIOutputLevel )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [in] */ BMDSwitcher3GSDIOutputLevel outputLevel);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, GetPowerStatus)
+        HRESULT ( STDMETHODCALLTYPE *GetPowerStatus )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [out] */ BMDSwitcherPowerStatus *powerStatus);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, GetTimeCode)
+        HRESULT ( STDMETHODCALLTYPE *GetTimeCode )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [out] */ unsigned char *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames,
+            /* [out] */ BOOL *dropFrame);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, SetTimeCode)
+        HRESULT ( STDMETHODCALLTYPE *SetTimeCode )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [in] */ unsigned char hours,
+            /* [in] */ unsigned char minutes,
+            /* [in] */ unsigned char seconds,
+            /* [in] */ unsigned char frames);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, RequestTimeCode)
+        HRESULT ( STDMETHODCALLTYPE *RequestTimeCode )( 
+            IBMDSwitcher_v9_0_2 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, GetTimeCodeLocked)
+        HRESULT ( STDMETHODCALLTYPE *GetTimeCodeLocked )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [out] */ BOOL *timeCodeLocked);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, GetTimeCodeExternal)
+        HRESULT ( STDMETHODCALLTYPE *GetTimeCodeExternal )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [out] */ BOOL *timeCodeExternal);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, GetTimeCodeMode)
+        HRESULT ( STDMETHODCALLTYPE *GetTimeCodeMode )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [out] */ BMDSwitcherTimeCodeMode *timeCodeMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, SetTimeCodeMode)
+        HRESULT ( STDMETHODCALLTYPE *SetTimeCodeMode )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [in] */ BMDSwitcherTimeCodeMode timeCodeMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, GetAreOutputsConfigurable)
+        HRESULT ( STDMETHODCALLTYPE *GetAreOutputsConfigurable )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [out] */ BOOL *configurable);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, GetSuperSourceCascade)
+        HRESULT ( STDMETHODCALLTYPE *GetSuperSourceCascade )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [out] */ BOOL *cascade);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, SetSuperSourceCascade)
+        HRESULT ( STDMETHODCALLTYPE *SetSuperSourceCascade )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [in] */ BOOL cascade);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, SuspendStreaming)
+        HRESULT ( STDMETHODCALLTYPE *SuspendStreaming )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [in] */ unsigned int durationMs);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, AllowStreamingToResume)
+        HRESULT ( STDMETHODCALLTYPE *AllowStreamingToResume )( 
+            IBMDSwitcher_v9_0_2 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, DoesSupportAutoVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportAutoVideoMode )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, GetAutoVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *GetAutoVideoMode )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, GetAutoVideoModeDetected)
+        HRESULT ( STDMETHODCALLTYPE *GetAutoVideoModeDetected )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [out] */ BOOL *detected);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, SetAutoVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *SetAutoVideoMode )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [in] */ BOOL enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, CreateIterator)
+        HRESULT ( STDMETHODCALLTYPE *CreateIterator )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [in] */ IBMDSwitcherCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_0_2, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcher_v9_0_2 * This,
+            /* [in] */ IBMDSwitcherCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcher_v9_0_2Vtbl;
+
+    interface IBMDSwitcher_v9_0_2
+    {
+        CONST_VTBL struct IBMDSwitcher_v9_0_2Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcher_v9_0_2_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcher_v9_0_2_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcher_v9_0_2_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcher_v9_0_2_GetProductName(This,productName)	\
+    ( (This)->lpVtbl -> GetProductName(This,productName) ) 
+
+#define IBMDSwitcher_v9_0_2_GetVideoMode(This,videoMode)	\
+    ( (This)->lpVtbl -> GetVideoMode(This,videoMode) ) 
+
+#define IBMDSwitcher_v9_0_2_SetVideoMode(This,videoMode)	\
+    ( (This)->lpVtbl -> SetVideoMode(This,videoMode) ) 
+
+#define IBMDSwitcher_v9_0_2_DoesSupportVideoMode(This,videoMode,supported)	\
+    ( (This)->lpVtbl -> DoesSupportVideoMode(This,videoMode,supported) ) 
+
+#define IBMDSwitcher_v9_0_2_DoesVideoModeChangeRequireReconfiguration(This,videoMode,required)	\
+    ( (This)->lpVtbl -> DoesVideoModeChangeRequireReconfiguration(This,videoMode,required) ) 
+
+#define IBMDSwitcher_v9_0_2_GetMethodForDownConvertedSD(This,method)	\
+    ( (This)->lpVtbl -> GetMethodForDownConvertedSD(This,method) ) 
+
+#define IBMDSwitcher_v9_0_2_SetMethodForDownConvertedSD(This,method)	\
+    ( (This)->lpVtbl -> SetMethodForDownConvertedSD(This,method) ) 
+
+#define IBMDSwitcher_v9_0_2_GetDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode)	\
+    ( (This)->lpVtbl -> GetDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode) ) 
+
+#define IBMDSwitcher_v9_0_2_SetDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode)	\
+    ( (This)->lpVtbl -> SetDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode) ) 
+
+#define IBMDSwitcher_v9_0_2_DoesSupportDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode,supported)	\
+    ( (This)->lpVtbl -> DoesSupportDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode,supported) ) 
+
+#define IBMDSwitcher_v9_0_2_GetMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode)	\
+    ( (This)->lpVtbl -> GetMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode) ) 
+
+#define IBMDSwitcher_v9_0_2_SetMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode)	\
+    ( (This)->lpVtbl -> SetMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode) ) 
+
+#define IBMDSwitcher_v9_0_2_DoesSupportMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode,supported)	\
+    ( (This)->lpVtbl -> DoesSupportMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode,supported) ) 
+
+#define IBMDSwitcher_v9_0_2_Get3GSDIOutputLevel(This,outputLevel)	\
+    ( (This)->lpVtbl -> Get3GSDIOutputLevel(This,outputLevel) ) 
+
+#define IBMDSwitcher_v9_0_2_Set3GSDIOutputLevel(This,outputLevel)	\
+    ( (This)->lpVtbl -> Set3GSDIOutputLevel(This,outputLevel) ) 
+
+#define IBMDSwitcher_v9_0_2_GetPowerStatus(This,powerStatus)	\
+    ( (This)->lpVtbl -> GetPowerStatus(This,powerStatus) ) 
+
+#define IBMDSwitcher_v9_0_2_GetTimeCode(This,hours,minutes,seconds,frames,dropFrame)	\
+    ( (This)->lpVtbl -> GetTimeCode(This,hours,minutes,seconds,frames,dropFrame) ) 
+
+#define IBMDSwitcher_v9_0_2_SetTimeCode(This,hours,minutes,seconds,frames)	\
+    ( (This)->lpVtbl -> SetTimeCode(This,hours,minutes,seconds,frames) ) 
+
+#define IBMDSwitcher_v9_0_2_RequestTimeCode(This)	\
+    ( (This)->lpVtbl -> RequestTimeCode(This) ) 
+
+#define IBMDSwitcher_v9_0_2_GetTimeCodeLocked(This,timeCodeLocked)	\
+    ( (This)->lpVtbl -> GetTimeCodeLocked(This,timeCodeLocked) ) 
+
+#define IBMDSwitcher_v9_0_2_GetTimeCodeExternal(This,timeCodeExternal)	\
+    ( (This)->lpVtbl -> GetTimeCodeExternal(This,timeCodeExternal) ) 
+
+#define IBMDSwitcher_v9_0_2_GetTimeCodeMode(This,timeCodeMode)	\
+    ( (This)->lpVtbl -> GetTimeCodeMode(This,timeCodeMode) ) 
+
+#define IBMDSwitcher_v9_0_2_SetTimeCodeMode(This,timeCodeMode)	\
+    ( (This)->lpVtbl -> SetTimeCodeMode(This,timeCodeMode) ) 
+
+#define IBMDSwitcher_v9_0_2_GetAreOutputsConfigurable(This,configurable)	\
+    ( (This)->lpVtbl -> GetAreOutputsConfigurable(This,configurable) ) 
+
+#define IBMDSwitcher_v9_0_2_GetSuperSourceCascade(This,cascade)	\
+    ( (This)->lpVtbl -> GetSuperSourceCascade(This,cascade) ) 
+
+#define IBMDSwitcher_v9_0_2_SetSuperSourceCascade(This,cascade)	\
+    ( (This)->lpVtbl -> SetSuperSourceCascade(This,cascade) ) 
+
+#define IBMDSwitcher_v9_0_2_SuspendStreaming(This,durationMs)	\
+    ( (This)->lpVtbl -> SuspendStreaming(This,durationMs) ) 
+
+#define IBMDSwitcher_v9_0_2_AllowStreamingToResume(This)	\
+    ( (This)->lpVtbl -> AllowStreamingToResume(This) ) 
+
+#define IBMDSwitcher_v9_0_2_DoesSupportAutoVideoMode(This,supported)	\
+    ( (This)->lpVtbl -> DoesSupportAutoVideoMode(This,supported) ) 
+
+#define IBMDSwitcher_v9_0_2_GetAutoVideoMode(This,enabled)	\
+    ( (This)->lpVtbl -> GetAutoVideoMode(This,enabled) ) 
+
+#define IBMDSwitcher_v9_0_2_GetAutoVideoModeDetected(This,detected)	\
+    ( (This)->lpVtbl -> GetAutoVideoModeDetected(This,detected) ) 
+
+#define IBMDSwitcher_v9_0_2_SetAutoVideoMode(This,enabled)	\
+    ( (This)->lpVtbl -> SetAutoVideoMode(This,enabled) ) 
+
+#define IBMDSwitcher_v9_0_2_CreateIterator(This,iid,ppv)	\
+    ( (This)->lpVtbl -> CreateIterator(This,iid,ppv) ) 
+
+#define IBMDSwitcher_v9_0_2_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcher_v9_0_2_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcher_v9_0_2_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherDiscovery_v9_0_2_INTERFACE_DEFINED__
+#define __IBMDSwitcherDiscovery_v9_0_2_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherDiscovery_v9_0_2 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherDiscovery_v9_0_2;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("1A031A26-3E3B-49D5-BB16-0FD78E22BCE4")
+    IBMDSwitcherDiscovery_v9_0_2 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE ConnectTo( 
+            /* [in] */ BSTR deviceAddress,
+            /* [out] */ IBMDSwitcher_v9_0_2 **switcherDevice,
+            /* [out] */ BMDSwitcherConnectToFailure *failReason) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherDiscovery_v9_0_2Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherDiscovery_v9_0_2 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherDiscovery_v9_0_2 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherDiscovery_v9_0_2 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherDiscovery_v9_0_2, ConnectTo)
+        HRESULT ( STDMETHODCALLTYPE *ConnectTo )( 
+            IBMDSwitcherDiscovery_v9_0_2 * This,
+            /* [in] */ BSTR deviceAddress,
+            /* [out] */ IBMDSwitcher_v9_0_2 **switcherDevice,
+            /* [out] */ BMDSwitcherConnectToFailure *failReason);
+        
+        END_INTERFACE
+    } IBMDSwitcherDiscovery_v9_0_2Vtbl;
+
+    interface IBMDSwitcherDiscovery_v9_0_2
+    {
+        CONST_VTBL struct IBMDSwitcherDiscovery_v9_0_2Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherDiscovery_v9_0_2_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherDiscovery_v9_0_2_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherDiscovery_v9_0_2_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherDiscovery_v9_0_2_ConnectTo(This,deviceAddress,switcherDevice,failReason)	\
+    ( (This)->lpVtbl -> ConnectTo(This,deviceAddress,switcherDevice,failReason) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherDiscovery_v9_0_2_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherHyperDeck_v9_0_2_INTERFACE_DEFINED__
+#define __IBMDSwitcherHyperDeck_v9_0_2_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherHyperDeck_v9_0_2 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherHyperDeck_v9_0_2;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("07C07443-1B40-49B7-9C89-C9130EC471E5")
+    IBMDSwitcherHyperDeck_v9_0_2 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE GetId( 
+            /* [out] */ BMDSwitcherHyperDeckId *hyperDeckId) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetConnectionStatus( 
+            /* [out] */ BMDSwitcherHyperDeckConnectionStatus *status) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE IsRemoteAccessEnabled( 
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetStorageMediaCount( 
+            /* [out] */ unsigned int *count) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetStorageMediaState( 
+            /* [in] */ unsigned int storageMediaId,
+            /* [out] */ BMDSwitcherHyperDeckStorageMediaState *state) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetActiveStorageMedia( 
+            /* [out] */ int *index) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetActiveStorageMedia( 
+            /* [in] */ int index) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetClipCount( 
+            /* [out] */ unsigned int *count) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CreateIterator( 
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetSwitcherInput( 
+            /* [out] */ BMDSwitcherInputId *inputId) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetSwitcherInput( 
+            /* [in] */ BMDSwitcherInputId inputId) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetFrameRate( 
+            /* [out] */ unsigned int *frameRate,
+            /* [out] */ unsigned int *timeScale) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE IsInterlacedVideo( 
+            /* [out] */ BOOL *isInterlaced) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE IsDropFrameTimeCode( 
+            /* [out] */ BOOL *isDropFrame) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetPlayerState( 
+            /* [out] */ BMDSwitcherHyperDeckPlayerState *state) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetCurrentClip( 
+            /* [out] */ BMDSwitcherHyperDeckClipId *clipId) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetCurrentClip( 
+            /* [in] */ BMDSwitcherHyperDeckClipId clipId) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetCurrentClipTime( 
+            /* [out] */ unsigned short *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetCurrentClipTime( 
+            /* [in] */ unsigned short hours,
+            /* [in] */ unsigned char minutes,
+            /* [in] */ unsigned char seconds,
+            /* [in] */ unsigned char frames) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetCurrentTimelineTime( 
+            /* [out] */ unsigned short *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetCurrentTimelineTime( 
+            /* [in] */ unsigned short hours,
+            /* [in] */ unsigned char minutes,
+            /* [in] */ unsigned char seconds,
+            /* [in] */ unsigned char frames) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetEstimatedRecordTimeRemaining( 
+            /* [out] */ unsigned short *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE Play( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE Record( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE Stop( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE Shuttle( 
+            /* [in] */ int speedPercent) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetShuttleSpeed( 
+            /* [out] */ int *speedPercent) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE Jog( 
+            /* [in] */ int frameDelta) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetLoopedPlayback( 
+            /* [out] */ BOOL *loop) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetLoopedPlayback( 
+            /* [in] */ BOOL loop) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetSingleClipPlayback( 
+            /* [out] */ BOOL *single) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetSingleClipPlayback( 
+            /* [in] */ BOOL single) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAutoRollOnTake( 
+            /* [out] */ BOOL *autoRollOnTake) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetAutoRollOnTake( 
+            /* [in] */ BOOL autoRollOnTake) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAutoRollOnTakeFrameDelay( 
+            /* [out] */ unsigned short *frameDelay) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetAutoRollOnTakeFrameDelay( 
+            /* [in] */ unsigned short frameDelay) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetNetworkAddress( 
+            /* [out] */ unsigned int *address) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetNetworkAddress( 
+            /* [in] */ unsigned int address) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetModelName( 
+            /* [out] */ BSTR *model) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherHyperDeckCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherHyperDeckCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherHyperDeck_v9_0_2Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, GetId)
+        HRESULT ( STDMETHODCALLTYPE *GetId )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [out] */ BMDSwitcherHyperDeckId *hyperDeckId);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, GetConnectionStatus)
+        HRESULT ( STDMETHODCALLTYPE *GetConnectionStatus )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [out] */ BMDSwitcherHyperDeckConnectionStatus *status);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, IsRemoteAccessEnabled)
+        HRESULT ( STDMETHODCALLTYPE *IsRemoteAccessEnabled )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, GetStorageMediaCount)
+        HRESULT ( STDMETHODCALLTYPE *GetStorageMediaCount )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [out] */ unsigned int *count);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, GetStorageMediaState)
+        HRESULT ( STDMETHODCALLTYPE *GetStorageMediaState )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [in] */ unsigned int storageMediaId,
+            /* [out] */ BMDSwitcherHyperDeckStorageMediaState *state);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, GetActiveStorageMedia)
+        HRESULT ( STDMETHODCALLTYPE *GetActiveStorageMedia )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [out] */ int *index);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, SetActiveStorageMedia)
+        HRESULT ( STDMETHODCALLTYPE *SetActiveStorageMedia )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [in] */ int index);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, GetClipCount)
+        HRESULT ( STDMETHODCALLTYPE *GetClipCount )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [out] */ unsigned int *count);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, CreateIterator)
+        HRESULT ( STDMETHODCALLTYPE *CreateIterator )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, GetSwitcherInput)
+        HRESULT ( STDMETHODCALLTYPE *GetSwitcherInput )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [out] */ BMDSwitcherInputId *inputId);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, SetSwitcherInput)
+        HRESULT ( STDMETHODCALLTYPE *SetSwitcherInput )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [in] */ BMDSwitcherInputId inputId);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, GetFrameRate)
+        HRESULT ( STDMETHODCALLTYPE *GetFrameRate )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [out] */ unsigned int *frameRate,
+            /* [out] */ unsigned int *timeScale);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, IsInterlacedVideo)
+        HRESULT ( STDMETHODCALLTYPE *IsInterlacedVideo )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [out] */ BOOL *isInterlaced);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, IsDropFrameTimeCode)
+        HRESULT ( STDMETHODCALLTYPE *IsDropFrameTimeCode )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [out] */ BOOL *isDropFrame);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, GetPlayerState)
+        HRESULT ( STDMETHODCALLTYPE *GetPlayerState )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [out] */ BMDSwitcherHyperDeckPlayerState *state);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, GetCurrentClip)
+        HRESULT ( STDMETHODCALLTYPE *GetCurrentClip )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [out] */ BMDSwitcherHyperDeckClipId *clipId);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, SetCurrentClip)
+        HRESULT ( STDMETHODCALLTYPE *SetCurrentClip )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [in] */ BMDSwitcherHyperDeckClipId clipId);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, GetCurrentClipTime)
+        HRESULT ( STDMETHODCALLTYPE *GetCurrentClipTime )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [out] */ unsigned short *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, SetCurrentClipTime)
+        HRESULT ( STDMETHODCALLTYPE *SetCurrentClipTime )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [in] */ unsigned short hours,
+            /* [in] */ unsigned char minutes,
+            /* [in] */ unsigned char seconds,
+            /* [in] */ unsigned char frames);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, GetCurrentTimelineTime)
+        HRESULT ( STDMETHODCALLTYPE *GetCurrentTimelineTime )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [out] */ unsigned short *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, SetCurrentTimelineTime)
+        HRESULT ( STDMETHODCALLTYPE *SetCurrentTimelineTime )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [in] */ unsigned short hours,
+            /* [in] */ unsigned char minutes,
+            /* [in] */ unsigned char seconds,
+            /* [in] */ unsigned char frames);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, GetEstimatedRecordTimeRemaining)
+        HRESULT ( STDMETHODCALLTYPE *GetEstimatedRecordTimeRemaining )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [out] */ unsigned short *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, Play)
+        HRESULT ( STDMETHODCALLTYPE *Play )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, Record)
+        HRESULT ( STDMETHODCALLTYPE *Record )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, Stop)
+        HRESULT ( STDMETHODCALLTYPE *Stop )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, Shuttle)
+        HRESULT ( STDMETHODCALLTYPE *Shuttle )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [in] */ int speedPercent);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, GetShuttleSpeed)
+        HRESULT ( STDMETHODCALLTYPE *GetShuttleSpeed )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [out] */ int *speedPercent);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, Jog)
+        HRESULT ( STDMETHODCALLTYPE *Jog )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [in] */ int frameDelta);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, GetLoopedPlayback)
+        HRESULT ( STDMETHODCALLTYPE *GetLoopedPlayback )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [out] */ BOOL *loop);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, SetLoopedPlayback)
+        HRESULT ( STDMETHODCALLTYPE *SetLoopedPlayback )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [in] */ BOOL loop);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, GetSingleClipPlayback)
+        HRESULT ( STDMETHODCALLTYPE *GetSingleClipPlayback )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [out] */ BOOL *single);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, SetSingleClipPlayback)
+        HRESULT ( STDMETHODCALLTYPE *SetSingleClipPlayback )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [in] */ BOOL single);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, GetAutoRollOnTake)
+        HRESULT ( STDMETHODCALLTYPE *GetAutoRollOnTake )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [out] */ BOOL *autoRollOnTake);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, SetAutoRollOnTake)
+        HRESULT ( STDMETHODCALLTYPE *SetAutoRollOnTake )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [in] */ BOOL autoRollOnTake);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, GetAutoRollOnTakeFrameDelay)
+        HRESULT ( STDMETHODCALLTYPE *GetAutoRollOnTakeFrameDelay )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [out] */ unsigned short *frameDelay);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, SetAutoRollOnTakeFrameDelay)
+        HRESULT ( STDMETHODCALLTYPE *SetAutoRollOnTakeFrameDelay )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [in] */ unsigned short frameDelay);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, GetNetworkAddress)
+        HRESULT ( STDMETHODCALLTYPE *GetNetworkAddress )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [out] */ unsigned int *address);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, SetNetworkAddress)
+        HRESULT ( STDMETHODCALLTYPE *SetNetworkAddress )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [in] */ unsigned int address);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, GetModelName)
+        HRESULT ( STDMETHODCALLTYPE *GetModelName )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [out] */ BSTR *model);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [in] */ IBMDSwitcherHyperDeckCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeck_v9_0_2, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcherHyperDeck_v9_0_2 * This,
+            /* [in] */ IBMDSwitcherHyperDeckCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcherHyperDeck_v9_0_2Vtbl;
+
+    interface IBMDSwitcherHyperDeck_v9_0_2
+    {
+        CONST_VTBL struct IBMDSwitcherHyperDeck_v9_0_2Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherHyperDeck_v9_0_2_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherHyperDeck_v9_0_2_GetId(This,hyperDeckId)	\
+    ( (This)->lpVtbl -> GetId(This,hyperDeckId) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_GetConnectionStatus(This,status)	\
+    ( (This)->lpVtbl -> GetConnectionStatus(This,status) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_IsRemoteAccessEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> IsRemoteAccessEnabled(This,enabled) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_GetStorageMediaCount(This,count)	\
+    ( (This)->lpVtbl -> GetStorageMediaCount(This,count) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_GetStorageMediaState(This,storageMediaId,state)	\
+    ( (This)->lpVtbl -> GetStorageMediaState(This,storageMediaId,state) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_GetActiveStorageMedia(This,index)	\
+    ( (This)->lpVtbl -> GetActiveStorageMedia(This,index) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_SetActiveStorageMedia(This,index)	\
+    ( (This)->lpVtbl -> SetActiveStorageMedia(This,index) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_GetClipCount(This,count)	\
+    ( (This)->lpVtbl -> GetClipCount(This,count) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_CreateIterator(This,iid,ppv)	\
+    ( (This)->lpVtbl -> CreateIterator(This,iid,ppv) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_GetSwitcherInput(This,inputId)	\
+    ( (This)->lpVtbl -> GetSwitcherInput(This,inputId) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_SetSwitcherInput(This,inputId)	\
+    ( (This)->lpVtbl -> SetSwitcherInput(This,inputId) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_GetFrameRate(This,frameRate,timeScale)	\
+    ( (This)->lpVtbl -> GetFrameRate(This,frameRate,timeScale) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_IsInterlacedVideo(This,isInterlaced)	\
+    ( (This)->lpVtbl -> IsInterlacedVideo(This,isInterlaced) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_IsDropFrameTimeCode(This,isDropFrame)	\
+    ( (This)->lpVtbl -> IsDropFrameTimeCode(This,isDropFrame) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_GetPlayerState(This,state)	\
+    ( (This)->lpVtbl -> GetPlayerState(This,state) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_GetCurrentClip(This,clipId)	\
+    ( (This)->lpVtbl -> GetCurrentClip(This,clipId) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_SetCurrentClip(This,clipId)	\
+    ( (This)->lpVtbl -> SetCurrentClip(This,clipId) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_GetCurrentClipTime(This,hours,minutes,seconds,frames)	\
+    ( (This)->lpVtbl -> GetCurrentClipTime(This,hours,minutes,seconds,frames) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_SetCurrentClipTime(This,hours,minutes,seconds,frames)	\
+    ( (This)->lpVtbl -> SetCurrentClipTime(This,hours,minutes,seconds,frames) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_GetCurrentTimelineTime(This,hours,minutes,seconds,frames)	\
+    ( (This)->lpVtbl -> GetCurrentTimelineTime(This,hours,minutes,seconds,frames) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_SetCurrentTimelineTime(This,hours,minutes,seconds,frames)	\
+    ( (This)->lpVtbl -> SetCurrentTimelineTime(This,hours,minutes,seconds,frames) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_GetEstimatedRecordTimeRemaining(This,hours,minutes,seconds,frames)	\
+    ( (This)->lpVtbl -> GetEstimatedRecordTimeRemaining(This,hours,minutes,seconds,frames) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_Play(This)	\
+    ( (This)->lpVtbl -> Play(This) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_Record(This)	\
+    ( (This)->lpVtbl -> Record(This) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_Stop(This)	\
+    ( (This)->lpVtbl -> Stop(This) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_Shuttle(This,speedPercent)	\
+    ( (This)->lpVtbl -> Shuttle(This,speedPercent) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_GetShuttleSpeed(This,speedPercent)	\
+    ( (This)->lpVtbl -> GetShuttleSpeed(This,speedPercent) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_Jog(This,frameDelta)	\
+    ( (This)->lpVtbl -> Jog(This,frameDelta) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_GetLoopedPlayback(This,loop)	\
+    ( (This)->lpVtbl -> GetLoopedPlayback(This,loop) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_SetLoopedPlayback(This,loop)	\
+    ( (This)->lpVtbl -> SetLoopedPlayback(This,loop) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_GetSingleClipPlayback(This,single)	\
+    ( (This)->lpVtbl -> GetSingleClipPlayback(This,single) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_SetSingleClipPlayback(This,single)	\
+    ( (This)->lpVtbl -> SetSingleClipPlayback(This,single) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_GetAutoRollOnTake(This,autoRollOnTake)	\
+    ( (This)->lpVtbl -> GetAutoRollOnTake(This,autoRollOnTake) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_SetAutoRollOnTake(This,autoRollOnTake)	\
+    ( (This)->lpVtbl -> SetAutoRollOnTake(This,autoRollOnTake) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_GetAutoRollOnTakeFrameDelay(This,frameDelay)	\
+    ( (This)->lpVtbl -> GetAutoRollOnTakeFrameDelay(This,frameDelay) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_SetAutoRollOnTakeFrameDelay(This,frameDelay)	\
+    ( (This)->lpVtbl -> SetAutoRollOnTakeFrameDelay(This,frameDelay) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_GetNetworkAddress(This,address)	\
+    ( (This)->lpVtbl -> GetNetworkAddress(This,address) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_SetNetworkAddress(This,address)	\
+    ( (This)->lpVtbl -> SetNetworkAddress(This,address) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_GetModelName(This,model)	\
+    ( (This)->lpVtbl -> GetModelName(This,model) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcherHyperDeck_v9_0_2_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherHyperDeck_v9_0_2_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherHyperDeckIterator_v9_0_2_INTERFACE_DEFINED__
+#define __IBMDSwitcherHyperDeckIterator_v9_0_2_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherHyperDeckIterator_v9_0_2 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherHyperDeckIterator_v9_0_2;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("17436484-F944-4680-8ABE-92B5F3E9BCAD")
+    IBMDSwitcherHyperDeckIterator_v9_0_2 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE Next( 
+            /* [out] */ IBMDSwitcherHyperDeck_v9_0_2 **hyperDeck) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetById( 
+            /* [in] */ BMDSwitcherHyperDeckId hyperDeckId,
+            /* [out] */ IBMDSwitcherHyperDeck_v9_0_2 **hyperDeck) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherHyperDeckIterator_v9_0_2Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherHyperDeckIterator_v9_0_2 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherHyperDeckIterator_v9_0_2 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherHyperDeckIterator_v9_0_2 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeckIterator_v9_0_2, Next)
+        HRESULT ( STDMETHODCALLTYPE *Next )( 
+            IBMDSwitcherHyperDeckIterator_v9_0_2 * This,
+            /* [out] */ IBMDSwitcherHyperDeck_v9_0_2 **hyperDeck);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherHyperDeckIterator_v9_0_2, GetById)
+        HRESULT ( STDMETHODCALLTYPE *GetById )( 
+            IBMDSwitcherHyperDeckIterator_v9_0_2 * This,
+            /* [in] */ BMDSwitcherHyperDeckId hyperDeckId,
+            /* [out] */ IBMDSwitcherHyperDeck_v9_0_2 **hyperDeck);
+        
+        END_INTERFACE
+    } IBMDSwitcherHyperDeckIterator_v9_0_2Vtbl;
+
+    interface IBMDSwitcherHyperDeckIterator_v9_0_2
+    {
+        CONST_VTBL struct IBMDSwitcherHyperDeckIterator_v9_0_2Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherHyperDeckIterator_v9_0_2_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherHyperDeckIterator_v9_0_2_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherHyperDeckIterator_v9_0_2_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherHyperDeckIterator_v9_0_2_Next(This,hyperDeck)	\
+    ( (This)->lpVtbl -> Next(This,hyperDeck) ) 
+
+#define IBMDSwitcherHyperDeckIterator_v9_0_2_GetById(This,hyperDeckId,hyperDeck)	\
+    ( (This)->lpVtbl -> GetById(This,hyperDeckId,hyperDeck) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherHyperDeckIterator_v9_0_2_INTERFACE_DEFINED__ */
+
+
+EXTERN_C const CLSID CLSID_CBMDSwitcherDiscovery_v9_0_2;
+
+#ifdef __cplusplus
+
+class DECLSPEC_UUID("4DB07DF8-72BE-4C0D-BBE6-03B9DFF59B3C")
+CBMDSwitcherDiscovery_v9_0_2;
+#endif
+
+#ifndef __IBMDSwitcherMultiView_v9_2_2_INTERFACE_DEFINED__
+#define __IBMDSwitcherMultiView_v9_2_2_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherMultiView_v9_2_2 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherMultiView_v9_2_2;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("38EC859F-5EC6-4EDE-BDF5-1AAC9E63B1EB")
+    IBMDSwitcherMultiView_v9_2_2 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE CanChangeLayout( 
+            /* [out] */ BOOL *canChangeLayout) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetLayout( 
+            /* [out] */ BMDSwitcherMultiViewLayout *layout) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetLayout( 
+            /* [in] */ BMDSwitcherMultiViewLayout layout) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SupportsQuadrantLayout( 
+            /* [out] */ BOOL *supportsQuadrantLayout) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetWindowInput( 
+            /* [in] */ unsigned int window,
+            /* [out] */ BMDSwitcherInputId *input) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetWindowInput( 
+            /* [in] */ unsigned int window,
+            /* [in] */ BMDSwitcherInputId input) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetWindowCount( 
+            /* [out] */ unsigned int *windowCount) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetInputAvailabilityMask( 
+            /* [out] */ BMDSwitcherInputAvailability *availabilityMask) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CanRouteInputs( 
+            /* [out] */ BOOL *canRoute) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SupportsVuMeters( 
+            /* [out] */ BOOL *supportsVuMeters) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CurrentInputSupportsVuMeter( 
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *supportsVuMeter) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetVuMeterEnabled( 
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetVuMeterEnabled( 
+            /* [in] */ unsigned int window,
+            /* [in] */ BOOL enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CanAdjustVuMeterOpacity( 
+            /* [out] */ BOOL *canAdjustVuMeterOpacity) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetVuMeterOpacity( 
+            /* [out] */ double *opacity) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetVuMeterOpacity( 
+            /* [in] */ double opacity) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CanToggleSafeAreaEnabled( 
+            /* [out] */ BOOL *canToggleSafeAreaEnabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CurrentInputSupportsSafeArea( 
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *supportsSafeArea) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetSafeAreaEnabled( 
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetSafeAreaEnabled( 
+            /* [in] */ unsigned int window,
+            /* [in] */ BOOL enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SupportsProgramPreviewSwap( 
+            /* [out] */ BOOL *supportsProgramPreviewSwap) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetProgramPreviewSwapped( 
+            /* [out] */ BOOL *swapped) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetProgramPreviewSwapped( 
+            /* [in] */ BOOL swapped) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherMultiViewCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherMultiViewCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherMultiView_v9_2_2Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherMultiView_v9_2_2 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherMultiView_v9_2_2 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherMultiView_v9_2_2 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_2_2, CanChangeLayout)
+        HRESULT ( STDMETHODCALLTYPE *CanChangeLayout )( 
+            IBMDSwitcherMultiView_v9_2_2 * This,
+            /* [out] */ BOOL *canChangeLayout);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_2_2, GetLayout)
+        HRESULT ( STDMETHODCALLTYPE *GetLayout )( 
+            IBMDSwitcherMultiView_v9_2_2 * This,
+            /* [out] */ BMDSwitcherMultiViewLayout *layout);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_2_2, SetLayout)
+        HRESULT ( STDMETHODCALLTYPE *SetLayout )( 
+            IBMDSwitcherMultiView_v9_2_2 * This,
+            /* [in] */ BMDSwitcherMultiViewLayout layout);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_2_2, SupportsQuadrantLayout)
+        HRESULT ( STDMETHODCALLTYPE *SupportsQuadrantLayout )( 
+            IBMDSwitcherMultiView_v9_2_2 * This,
+            /* [out] */ BOOL *supportsQuadrantLayout);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_2_2, GetWindowInput)
+        HRESULT ( STDMETHODCALLTYPE *GetWindowInput )( 
+            IBMDSwitcherMultiView_v9_2_2 * This,
+            /* [in] */ unsigned int window,
+            /* [out] */ BMDSwitcherInputId *input);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_2_2, SetWindowInput)
+        HRESULT ( STDMETHODCALLTYPE *SetWindowInput )( 
+            IBMDSwitcherMultiView_v9_2_2 * This,
+            /* [in] */ unsigned int window,
+            /* [in] */ BMDSwitcherInputId input);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_2_2, GetWindowCount)
+        HRESULT ( STDMETHODCALLTYPE *GetWindowCount )( 
+            IBMDSwitcherMultiView_v9_2_2 * This,
+            /* [out] */ unsigned int *windowCount);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_2_2, GetInputAvailabilityMask)
+        HRESULT ( STDMETHODCALLTYPE *GetInputAvailabilityMask )( 
+            IBMDSwitcherMultiView_v9_2_2 * This,
+            /* [out] */ BMDSwitcherInputAvailability *availabilityMask);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_2_2, CanRouteInputs)
+        HRESULT ( STDMETHODCALLTYPE *CanRouteInputs )( 
+            IBMDSwitcherMultiView_v9_2_2 * This,
+            /* [out] */ BOOL *canRoute);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_2_2, SupportsVuMeters)
+        HRESULT ( STDMETHODCALLTYPE *SupportsVuMeters )( 
+            IBMDSwitcherMultiView_v9_2_2 * This,
+            /* [out] */ BOOL *supportsVuMeters);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_2_2, CurrentInputSupportsVuMeter)
+        HRESULT ( STDMETHODCALLTYPE *CurrentInputSupportsVuMeter )( 
+            IBMDSwitcherMultiView_v9_2_2 * This,
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *supportsVuMeter);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_2_2, GetVuMeterEnabled)
+        HRESULT ( STDMETHODCALLTYPE *GetVuMeterEnabled )( 
+            IBMDSwitcherMultiView_v9_2_2 * This,
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_2_2, SetVuMeterEnabled)
+        HRESULT ( STDMETHODCALLTYPE *SetVuMeterEnabled )( 
+            IBMDSwitcherMultiView_v9_2_2 * This,
+            /* [in] */ unsigned int window,
+            /* [in] */ BOOL enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_2_2, CanAdjustVuMeterOpacity)
+        HRESULT ( STDMETHODCALLTYPE *CanAdjustVuMeterOpacity )( 
+            IBMDSwitcherMultiView_v9_2_2 * This,
+            /* [out] */ BOOL *canAdjustVuMeterOpacity);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_2_2, GetVuMeterOpacity)
+        HRESULT ( STDMETHODCALLTYPE *GetVuMeterOpacity )( 
+            IBMDSwitcherMultiView_v9_2_2 * This,
+            /* [out] */ double *opacity);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_2_2, SetVuMeterOpacity)
+        HRESULT ( STDMETHODCALLTYPE *SetVuMeterOpacity )( 
+            IBMDSwitcherMultiView_v9_2_2 * This,
+            /* [in] */ double opacity);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_2_2, CanToggleSafeAreaEnabled)
+        HRESULT ( STDMETHODCALLTYPE *CanToggleSafeAreaEnabled )( 
+            IBMDSwitcherMultiView_v9_2_2 * This,
+            /* [out] */ BOOL *canToggleSafeAreaEnabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_2_2, CurrentInputSupportsSafeArea)
+        HRESULT ( STDMETHODCALLTYPE *CurrentInputSupportsSafeArea )( 
+            IBMDSwitcherMultiView_v9_2_2 * This,
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *supportsSafeArea);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_2_2, GetSafeAreaEnabled)
+        HRESULT ( STDMETHODCALLTYPE *GetSafeAreaEnabled )( 
+            IBMDSwitcherMultiView_v9_2_2 * This,
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_2_2, SetSafeAreaEnabled)
+        HRESULT ( STDMETHODCALLTYPE *SetSafeAreaEnabled )( 
+            IBMDSwitcherMultiView_v9_2_2 * This,
+            /* [in] */ unsigned int window,
+            /* [in] */ BOOL enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_2_2, SupportsProgramPreviewSwap)
+        HRESULT ( STDMETHODCALLTYPE *SupportsProgramPreviewSwap )( 
+            IBMDSwitcherMultiView_v9_2_2 * This,
+            /* [out] */ BOOL *supportsProgramPreviewSwap);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_2_2, GetProgramPreviewSwapped)
+        HRESULT ( STDMETHODCALLTYPE *GetProgramPreviewSwapped )( 
+            IBMDSwitcherMultiView_v9_2_2 * This,
+            /* [out] */ BOOL *swapped);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_2_2, SetProgramPreviewSwapped)
+        HRESULT ( STDMETHODCALLTYPE *SetProgramPreviewSwapped )( 
+            IBMDSwitcherMultiView_v9_2_2 * This,
+            /* [in] */ BOOL swapped);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_2_2, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcherMultiView_v9_2_2 * This,
+            /* [in] */ IBMDSwitcherMultiViewCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_2_2, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcherMultiView_v9_2_2 * This,
+            /* [in] */ IBMDSwitcherMultiViewCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcherMultiView_v9_2_2Vtbl;
+
+    interface IBMDSwitcherMultiView_v9_2_2
+    {
+        CONST_VTBL struct IBMDSwitcherMultiView_v9_2_2Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherMultiView_v9_2_2_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherMultiView_v9_2_2_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherMultiView_v9_2_2_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherMultiView_v9_2_2_CanChangeLayout(This,canChangeLayout)	\
+    ( (This)->lpVtbl -> CanChangeLayout(This,canChangeLayout) ) 
+
+#define IBMDSwitcherMultiView_v9_2_2_GetLayout(This,layout)	\
+    ( (This)->lpVtbl -> GetLayout(This,layout) ) 
+
+#define IBMDSwitcherMultiView_v9_2_2_SetLayout(This,layout)	\
+    ( (This)->lpVtbl -> SetLayout(This,layout) ) 
+
+#define IBMDSwitcherMultiView_v9_2_2_SupportsQuadrantLayout(This,supportsQuadrantLayout)	\
+    ( (This)->lpVtbl -> SupportsQuadrantLayout(This,supportsQuadrantLayout) ) 
+
+#define IBMDSwitcherMultiView_v9_2_2_GetWindowInput(This,window,input)	\
+    ( (This)->lpVtbl -> GetWindowInput(This,window,input) ) 
+
+#define IBMDSwitcherMultiView_v9_2_2_SetWindowInput(This,window,input)	\
+    ( (This)->lpVtbl -> SetWindowInput(This,window,input) ) 
+
+#define IBMDSwitcherMultiView_v9_2_2_GetWindowCount(This,windowCount)	\
+    ( (This)->lpVtbl -> GetWindowCount(This,windowCount) ) 
+
+#define IBMDSwitcherMultiView_v9_2_2_GetInputAvailabilityMask(This,availabilityMask)	\
+    ( (This)->lpVtbl -> GetInputAvailabilityMask(This,availabilityMask) ) 
+
+#define IBMDSwitcherMultiView_v9_2_2_CanRouteInputs(This,canRoute)	\
+    ( (This)->lpVtbl -> CanRouteInputs(This,canRoute) ) 
+
+#define IBMDSwitcherMultiView_v9_2_2_SupportsVuMeters(This,supportsVuMeters)	\
+    ( (This)->lpVtbl -> SupportsVuMeters(This,supportsVuMeters) ) 
+
+#define IBMDSwitcherMultiView_v9_2_2_CurrentInputSupportsVuMeter(This,window,supportsVuMeter)	\
+    ( (This)->lpVtbl -> CurrentInputSupportsVuMeter(This,window,supportsVuMeter) ) 
+
+#define IBMDSwitcherMultiView_v9_2_2_GetVuMeterEnabled(This,window,enabled)	\
+    ( (This)->lpVtbl -> GetVuMeterEnabled(This,window,enabled) ) 
+
+#define IBMDSwitcherMultiView_v9_2_2_SetVuMeterEnabled(This,window,enabled)	\
+    ( (This)->lpVtbl -> SetVuMeterEnabled(This,window,enabled) ) 
+
+#define IBMDSwitcherMultiView_v9_2_2_CanAdjustVuMeterOpacity(This,canAdjustVuMeterOpacity)	\
+    ( (This)->lpVtbl -> CanAdjustVuMeterOpacity(This,canAdjustVuMeterOpacity) ) 
+
+#define IBMDSwitcherMultiView_v9_2_2_GetVuMeterOpacity(This,opacity)	\
+    ( (This)->lpVtbl -> GetVuMeterOpacity(This,opacity) ) 
+
+#define IBMDSwitcherMultiView_v9_2_2_SetVuMeterOpacity(This,opacity)	\
+    ( (This)->lpVtbl -> SetVuMeterOpacity(This,opacity) ) 
+
+#define IBMDSwitcherMultiView_v9_2_2_CanToggleSafeAreaEnabled(This,canToggleSafeAreaEnabled)	\
+    ( (This)->lpVtbl -> CanToggleSafeAreaEnabled(This,canToggleSafeAreaEnabled) ) 
+
+#define IBMDSwitcherMultiView_v9_2_2_CurrentInputSupportsSafeArea(This,window,supportsSafeArea)	\
+    ( (This)->lpVtbl -> CurrentInputSupportsSafeArea(This,window,supportsSafeArea) ) 
+
+#define IBMDSwitcherMultiView_v9_2_2_GetSafeAreaEnabled(This,window,enabled)	\
+    ( (This)->lpVtbl -> GetSafeAreaEnabled(This,window,enabled) ) 
+
+#define IBMDSwitcherMultiView_v9_2_2_SetSafeAreaEnabled(This,window,enabled)	\
+    ( (This)->lpVtbl -> SetSafeAreaEnabled(This,window,enabled) ) 
+
+#define IBMDSwitcherMultiView_v9_2_2_SupportsProgramPreviewSwap(This,supportsProgramPreviewSwap)	\
+    ( (This)->lpVtbl -> SupportsProgramPreviewSwap(This,supportsProgramPreviewSwap) ) 
+
+#define IBMDSwitcherMultiView_v9_2_2_GetProgramPreviewSwapped(This,swapped)	\
+    ( (This)->lpVtbl -> GetProgramPreviewSwapped(This,swapped) ) 
+
+#define IBMDSwitcherMultiView_v9_2_2_SetProgramPreviewSwapped(This,swapped)	\
+    ( (This)->lpVtbl -> SetProgramPreviewSwapped(This,swapped) ) 
+
+#define IBMDSwitcherMultiView_v9_2_2_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcherMultiView_v9_2_2_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherMultiView_v9_2_2_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherMultiViewIterator_v9_2_2_INTERFACE_DEFINED__
+#define __IBMDSwitcherMultiViewIterator_v9_2_2_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherMultiViewIterator_v9_2_2 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherMultiViewIterator_v9_2_2;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("B731477F-A85D-4003-9A89-9606309F3D34")
+    IBMDSwitcherMultiViewIterator_v9_2_2 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE Next( 
+            /* [out] */ IBMDSwitcherMultiView_v9_2_2 **multiView) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherMultiViewIterator_v9_2_2Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherMultiViewIterator_v9_2_2 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherMultiViewIterator_v9_2_2 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherMultiViewIterator_v9_2_2 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiViewIterator_v9_2_2, Next)
+        HRESULT ( STDMETHODCALLTYPE *Next )( 
+            IBMDSwitcherMultiViewIterator_v9_2_2 * This,
+            /* [out] */ IBMDSwitcherMultiView_v9_2_2 **multiView);
+        
+        END_INTERFACE
+    } IBMDSwitcherMultiViewIterator_v9_2_2Vtbl;
+
+    interface IBMDSwitcherMultiViewIterator_v9_2_2
+    {
+        CONST_VTBL struct IBMDSwitcherMultiViewIterator_v9_2_2Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherMultiViewIterator_v9_2_2_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherMultiViewIterator_v9_2_2_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherMultiViewIterator_v9_2_2_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherMultiViewIterator_v9_2_2_Next(This,multiView)	\
+    ( (This)->lpVtbl -> Next(This,multiView) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherMultiViewIterator_v9_2_2_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherStreamRTMP_v9_2_2_INTERFACE_DEFINED__
+#define __IBMDSwitcherStreamRTMP_v9_2_2_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherStreamRTMP_v9_2_2 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherStreamRTMP_v9_2_2;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("55105AD1-96FA-4738-821F-7348D9ADBA4A")
+    IBMDSwitcherStreamRTMP_v9_2_2 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE StartStreaming( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE StopStreaming( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE IsStreaming( 
+            /* [out] */ BOOL *streaming) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE IsStreamingAvailable( 
+            /* [out] */ BOOL *available) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetStatus( 
+            /* [out] */ BMDSwitcherStreamRTMPState *state,
+            /* [out] */ BMDSwitcherStreamRTMPError *error) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetServiceName( 
+            /* [in] */ BSTR serviceName) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetServiceName( 
+            /* [out] */ BSTR *serviceName) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetUrl( 
+            /* [in] */ BSTR url) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetUrl( 
+            /* [out] */ BSTR *url) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetKey( 
+            /* [in] */ BSTR url) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetKey( 
+            /* [out] */ BSTR *key) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetVideoBitrates( 
+            /* [in] */ unsigned int lowBitrate,
+            /* [in] */ unsigned int highBitrate) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetVideoBitrates( 
+            /* [out] */ unsigned int *lowBitRate,
+            /* [out] */ unsigned int *highBitRate) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetAudioBitrates( 
+            /* [in] */ unsigned int lowBitrate,
+            /* [in] */ unsigned int highBitrate) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAudioBitrates( 
+            /* [out] */ unsigned int *lowBitRate,
+            /* [out] */ unsigned int *highBitRate) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RequestDuration( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetDuration( 
+            /* [out] */ unsigned long long *duration) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTimecode( 
+            /* [out] */ unsigned char *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames,
+            /* [out] */ BOOL *dropFrame) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetEncodingBitrate( 
+            /* [out] */ unsigned int *encodingBitrate) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetCacheUsed( 
+            /* [out] */ double *cacheUsed) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetAuthentication( 
+            /* [in] */ BSTR username,
+            /* [in] */ BSTR password) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAuthentication( 
+            /* [out] */ BSTR *username,
+            /* [out] */ BSTR *password) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetLowLatency( 
+            /* [in] */ BOOL lowLatency) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetLowLatency( 
+            /* [out] */ BOOL *lowLatency) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherStreamRTMPCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherStreamRTMPCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherStreamRTMP_v9_2_2Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_2_2, StartStreaming)
+        HRESULT ( STDMETHODCALLTYPE *StartStreaming )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_2_2, StopStreaming)
+        HRESULT ( STDMETHODCALLTYPE *StopStreaming )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_2_2, IsStreaming)
+        HRESULT ( STDMETHODCALLTYPE *IsStreaming )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This,
+            /* [out] */ BOOL *streaming);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_2_2, IsStreamingAvailable)
+        HRESULT ( STDMETHODCALLTYPE *IsStreamingAvailable )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This,
+            /* [out] */ BOOL *available);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_2_2, GetStatus)
+        HRESULT ( STDMETHODCALLTYPE *GetStatus )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This,
+            /* [out] */ BMDSwitcherStreamRTMPState *state,
+            /* [out] */ BMDSwitcherStreamRTMPError *error);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_2_2, SetServiceName)
+        HRESULT ( STDMETHODCALLTYPE *SetServiceName )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This,
+            /* [in] */ BSTR serviceName);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_2_2, GetServiceName)
+        HRESULT ( STDMETHODCALLTYPE *GetServiceName )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This,
+            /* [out] */ BSTR *serviceName);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_2_2, SetUrl)
+        HRESULT ( STDMETHODCALLTYPE *SetUrl )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This,
+            /* [in] */ BSTR url);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_2_2, GetUrl)
+        HRESULT ( STDMETHODCALLTYPE *GetUrl )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This,
+            /* [out] */ BSTR *url);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_2_2, SetKey)
+        HRESULT ( STDMETHODCALLTYPE *SetKey )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This,
+            /* [in] */ BSTR url);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_2_2, GetKey)
+        HRESULT ( STDMETHODCALLTYPE *GetKey )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This,
+            /* [out] */ BSTR *key);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_2_2, SetVideoBitrates)
+        HRESULT ( STDMETHODCALLTYPE *SetVideoBitrates )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This,
+            /* [in] */ unsigned int lowBitrate,
+            /* [in] */ unsigned int highBitrate);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_2_2, GetVideoBitrates)
+        HRESULT ( STDMETHODCALLTYPE *GetVideoBitrates )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This,
+            /* [out] */ unsigned int *lowBitRate,
+            /* [out] */ unsigned int *highBitRate);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_2_2, SetAudioBitrates)
+        HRESULT ( STDMETHODCALLTYPE *SetAudioBitrates )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This,
+            /* [in] */ unsigned int lowBitrate,
+            /* [in] */ unsigned int highBitrate);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_2_2, GetAudioBitrates)
+        HRESULT ( STDMETHODCALLTYPE *GetAudioBitrates )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This,
+            /* [out] */ unsigned int *lowBitRate,
+            /* [out] */ unsigned int *highBitRate);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_2_2, RequestDuration)
+        HRESULT ( STDMETHODCALLTYPE *RequestDuration )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_2_2, GetDuration)
+        HRESULT ( STDMETHODCALLTYPE *GetDuration )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This,
+            /* [out] */ unsigned long long *duration);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_2_2, GetTimecode)
+        HRESULT ( STDMETHODCALLTYPE *GetTimecode )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This,
+            /* [out] */ unsigned char *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames,
+            /* [out] */ BOOL *dropFrame);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_2_2, GetEncodingBitrate)
+        HRESULT ( STDMETHODCALLTYPE *GetEncodingBitrate )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This,
+            /* [out] */ unsigned int *encodingBitrate);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_2_2, GetCacheUsed)
+        HRESULT ( STDMETHODCALLTYPE *GetCacheUsed )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This,
+            /* [out] */ double *cacheUsed);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_2_2, SetAuthentication)
+        HRESULT ( STDMETHODCALLTYPE *SetAuthentication )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This,
+            /* [in] */ BSTR username,
+            /* [in] */ BSTR password);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_2_2, GetAuthentication)
+        HRESULT ( STDMETHODCALLTYPE *GetAuthentication )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This,
+            /* [out] */ BSTR *username,
+            /* [out] */ BSTR *password);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_2_2, SetLowLatency)
+        HRESULT ( STDMETHODCALLTYPE *SetLowLatency )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This,
+            /* [in] */ BOOL lowLatency);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_2_2, GetLowLatency)
+        HRESULT ( STDMETHODCALLTYPE *GetLowLatency )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This,
+            /* [out] */ BOOL *lowLatency);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_2_2, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This,
+            /* [in] */ IBMDSwitcherStreamRTMPCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v9_2_2, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcherStreamRTMP_v9_2_2 * This,
+            /* [in] */ IBMDSwitcherStreamRTMPCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcherStreamRTMP_v9_2_2Vtbl;
+
+    interface IBMDSwitcherStreamRTMP_v9_2_2
+    {
+        CONST_VTBL struct IBMDSwitcherStreamRTMP_v9_2_2Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_StartStreaming(This)	\
+    ( (This)->lpVtbl -> StartStreaming(This) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_StopStreaming(This)	\
+    ( (This)->lpVtbl -> StopStreaming(This) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_IsStreaming(This,streaming)	\
+    ( (This)->lpVtbl -> IsStreaming(This,streaming) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_IsStreamingAvailable(This,available)	\
+    ( (This)->lpVtbl -> IsStreamingAvailable(This,available) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_GetStatus(This,state,error)	\
+    ( (This)->lpVtbl -> GetStatus(This,state,error) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_SetServiceName(This,serviceName)	\
+    ( (This)->lpVtbl -> SetServiceName(This,serviceName) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_GetServiceName(This,serviceName)	\
+    ( (This)->lpVtbl -> GetServiceName(This,serviceName) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_SetUrl(This,url)	\
+    ( (This)->lpVtbl -> SetUrl(This,url) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_GetUrl(This,url)	\
+    ( (This)->lpVtbl -> GetUrl(This,url) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_SetKey(This,url)	\
+    ( (This)->lpVtbl -> SetKey(This,url) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_GetKey(This,key)	\
+    ( (This)->lpVtbl -> GetKey(This,key) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_SetVideoBitrates(This,lowBitrate,highBitrate)	\
+    ( (This)->lpVtbl -> SetVideoBitrates(This,lowBitrate,highBitrate) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_GetVideoBitrates(This,lowBitRate,highBitRate)	\
+    ( (This)->lpVtbl -> GetVideoBitrates(This,lowBitRate,highBitRate) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_SetAudioBitrates(This,lowBitrate,highBitrate)	\
+    ( (This)->lpVtbl -> SetAudioBitrates(This,lowBitrate,highBitrate) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_GetAudioBitrates(This,lowBitRate,highBitRate)	\
+    ( (This)->lpVtbl -> GetAudioBitrates(This,lowBitRate,highBitRate) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_RequestDuration(This)	\
+    ( (This)->lpVtbl -> RequestDuration(This) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_GetDuration(This,duration)	\
+    ( (This)->lpVtbl -> GetDuration(This,duration) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_GetTimecode(This,hours,minutes,seconds,frames,dropFrame)	\
+    ( (This)->lpVtbl -> GetTimecode(This,hours,minutes,seconds,frames,dropFrame) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_GetEncodingBitrate(This,encodingBitrate)	\
+    ( (This)->lpVtbl -> GetEncodingBitrate(This,encodingBitrate) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_GetCacheUsed(This,cacheUsed)	\
+    ( (This)->lpVtbl -> GetCacheUsed(This,cacheUsed) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_SetAuthentication(This,username,password)	\
+    ( (This)->lpVtbl -> SetAuthentication(This,username,password) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_GetAuthentication(This,username,password)	\
+    ( (This)->lpVtbl -> GetAuthentication(This,username,password) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_SetLowLatency(This,lowLatency)	\
+    ( (This)->lpVtbl -> SetLowLatency(This,lowLatency) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_GetLowLatency(This,lowLatency)	\
+    ( (This)->lpVtbl -> GetLowLatency(This,lowLatency) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcherStreamRTMP_v9_2_2_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherStreamRTMP_v9_2_2_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherMultiView_v9_3_2_INTERFACE_DEFINED__
+#define __IBMDSwitcherMultiView_v9_3_2_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherMultiView_v9_3_2 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherMultiView_v9_3_2;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("29D7C6C8-5133-4EBC-9119-5908098BD7B7")
+    IBMDSwitcherMultiView_v9_3_2 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE CanChangeLayout( 
+            /* [out] */ BOOL *canChangeLayout) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetLayout( 
+            /* [out] */ BMDSwitcherMultiViewLayout *layout) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetLayout( 
+            /* [in] */ BMDSwitcherMultiViewLayout layout) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SupportsQuadrantLayout( 
+            /* [out] */ BOOL *supportsQuadrantLayout) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetWindowInput( 
+            /* [in] */ unsigned int window,
+            /* [out] */ BMDSwitcherInputId *input) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetWindowInput( 
+            /* [in] */ unsigned int window,
+            /* [in] */ BMDSwitcherInputId input) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetWindowCount( 
+            /* [out] */ unsigned int *windowCount) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetInputAvailabilityMask( 
+            /* [out] */ BMDSwitcherInputAvailability *availabilityMask) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CanRouteInputs( 
+            /* [out] */ BOOL *canRoute) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SupportsVuMeters( 
+            /* [out] */ BOOL *supportsVuMeters) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CurrentInputSupportsVuMeter( 
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *supportsVuMeter) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetVuMeterEnabled( 
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetVuMeterEnabled( 
+            /* [in] */ unsigned int window,
+            /* [in] */ BOOL enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CanAdjustVuMeterOpacity( 
+            /* [out] */ BOOL *canAdjustVuMeterOpacity) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetVuMeterOpacity( 
+            /* [out] */ double *opacity) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetVuMeterOpacity( 
+            /* [in] */ double opacity) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CanToggleSafeAreaEnabled( 
+            /* [out] */ BOOL *canToggleSafeAreaEnabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CurrentInputSupportsSafeArea( 
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *supportsSafeArea) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetSafeAreaEnabled( 
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetSafeAreaEnabled( 
+            /* [in] */ unsigned int window,
+            /* [in] */ BOOL enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetSupportedSafeAreaTypes( 
+            /* [out] */ unsigned int *supportedSafeAreaTypeFlags) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetSafeAreaType( 
+            /* [in] */ unsigned int window,
+            /* [out] */ BMDSwitcherMultiViewSafeAreaType *type) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetSafeAreaType( 
+            /* [in] */ unsigned int window,
+            /* [in] */ BMDSwitcherMultiViewSafeAreaType type) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SupportsProgramPreviewSwap( 
+            /* [out] */ BOOL *supportsProgramPreviewSwap) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetProgramPreviewSwapped( 
+            /* [out] */ BOOL *swapped) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetProgramPreviewSwapped( 
+            /* [in] */ BOOL swapped) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherMultiViewCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherMultiViewCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherMultiView_v9_3_2Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherMultiView_v9_3_2 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherMultiView_v9_3_2 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, CanChangeLayout)
+        HRESULT ( STDMETHODCALLTYPE *CanChangeLayout )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [out] */ BOOL *canChangeLayout);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, GetLayout)
+        HRESULT ( STDMETHODCALLTYPE *GetLayout )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [out] */ BMDSwitcherMultiViewLayout *layout);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, SetLayout)
+        HRESULT ( STDMETHODCALLTYPE *SetLayout )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [in] */ BMDSwitcherMultiViewLayout layout);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, SupportsQuadrantLayout)
+        HRESULT ( STDMETHODCALLTYPE *SupportsQuadrantLayout )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [out] */ BOOL *supportsQuadrantLayout);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, GetWindowInput)
+        HRESULT ( STDMETHODCALLTYPE *GetWindowInput )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [in] */ unsigned int window,
+            /* [out] */ BMDSwitcherInputId *input);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, SetWindowInput)
+        HRESULT ( STDMETHODCALLTYPE *SetWindowInput )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [in] */ unsigned int window,
+            /* [in] */ BMDSwitcherInputId input);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, GetWindowCount)
+        HRESULT ( STDMETHODCALLTYPE *GetWindowCount )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [out] */ unsigned int *windowCount);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, GetInputAvailabilityMask)
+        HRESULT ( STDMETHODCALLTYPE *GetInputAvailabilityMask )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [out] */ BMDSwitcherInputAvailability *availabilityMask);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, CanRouteInputs)
+        HRESULT ( STDMETHODCALLTYPE *CanRouteInputs )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [out] */ BOOL *canRoute);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, SupportsVuMeters)
+        HRESULT ( STDMETHODCALLTYPE *SupportsVuMeters )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [out] */ BOOL *supportsVuMeters);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, CurrentInputSupportsVuMeter)
+        HRESULT ( STDMETHODCALLTYPE *CurrentInputSupportsVuMeter )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *supportsVuMeter);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, GetVuMeterEnabled)
+        HRESULT ( STDMETHODCALLTYPE *GetVuMeterEnabled )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, SetVuMeterEnabled)
+        HRESULT ( STDMETHODCALLTYPE *SetVuMeterEnabled )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [in] */ unsigned int window,
+            /* [in] */ BOOL enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, CanAdjustVuMeterOpacity)
+        HRESULT ( STDMETHODCALLTYPE *CanAdjustVuMeterOpacity )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [out] */ BOOL *canAdjustVuMeterOpacity);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, GetVuMeterOpacity)
+        HRESULT ( STDMETHODCALLTYPE *GetVuMeterOpacity )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [out] */ double *opacity);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, SetVuMeterOpacity)
+        HRESULT ( STDMETHODCALLTYPE *SetVuMeterOpacity )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [in] */ double opacity);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, CanToggleSafeAreaEnabled)
+        HRESULT ( STDMETHODCALLTYPE *CanToggleSafeAreaEnabled )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [out] */ BOOL *canToggleSafeAreaEnabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, CurrentInputSupportsSafeArea)
+        HRESULT ( STDMETHODCALLTYPE *CurrentInputSupportsSafeArea )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *supportsSafeArea);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, GetSafeAreaEnabled)
+        HRESULT ( STDMETHODCALLTYPE *GetSafeAreaEnabled )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, SetSafeAreaEnabled)
+        HRESULT ( STDMETHODCALLTYPE *SetSafeAreaEnabled )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [in] */ unsigned int window,
+            /* [in] */ BOOL enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, GetSupportedSafeAreaTypes)
+        HRESULT ( STDMETHODCALLTYPE *GetSupportedSafeAreaTypes )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [out] */ unsigned int *supportedSafeAreaTypeFlags);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, GetSafeAreaType)
+        HRESULT ( STDMETHODCALLTYPE *GetSafeAreaType )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [in] */ unsigned int window,
+            /* [out] */ BMDSwitcherMultiViewSafeAreaType *type);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, SetSafeAreaType)
+        HRESULT ( STDMETHODCALLTYPE *SetSafeAreaType )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [in] */ unsigned int window,
+            /* [in] */ BMDSwitcherMultiViewSafeAreaType type);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, SupportsProgramPreviewSwap)
+        HRESULT ( STDMETHODCALLTYPE *SupportsProgramPreviewSwap )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [out] */ BOOL *supportsProgramPreviewSwap);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, GetProgramPreviewSwapped)
+        HRESULT ( STDMETHODCALLTYPE *GetProgramPreviewSwapped )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [out] */ BOOL *swapped);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, SetProgramPreviewSwapped)
+        HRESULT ( STDMETHODCALLTYPE *SetProgramPreviewSwapped )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [in] */ BOOL swapped);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [in] */ IBMDSwitcherMultiViewCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_3_2, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcherMultiView_v9_3_2 * This,
+            /* [in] */ IBMDSwitcherMultiViewCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcherMultiView_v9_3_2Vtbl;
+
+    interface IBMDSwitcherMultiView_v9_3_2
+    {
+        CONST_VTBL struct IBMDSwitcherMultiView_v9_3_2Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherMultiView_v9_3_2_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherMultiView_v9_3_2_CanChangeLayout(This,canChangeLayout)	\
+    ( (This)->lpVtbl -> CanChangeLayout(This,canChangeLayout) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_GetLayout(This,layout)	\
+    ( (This)->lpVtbl -> GetLayout(This,layout) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_SetLayout(This,layout)	\
+    ( (This)->lpVtbl -> SetLayout(This,layout) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_SupportsQuadrantLayout(This,supportsQuadrantLayout)	\
+    ( (This)->lpVtbl -> SupportsQuadrantLayout(This,supportsQuadrantLayout) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_GetWindowInput(This,window,input)	\
+    ( (This)->lpVtbl -> GetWindowInput(This,window,input) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_SetWindowInput(This,window,input)	\
+    ( (This)->lpVtbl -> SetWindowInput(This,window,input) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_GetWindowCount(This,windowCount)	\
+    ( (This)->lpVtbl -> GetWindowCount(This,windowCount) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_GetInputAvailabilityMask(This,availabilityMask)	\
+    ( (This)->lpVtbl -> GetInputAvailabilityMask(This,availabilityMask) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_CanRouteInputs(This,canRoute)	\
+    ( (This)->lpVtbl -> CanRouteInputs(This,canRoute) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_SupportsVuMeters(This,supportsVuMeters)	\
+    ( (This)->lpVtbl -> SupportsVuMeters(This,supportsVuMeters) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_CurrentInputSupportsVuMeter(This,window,supportsVuMeter)	\
+    ( (This)->lpVtbl -> CurrentInputSupportsVuMeter(This,window,supportsVuMeter) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_GetVuMeterEnabled(This,window,enabled)	\
+    ( (This)->lpVtbl -> GetVuMeterEnabled(This,window,enabled) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_SetVuMeterEnabled(This,window,enabled)	\
+    ( (This)->lpVtbl -> SetVuMeterEnabled(This,window,enabled) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_CanAdjustVuMeterOpacity(This,canAdjustVuMeterOpacity)	\
+    ( (This)->lpVtbl -> CanAdjustVuMeterOpacity(This,canAdjustVuMeterOpacity) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_GetVuMeterOpacity(This,opacity)	\
+    ( (This)->lpVtbl -> GetVuMeterOpacity(This,opacity) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_SetVuMeterOpacity(This,opacity)	\
+    ( (This)->lpVtbl -> SetVuMeterOpacity(This,opacity) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_CanToggleSafeAreaEnabled(This,canToggleSafeAreaEnabled)	\
+    ( (This)->lpVtbl -> CanToggleSafeAreaEnabled(This,canToggleSafeAreaEnabled) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_CurrentInputSupportsSafeArea(This,window,supportsSafeArea)	\
+    ( (This)->lpVtbl -> CurrentInputSupportsSafeArea(This,window,supportsSafeArea) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_GetSafeAreaEnabled(This,window,enabled)	\
+    ( (This)->lpVtbl -> GetSafeAreaEnabled(This,window,enabled) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_SetSafeAreaEnabled(This,window,enabled)	\
+    ( (This)->lpVtbl -> SetSafeAreaEnabled(This,window,enabled) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_GetSupportedSafeAreaTypes(This,supportedSafeAreaTypeFlags)	\
+    ( (This)->lpVtbl -> GetSupportedSafeAreaTypes(This,supportedSafeAreaTypeFlags) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_GetSafeAreaType(This,window,type)	\
+    ( (This)->lpVtbl -> GetSafeAreaType(This,window,type) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_SetSafeAreaType(This,window,type)	\
+    ( (This)->lpVtbl -> SetSafeAreaType(This,window,type) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_SupportsProgramPreviewSwap(This,supportsProgramPreviewSwap)	\
+    ( (This)->lpVtbl -> SupportsProgramPreviewSwap(This,supportsProgramPreviewSwap) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_GetProgramPreviewSwapped(This,swapped)	\
+    ( (This)->lpVtbl -> GetProgramPreviewSwapped(This,swapped) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_SetProgramPreviewSwapped(This,swapped)	\
+    ( (This)->lpVtbl -> SetProgramPreviewSwapped(This,swapped) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcherMultiView_v9_3_2_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherMultiView_v9_3_2_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherMultiViewIterator_v9_3_2_INTERFACE_DEFINED__
+#define __IBMDSwitcherMultiViewIterator_v9_3_2_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherMultiViewIterator_v9_3_2 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherMultiViewIterator_v9_3_2;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("F88EDDEF-56C0-4222-A18A-5D11F5400069")
+    IBMDSwitcherMultiViewIterator_v9_3_2 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE Next( 
+            /* [out] */ IBMDSwitcherMultiView_v9_3_2 **multiView) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherMultiViewIterator_v9_3_2Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherMultiViewIterator_v9_3_2 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherMultiViewIterator_v9_3_2 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherMultiViewIterator_v9_3_2 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiViewIterator_v9_3_2, Next)
+        HRESULT ( STDMETHODCALLTYPE *Next )( 
+            IBMDSwitcherMultiViewIterator_v9_3_2 * This,
+            /* [out] */ IBMDSwitcherMultiView_v9_3_2 **multiView);
+        
+        END_INTERFACE
+    } IBMDSwitcherMultiViewIterator_v9_3_2Vtbl;
+
+    interface IBMDSwitcherMultiViewIterator_v9_3_2
+    {
+        CONST_VTBL struct IBMDSwitcherMultiViewIterator_v9_3_2Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherMultiViewIterator_v9_3_2_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherMultiViewIterator_v9_3_2_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherMultiViewIterator_v9_3_2_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherMultiViewIterator_v9_3_2_Next(This,multiView)	\
+    ( (This)->lpVtbl -> Next(This,multiView) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherMultiViewIterator_v9_3_2_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherRemoteSourceConfiguration_v9_3_2_INTERFACE_DEFINED__
+#define __IBMDSwitcherRemoteSourceConfiguration_v9_3_2_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherRemoteSourceConfiguration_v9_3_2 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherRemoteSourceConfiguration_v9_3_2;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("4F61EB94-1D24-4344-8EDB-E2946921F5EE")
+    IBMDSwitcherRemoteSourceConfiguration_v9_3_2 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE AddExternalSource( 
+            /* [in] */ BSTR key,
+            /* [in] */ BSTR name,
+            /* [in] */ BOOL enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveExternalSource( 
+            /* [in] */ unsigned int sourceId) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetDiscoverable( 
+            /* [out] */ BOOL *discoverable) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetDiscoverable( 
+            /* [in] */ BOOL discoverable) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE ForceInternetProbe( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetInternetAddress( 
+            /* [out] */ BSTR *internetAddress) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetInternetAddress( 
+            /* [in] */ BSTR internetAddress) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetInternetPort( 
+            /* [out] */ unsigned short *internetPort) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetInternetPort( 
+            /* [in] */ unsigned short internetPort) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetInternetStatus( 
+            /* [out] */ BMDSwitcherRemoteSourceInternetStatusType *internetStatus) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetPortStatus( 
+            /* [out] */ BMDSwitcherRemoteSourcePortStatusType *portStatus) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CreateIterator( 
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherRemoteSourceConfigurationCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherRemoteSourceConfigurationCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherRemoteSourceConfiguration_v9_3_2Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherRemoteSourceConfiguration_v9_3_2 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherRemoteSourceConfiguration_v9_3_2 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherRemoteSourceConfiguration_v9_3_2 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceConfiguration_v9_3_2, AddExternalSource)
+        HRESULT ( STDMETHODCALLTYPE *AddExternalSource )( 
+            IBMDSwitcherRemoteSourceConfiguration_v9_3_2 * This,
+            /* [in] */ BSTR key,
+            /* [in] */ BSTR name,
+            /* [in] */ BOOL enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceConfiguration_v9_3_2, RemoveExternalSource)
+        HRESULT ( STDMETHODCALLTYPE *RemoveExternalSource )( 
+            IBMDSwitcherRemoteSourceConfiguration_v9_3_2 * This,
+            /* [in] */ unsigned int sourceId);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceConfiguration_v9_3_2, GetDiscoverable)
+        HRESULT ( STDMETHODCALLTYPE *GetDiscoverable )( 
+            IBMDSwitcherRemoteSourceConfiguration_v9_3_2 * This,
+            /* [out] */ BOOL *discoverable);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceConfiguration_v9_3_2, SetDiscoverable)
+        HRESULT ( STDMETHODCALLTYPE *SetDiscoverable )( 
+            IBMDSwitcherRemoteSourceConfiguration_v9_3_2 * This,
+            /* [in] */ BOOL discoverable);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceConfiguration_v9_3_2, ForceInternetProbe)
+        HRESULT ( STDMETHODCALLTYPE *ForceInternetProbe )( 
+            IBMDSwitcherRemoteSourceConfiguration_v9_3_2 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceConfiguration_v9_3_2, GetInternetAddress)
+        HRESULT ( STDMETHODCALLTYPE *GetInternetAddress )( 
+            IBMDSwitcherRemoteSourceConfiguration_v9_3_2 * This,
+            /* [out] */ BSTR *internetAddress);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceConfiguration_v9_3_2, SetInternetAddress)
+        HRESULT ( STDMETHODCALLTYPE *SetInternetAddress )( 
+            IBMDSwitcherRemoteSourceConfiguration_v9_3_2 * This,
+            /* [in] */ BSTR internetAddress);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceConfiguration_v9_3_2, GetInternetPort)
+        HRESULT ( STDMETHODCALLTYPE *GetInternetPort )( 
+            IBMDSwitcherRemoteSourceConfiguration_v9_3_2 * This,
+            /* [out] */ unsigned short *internetPort);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceConfiguration_v9_3_2, SetInternetPort)
+        HRESULT ( STDMETHODCALLTYPE *SetInternetPort )( 
+            IBMDSwitcherRemoteSourceConfiguration_v9_3_2 * This,
+            /* [in] */ unsigned short internetPort);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceConfiguration_v9_3_2, GetInternetStatus)
+        HRESULT ( STDMETHODCALLTYPE *GetInternetStatus )( 
+            IBMDSwitcherRemoteSourceConfiguration_v9_3_2 * This,
+            /* [out] */ BMDSwitcherRemoteSourceInternetStatusType *internetStatus);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceConfiguration_v9_3_2, GetPortStatus)
+        HRESULT ( STDMETHODCALLTYPE *GetPortStatus )( 
+            IBMDSwitcherRemoteSourceConfiguration_v9_3_2 * This,
+            /* [out] */ BMDSwitcherRemoteSourcePortStatusType *portStatus);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceConfiguration_v9_3_2, CreateIterator)
+        HRESULT ( STDMETHODCALLTYPE *CreateIterator )( 
+            IBMDSwitcherRemoteSourceConfiguration_v9_3_2 * This,
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceConfiguration_v9_3_2, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcherRemoteSourceConfiguration_v9_3_2 * This,
+            /* [in] */ IBMDSwitcherRemoteSourceConfigurationCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherRemoteSourceConfiguration_v9_3_2, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcherRemoteSourceConfiguration_v9_3_2 * This,
+            /* [in] */ IBMDSwitcherRemoteSourceConfigurationCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcherRemoteSourceConfiguration_v9_3_2Vtbl;
+
+    interface IBMDSwitcherRemoteSourceConfiguration_v9_3_2
+    {
+        CONST_VTBL struct IBMDSwitcherRemoteSourceConfiguration_v9_3_2Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherRemoteSourceConfiguration_v9_3_2_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherRemoteSourceConfiguration_v9_3_2_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherRemoteSourceConfiguration_v9_3_2_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherRemoteSourceConfiguration_v9_3_2_AddExternalSource(This,key,name,enabled)	\
+    ( (This)->lpVtbl -> AddExternalSource(This,key,name,enabled) ) 
+
+#define IBMDSwitcherRemoteSourceConfiguration_v9_3_2_RemoveExternalSource(This,sourceId)	\
+    ( (This)->lpVtbl -> RemoveExternalSource(This,sourceId) ) 
+
+#define IBMDSwitcherRemoteSourceConfiguration_v9_3_2_GetDiscoverable(This,discoverable)	\
+    ( (This)->lpVtbl -> GetDiscoverable(This,discoverable) ) 
+
+#define IBMDSwitcherRemoteSourceConfiguration_v9_3_2_SetDiscoverable(This,discoverable)	\
+    ( (This)->lpVtbl -> SetDiscoverable(This,discoverable) ) 
+
+#define IBMDSwitcherRemoteSourceConfiguration_v9_3_2_ForceInternetProbe(This)	\
+    ( (This)->lpVtbl -> ForceInternetProbe(This) ) 
+
+#define IBMDSwitcherRemoteSourceConfiguration_v9_3_2_GetInternetAddress(This,internetAddress)	\
+    ( (This)->lpVtbl -> GetInternetAddress(This,internetAddress) ) 
+
+#define IBMDSwitcherRemoteSourceConfiguration_v9_3_2_SetInternetAddress(This,internetAddress)	\
+    ( (This)->lpVtbl -> SetInternetAddress(This,internetAddress) ) 
+
+#define IBMDSwitcherRemoteSourceConfiguration_v9_3_2_GetInternetPort(This,internetPort)	\
+    ( (This)->lpVtbl -> GetInternetPort(This,internetPort) ) 
+
+#define IBMDSwitcherRemoteSourceConfiguration_v9_3_2_SetInternetPort(This,internetPort)	\
+    ( (This)->lpVtbl -> SetInternetPort(This,internetPort) ) 
+
+#define IBMDSwitcherRemoteSourceConfiguration_v9_3_2_GetInternetStatus(This,internetStatus)	\
+    ( (This)->lpVtbl -> GetInternetStatus(This,internetStatus) ) 
+
+#define IBMDSwitcherRemoteSourceConfiguration_v9_3_2_GetPortStatus(This,portStatus)	\
+    ( (This)->lpVtbl -> GetPortStatus(This,portStatus) ) 
+
+#define IBMDSwitcherRemoteSourceConfiguration_v9_3_2_CreateIterator(This,iid,ppv)	\
+    ( (This)->lpVtbl -> CreateIterator(This,iid,ppv) ) 
+
+#define IBMDSwitcherRemoteSourceConfiguration_v9_3_2_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcherRemoteSourceConfiguration_v9_3_2_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherRemoteSourceConfiguration_v9_3_2_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherMultiView_v9_4_INTERFACE_DEFINED__
+#define __IBMDSwitcherMultiView_v9_4_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherMultiView_v9_4 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherMultiView_v9_4;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("A2581EF7-052C-460F-8981-3A14B287B120")
+    IBMDSwitcherMultiView_v9_4 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE CanChangeLayout( 
+            /* [out] */ BOOL *canChangeLayout) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetLayout( 
+            /* [out] */ BMDSwitcherMultiViewLayout *layout) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetLayout( 
+            /* [in] */ BMDSwitcherMultiViewLayout layout) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SupportsQuadrantLayout( 
+            /* [out] */ BOOL *supportsQuadrantLayout) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetWindowInput( 
+            /* [in] */ unsigned int window,
+            /* [out] */ BMDSwitcherInputId *input) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetWindowInput( 
+            /* [in] */ unsigned int window,
+            /* [in] */ BMDSwitcherInputId input) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetWindowCount( 
+            /* [out] */ unsigned int *windowCount) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetInputAvailabilityMask( 
+            /* [out] */ BMDSwitcherInputAvailability *availabilityMask) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CanRouteInputs( 
+            /* [out] */ BOOL *canRoute) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SupportsVuMeters( 
+            /* [out] */ BOOL *supportsVuMeters) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CurrentInputSupportsVuMeter( 
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *supportsVuMeter) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetVuMeterEnabled( 
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetVuMeterEnabled( 
+            /* [in] */ unsigned int window,
+            /* [in] */ BOOL enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CanAdjustVuMeterOpacity( 
+            /* [out] */ BOOL *canAdjustVuMeterOpacity) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetVuMeterOpacity( 
+            /* [out] */ double *opacity) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetVuMeterOpacity( 
+            /* [in] */ double opacity) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CanToggleSafeAreaEnabled( 
+            /* [out] */ BOOL *canToggleSafeAreaEnabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CurrentInputSupportsSafeArea( 
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *supportsSafeArea) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetSafeAreaEnabled( 
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetSafeAreaEnabled( 
+            /* [in] */ unsigned int window,
+            /* [in] */ BOOL enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetSupportedSafeAreaTypes( 
+            /* [out] */ unsigned int *supportedSafeAreaTypeFlags) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetSafeAreaType( 
+            /* [in] */ unsigned int window,
+            /* [out] */ BMDSwitcherMultiViewSafeAreaType *type) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetSafeAreaType( 
+            /* [in] */ unsigned int window,
+            /* [in] */ BMDSwitcherMultiViewSafeAreaType type) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SupportsProgramPreviewSwap( 
+            /* [out] */ BOOL *supportsProgramPreviewSwap) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetProgramPreviewSwapped( 
+            /* [out] */ BOOL *swapped) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetProgramPreviewSwapped( 
+            /* [in] */ BOOL swapped) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CanChangeOverlayProperties( 
+            /* [out] */ BOOL *canChangeOverlay) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetLabelVisible( 
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *visible) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetLabelVisible( 
+            /* [in] */ unsigned int window,
+            /* [in] */ BOOL visible) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetBorderVisible( 
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *visible) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetBorderVisible( 
+            /* [in] */ unsigned int window,
+            /* [in] */ BOOL visible) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetBorderColor( 
+            /* [out] */ double *red,
+            /* [out] */ double *green,
+            /* [out] */ double *blue,
+            /* [out] */ double *alpha) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetBorderColor( 
+            /* [in] */ double red,
+            /* [in] */ double green,
+            /* [in] */ double blue,
+            /* [in] */ double alpha) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherMultiViewCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherMultiViewCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherMultiView_v9_4Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherMultiView_v9_4 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherMultiView_v9_4 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, CanChangeLayout)
+        HRESULT ( STDMETHODCALLTYPE *CanChangeLayout )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [out] */ BOOL *canChangeLayout);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, GetLayout)
+        HRESULT ( STDMETHODCALLTYPE *GetLayout )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [out] */ BMDSwitcherMultiViewLayout *layout);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, SetLayout)
+        HRESULT ( STDMETHODCALLTYPE *SetLayout )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [in] */ BMDSwitcherMultiViewLayout layout);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, SupportsQuadrantLayout)
+        HRESULT ( STDMETHODCALLTYPE *SupportsQuadrantLayout )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [out] */ BOOL *supportsQuadrantLayout);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, GetWindowInput)
+        HRESULT ( STDMETHODCALLTYPE *GetWindowInput )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [in] */ unsigned int window,
+            /* [out] */ BMDSwitcherInputId *input);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, SetWindowInput)
+        HRESULT ( STDMETHODCALLTYPE *SetWindowInput )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [in] */ unsigned int window,
+            /* [in] */ BMDSwitcherInputId input);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, GetWindowCount)
+        HRESULT ( STDMETHODCALLTYPE *GetWindowCount )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [out] */ unsigned int *windowCount);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, GetInputAvailabilityMask)
+        HRESULT ( STDMETHODCALLTYPE *GetInputAvailabilityMask )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [out] */ BMDSwitcherInputAvailability *availabilityMask);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, CanRouteInputs)
+        HRESULT ( STDMETHODCALLTYPE *CanRouteInputs )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [out] */ BOOL *canRoute);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, SupportsVuMeters)
+        HRESULT ( STDMETHODCALLTYPE *SupportsVuMeters )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [out] */ BOOL *supportsVuMeters);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, CurrentInputSupportsVuMeter)
+        HRESULT ( STDMETHODCALLTYPE *CurrentInputSupportsVuMeter )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *supportsVuMeter);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, GetVuMeterEnabled)
+        HRESULT ( STDMETHODCALLTYPE *GetVuMeterEnabled )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, SetVuMeterEnabled)
+        HRESULT ( STDMETHODCALLTYPE *SetVuMeterEnabled )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [in] */ unsigned int window,
+            /* [in] */ BOOL enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, CanAdjustVuMeterOpacity)
+        HRESULT ( STDMETHODCALLTYPE *CanAdjustVuMeterOpacity )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [out] */ BOOL *canAdjustVuMeterOpacity);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, GetVuMeterOpacity)
+        HRESULT ( STDMETHODCALLTYPE *GetVuMeterOpacity )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [out] */ double *opacity);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, SetVuMeterOpacity)
+        HRESULT ( STDMETHODCALLTYPE *SetVuMeterOpacity )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [in] */ double opacity);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, CanToggleSafeAreaEnabled)
+        HRESULT ( STDMETHODCALLTYPE *CanToggleSafeAreaEnabled )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [out] */ BOOL *canToggleSafeAreaEnabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, CurrentInputSupportsSafeArea)
+        HRESULT ( STDMETHODCALLTYPE *CurrentInputSupportsSafeArea )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *supportsSafeArea);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, GetSafeAreaEnabled)
+        HRESULT ( STDMETHODCALLTYPE *GetSafeAreaEnabled )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, SetSafeAreaEnabled)
+        HRESULT ( STDMETHODCALLTYPE *SetSafeAreaEnabled )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [in] */ unsigned int window,
+            /* [in] */ BOOL enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, GetSupportedSafeAreaTypes)
+        HRESULT ( STDMETHODCALLTYPE *GetSupportedSafeAreaTypes )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [out] */ unsigned int *supportedSafeAreaTypeFlags);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, GetSafeAreaType)
+        HRESULT ( STDMETHODCALLTYPE *GetSafeAreaType )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [in] */ unsigned int window,
+            /* [out] */ BMDSwitcherMultiViewSafeAreaType *type);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, SetSafeAreaType)
+        HRESULT ( STDMETHODCALLTYPE *SetSafeAreaType )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [in] */ unsigned int window,
+            /* [in] */ BMDSwitcherMultiViewSafeAreaType type);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, SupportsProgramPreviewSwap)
+        HRESULT ( STDMETHODCALLTYPE *SupportsProgramPreviewSwap )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [out] */ BOOL *supportsProgramPreviewSwap);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, GetProgramPreviewSwapped)
+        HRESULT ( STDMETHODCALLTYPE *GetProgramPreviewSwapped )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [out] */ BOOL *swapped);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, SetProgramPreviewSwapped)
+        HRESULT ( STDMETHODCALLTYPE *SetProgramPreviewSwapped )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [in] */ BOOL swapped);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, CanChangeOverlayProperties)
+        HRESULT ( STDMETHODCALLTYPE *CanChangeOverlayProperties )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [out] */ BOOL *canChangeOverlay);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, GetLabelVisible)
+        HRESULT ( STDMETHODCALLTYPE *GetLabelVisible )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *visible);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, SetLabelVisible)
+        HRESULT ( STDMETHODCALLTYPE *SetLabelVisible )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [in] */ unsigned int window,
+            /* [in] */ BOOL visible);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, GetBorderVisible)
+        HRESULT ( STDMETHODCALLTYPE *GetBorderVisible )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [in] */ unsigned int window,
+            /* [out] */ BOOL *visible);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, SetBorderVisible)
+        HRESULT ( STDMETHODCALLTYPE *SetBorderVisible )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [in] */ unsigned int window,
+            /* [in] */ BOOL visible);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, GetBorderColor)
+        HRESULT ( STDMETHODCALLTYPE *GetBorderColor )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [out] */ double *red,
+            /* [out] */ double *green,
+            /* [out] */ double *blue,
+            /* [out] */ double *alpha);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, SetBorderColor)
+        HRESULT ( STDMETHODCALLTYPE *SetBorderColor )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [in] */ double red,
+            /* [in] */ double green,
+            /* [in] */ double blue,
+            /* [in] */ double alpha);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [in] */ IBMDSwitcherMultiViewCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiView_v9_4, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcherMultiView_v9_4 * This,
+            /* [in] */ IBMDSwitcherMultiViewCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcherMultiView_v9_4Vtbl;
+
+    interface IBMDSwitcherMultiView_v9_4
+    {
+        CONST_VTBL struct IBMDSwitcherMultiView_v9_4Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherMultiView_v9_4_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherMultiView_v9_4_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherMultiView_v9_4_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherMultiView_v9_4_CanChangeLayout(This,canChangeLayout)	\
+    ( (This)->lpVtbl -> CanChangeLayout(This,canChangeLayout) ) 
+
+#define IBMDSwitcherMultiView_v9_4_GetLayout(This,layout)	\
+    ( (This)->lpVtbl -> GetLayout(This,layout) ) 
+
+#define IBMDSwitcherMultiView_v9_4_SetLayout(This,layout)	\
+    ( (This)->lpVtbl -> SetLayout(This,layout) ) 
+
+#define IBMDSwitcherMultiView_v9_4_SupportsQuadrantLayout(This,supportsQuadrantLayout)	\
+    ( (This)->lpVtbl -> SupportsQuadrantLayout(This,supportsQuadrantLayout) ) 
+
+#define IBMDSwitcherMultiView_v9_4_GetWindowInput(This,window,input)	\
+    ( (This)->lpVtbl -> GetWindowInput(This,window,input) ) 
+
+#define IBMDSwitcherMultiView_v9_4_SetWindowInput(This,window,input)	\
+    ( (This)->lpVtbl -> SetWindowInput(This,window,input) ) 
+
+#define IBMDSwitcherMultiView_v9_4_GetWindowCount(This,windowCount)	\
+    ( (This)->lpVtbl -> GetWindowCount(This,windowCount) ) 
+
+#define IBMDSwitcherMultiView_v9_4_GetInputAvailabilityMask(This,availabilityMask)	\
+    ( (This)->lpVtbl -> GetInputAvailabilityMask(This,availabilityMask) ) 
+
+#define IBMDSwitcherMultiView_v9_4_CanRouteInputs(This,canRoute)	\
+    ( (This)->lpVtbl -> CanRouteInputs(This,canRoute) ) 
+
+#define IBMDSwitcherMultiView_v9_4_SupportsVuMeters(This,supportsVuMeters)	\
+    ( (This)->lpVtbl -> SupportsVuMeters(This,supportsVuMeters) ) 
+
+#define IBMDSwitcherMultiView_v9_4_CurrentInputSupportsVuMeter(This,window,supportsVuMeter)	\
+    ( (This)->lpVtbl -> CurrentInputSupportsVuMeter(This,window,supportsVuMeter) ) 
+
+#define IBMDSwitcherMultiView_v9_4_GetVuMeterEnabled(This,window,enabled)	\
+    ( (This)->lpVtbl -> GetVuMeterEnabled(This,window,enabled) ) 
+
+#define IBMDSwitcherMultiView_v9_4_SetVuMeterEnabled(This,window,enabled)	\
+    ( (This)->lpVtbl -> SetVuMeterEnabled(This,window,enabled) ) 
+
+#define IBMDSwitcherMultiView_v9_4_CanAdjustVuMeterOpacity(This,canAdjustVuMeterOpacity)	\
+    ( (This)->lpVtbl -> CanAdjustVuMeterOpacity(This,canAdjustVuMeterOpacity) ) 
+
+#define IBMDSwitcherMultiView_v9_4_GetVuMeterOpacity(This,opacity)	\
+    ( (This)->lpVtbl -> GetVuMeterOpacity(This,opacity) ) 
+
+#define IBMDSwitcherMultiView_v9_4_SetVuMeterOpacity(This,opacity)	\
+    ( (This)->lpVtbl -> SetVuMeterOpacity(This,opacity) ) 
+
+#define IBMDSwitcherMultiView_v9_4_CanToggleSafeAreaEnabled(This,canToggleSafeAreaEnabled)	\
+    ( (This)->lpVtbl -> CanToggleSafeAreaEnabled(This,canToggleSafeAreaEnabled) ) 
+
+#define IBMDSwitcherMultiView_v9_4_CurrentInputSupportsSafeArea(This,window,supportsSafeArea)	\
+    ( (This)->lpVtbl -> CurrentInputSupportsSafeArea(This,window,supportsSafeArea) ) 
+
+#define IBMDSwitcherMultiView_v9_4_GetSafeAreaEnabled(This,window,enabled)	\
+    ( (This)->lpVtbl -> GetSafeAreaEnabled(This,window,enabled) ) 
+
+#define IBMDSwitcherMultiView_v9_4_SetSafeAreaEnabled(This,window,enabled)	\
+    ( (This)->lpVtbl -> SetSafeAreaEnabled(This,window,enabled) ) 
+
+#define IBMDSwitcherMultiView_v9_4_GetSupportedSafeAreaTypes(This,supportedSafeAreaTypeFlags)	\
+    ( (This)->lpVtbl -> GetSupportedSafeAreaTypes(This,supportedSafeAreaTypeFlags) ) 
+
+#define IBMDSwitcherMultiView_v9_4_GetSafeAreaType(This,window,type)	\
+    ( (This)->lpVtbl -> GetSafeAreaType(This,window,type) ) 
+
+#define IBMDSwitcherMultiView_v9_4_SetSafeAreaType(This,window,type)	\
+    ( (This)->lpVtbl -> SetSafeAreaType(This,window,type) ) 
+
+#define IBMDSwitcherMultiView_v9_4_SupportsProgramPreviewSwap(This,supportsProgramPreviewSwap)	\
+    ( (This)->lpVtbl -> SupportsProgramPreviewSwap(This,supportsProgramPreviewSwap) ) 
+
+#define IBMDSwitcherMultiView_v9_4_GetProgramPreviewSwapped(This,swapped)	\
+    ( (This)->lpVtbl -> GetProgramPreviewSwapped(This,swapped) ) 
+
+#define IBMDSwitcherMultiView_v9_4_SetProgramPreviewSwapped(This,swapped)	\
+    ( (This)->lpVtbl -> SetProgramPreviewSwapped(This,swapped) ) 
+
+#define IBMDSwitcherMultiView_v9_4_CanChangeOverlayProperties(This,canChangeOverlay)	\
+    ( (This)->lpVtbl -> CanChangeOverlayProperties(This,canChangeOverlay) ) 
+
+#define IBMDSwitcherMultiView_v9_4_GetLabelVisible(This,window,visible)	\
+    ( (This)->lpVtbl -> GetLabelVisible(This,window,visible) ) 
+
+#define IBMDSwitcherMultiView_v9_4_SetLabelVisible(This,window,visible)	\
+    ( (This)->lpVtbl -> SetLabelVisible(This,window,visible) ) 
+
+#define IBMDSwitcherMultiView_v9_4_GetBorderVisible(This,window,visible)	\
+    ( (This)->lpVtbl -> GetBorderVisible(This,window,visible) ) 
+
+#define IBMDSwitcherMultiView_v9_4_SetBorderVisible(This,window,visible)	\
+    ( (This)->lpVtbl -> SetBorderVisible(This,window,visible) ) 
+
+#define IBMDSwitcherMultiView_v9_4_GetBorderColor(This,red,green,blue,alpha)	\
+    ( (This)->lpVtbl -> GetBorderColor(This,red,green,blue,alpha) ) 
+
+#define IBMDSwitcherMultiView_v9_4_SetBorderColor(This,red,green,blue,alpha)	\
+    ( (This)->lpVtbl -> SetBorderColor(This,red,green,blue,alpha) ) 
+
+#define IBMDSwitcherMultiView_v9_4_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcherMultiView_v9_4_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherMultiView_v9_4_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherMultiViewIterator_v9_4_INTERFACE_DEFINED__
+#define __IBMDSwitcherMultiViewIterator_v9_4_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherMultiViewIterator_v9_4 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherMultiViewIterator_v9_4;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("CB419904-5CC0-471C-B142-D398114F568E")
+    IBMDSwitcherMultiViewIterator_v9_4 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE Next( 
+            /* [out] */ IBMDSwitcherMultiView_v9_4 **multiView) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherMultiViewIterator_v9_4Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherMultiViewIterator_v9_4 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherMultiViewIterator_v9_4 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherMultiViewIterator_v9_4 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMultiViewIterator_v9_4, Next)
+        HRESULT ( STDMETHODCALLTYPE *Next )( 
+            IBMDSwitcherMultiViewIterator_v9_4 * This,
+            /* [out] */ IBMDSwitcherMultiView_v9_4 **multiView);
+        
+        END_INTERFACE
+    } IBMDSwitcherMultiViewIterator_v9_4Vtbl;
+
+    interface IBMDSwitcherMultiViewIterator_v9_4
+    {
+        CONST_VTBL struct IBMDSwitcherMultiViewIterator_v9_4Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherMultiViewIterator_v9_4_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherMultiViewIterator_v9_4_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherMultiViewIterator_v9_4_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherMultiViewIterator_v9_4_Next(This,multiView)	\
+    ( (This)->lpVtbl -> Next(This,multiView) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherMultiViewIterator_v9_4_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherInput_v9_6_1_INTERFACE_DEFINED__
+#define __IBMDSwitcherInput_v9_6_1_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherInput_v9_6_1 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherInput_v9_6_1;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("E2B5A31D-95A9-421E-A805-F73ACDC1364A")
+    IBMDSwitcherInput_v9_6_1 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE GetPortType( 
+            /* [out] */ BMDSwitcherPortType *type) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetInputAvailability( 
+            /* [out] */ BMDSwitcherInputAvailability *availability) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetShortName( 
+            /* [in] */ BSTR name) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetShortName( 
+            /* [out] */ BSTR *name) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetLongName( 
+            /* [in] */ BSTR name) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetLongName( 
+            /* [out] */ BSTR *name) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AreNamesDefault( 
+            /* [out] */ BOOL *isDefault) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE ResetNames( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE IsProgramTallied( 
+            /* [out] */ BOOL *isTallied) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE IsPreviewTallied( 
+            /* [out] */ BOOL *isTallied) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAvailableExternalPortTypes( 
+            /* [out] */ BMDSwitcherExternalPortType *types) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetCurrentExternalPortType( 
+            /* [in] */ BMDSwitcherExternalPortType value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetCurrentExternalPortType( 
+            /* [out] */ BMDSwitcherExternalPortType *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetCameraModel( 
+            /* [in] */ unsigned int cameraId) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetCameraModel( 
+            /* [out] */ unsigned int *cameraId) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportCameraModel( 
+            /* [out] */ BOOL *doesSupportCameraModel) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetInputId( 
+            /* [out] */ BMDSwitcherInputId *inputId) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherInputCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherInputCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherInput_v9_6_1Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherInput_v9_6_1 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherInput_v9_6_1 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherInput_v9_6_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInput_v9_6_1, GetPortType)
+        HRESULT ( STDMETHODCALLTYPE *GetPortType )( 
+            IBMDSwitcherInput_v9_6_1 * This,
+            /* [out] */ BMDSwitcherPortType *type);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInput_v9_6_1, GetInputAvailability)
+        HRESULT ( STDMETHODCALLTYPE *GetInputAvailability )( 
+            IBMDSwitcherInput_v9_6_1 * This,
+            /* [out] */ BMDSwitcherInputAvailability *availability);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInput_v9_6_1, SetShortName)
+        HRESULT ( STDMETHODCALLTYPE *SetShortName )( 
+            IBMDSwitcherInput_v9_6_1 * This,
+            /* [in] */ BSTR name);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInput_v9_6_1, GetShortName)
+        HRESULT ( STDMETHODCALLTYPE *GetShortName )( 
+            IBMDSwitcherInput_v9_6_1 * This,
+            /* [out] */ BSTR *name);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInput_v9_6_1, SetLongName)
+        HRESULT ( STDMETHODCALLTYPE *SetLongName )( 
+            IBMDSwitcherInput_v9_6_1 * This,
+            /* [in] */ BSTR name);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInput_v9_6_1, GetLongName)
+        HRESULT ( STDMETHODCALLTYPE *GetLongName )( 
+            IBMDSwitcherInput_v9_6_1 * This,
+            /* [out] */ BSTR *name);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInput_v9_6_1, AreNamesDefault)
+        HRESULT ( STDMETHODCALLTYPE *AreNamesDefault )( 
+            IBMDSwitcherInput_v9_6_1 * This,
+            /* [out] */ BOOL *isDefault);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInput_v9_6_1, ResetNames)
+        HRESULT ( STDMETHODCALLTYPE *ResetNames )( 
+            IBMDSwitcherInput_v9_6_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInput_v9_6_1, IsProgramTallied)
+        HRESULT ( STDMETHODCALLTYPE *IsProgramTallied )( 
+            IBMDSwitcherInput_v9_6_1 * This,
+            /* [out] */ BOOL *isTallied);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInput_v9_6_1, IsPreviewTallied)
+        HRESULT ( STDMETHODCALLTYPE *IsPreviewTallied )( 
+            IBMDSwitcherInput_v9_6_1 * This,
+            /* [out] */ BOOL *isTallied);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInput_v9_6_1, GetAvailableExternalPortTypes)
+        HRESULT ( STDMETHODCALLTYPE *GetAvailableExternalPortTypes )( 
+            IBMDSwitcherInput_v9_6_1 * This,
+            /* [out] */ BMDSwitcherExternalPortType *types);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInput_v9_6_1, SetCurrentExternalPortType)
+        HRESULT ( STDMETHODCALLTYPE *SetCurrentExternalPortType )( 
+            IBMDSwitcherInput_v9_6_1 * This,
+            /* [in] */ BMDSwitcherExternalPortType value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInput_v9_6_1, GetCurrentExternalPortType)
+        HRESULT ( STDMETHODCALLTYPE *GetCurrentExternalPortType )( 
+            IBMDSwitcherInput_v9_6_1 * This,
+            /* [out] */ BMDSwitcherExternalPortType *value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInput_v9_6_1, SetCameraModel)
+        HRESULT ( STDMETHODCALLTYPE *SetCameraModel )( 
+            IBMDSwitcherInput_v9_6_1 * This,
+            /* [in] */ unsigned int cameraId);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInput_v9_6_1, GetCameraModel)
+        HRESULT ( STDMETHODCALLTYPE *GetCameraModel )( 
+            IBMDSwitcherInput_v9_6_1 * This,
+            /* [out] */ unsigned int *cameraId);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInput_v9_6_1, DoesSupportCameraModel)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportCameraModel )( 
+            IBMDSwitcherInput_v9_6_1 * This,
+            /* [out] */ BOOL *doesSupportCameraModel);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInput_v9_6_1, GetInputId)
+        HRESULT ( STDMETHODCALLTYPE *GetInputId )( 
+            IBMDSwitcherInput_v9_6_1 * This,
+            /* [out] */ BMDSwitcherInputId *inputId);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInput_v9_6_1, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcherInput_v9_6_1 * This,
+            /* [in] */ IBMDSwitcherInputCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInput_v9_6_1, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcherInput_v9_6_1 * This,
+            /* [in] */ IBMDSwitcherInputCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcherInput_v9_6_1Vtbl;
+
+    interface IBMDSwitcherInput_v9_6_1
+    {
+        CONST_VTBL struct IBMDSwitcherInput_v9_6_1Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherInput_v9_6_1_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherInput_v9_6_1_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherInput_v9_6_1_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherInput_v9_6_1_GetPortType(This,type)	\
+    ( (This)->lpVtbl -> GetPortType(This,type) ) 
+
+#define IBMDSwitcherInput_v9_6_1_GetInputAvailability(This,availability)	\
+    ( (This)->lpVtbl -> GetInputAvailability(This,availability) ) 
+
+#define IBMDSwitcherInput_v9_6_1_SetShortName(This,name)	\
+    ( (This)->lpVtbl -> SetShortName(This,name) ) 
+
+#define IBMDSwitcherInput_v9_6_1_GetShortName(This,name)	\
+    ( (This)->lpVtbl -> GetShortName(This,name) ) 
+
+#define IBMDSwitcherInput_v9_6_1_SetLongName(This,name)	\
+    ( (This)->lpVtbl -> SetLongName(This,name) ) 
+
+#define IBMDSwitcherInput_v9_6_1_GetLongName(This,name)	\
+    ( (This)->lpVtbl -> GetLongName(This,name) ) 
+
+#define IBMDSwitcherInput_v9_6_1_AreNamesDefault(This,isDefault)	\
+    ( (This)->lpVtbl -> AreNamesDefault(This,isDefault) ) 
+
+#define IBMDSwitcherInput_v9_6_1_ResetNames(This)	\
+    ( (This)->lpVtbl -> ResetNames(This) ) 
+
+#define IBMDSwitcherInput_v9_6_1_IsProgramTallied(This,isTallied)	\
+    ( (This)->lpVtbl -> IsProgramTallied(This,isTallied) ) 
+
+#define IBMDSwitcherInput_v9_6_1_IsPreviewTallied(This,isTallied)	\
+    ( (This)->lpVtbl -> IsPreviewTallied(This,isTallied) ) 
+
+#define IBMDSwitcherInput_v9_6_1_GetAvailableExternalPortTypes(This,types)	\
+    ( (This)->lpVtbl -> GetAvailableExternalPortTypes(This,types) ) 
+
+#define IBMDSwitcherInput_v9_6_1_SetCurrentExternalPortType(This,value)	\
+    ( (This)->lpVtbl -> SetCurrentExternalPortType(This,value) ) 
+
+#define IBMDSwitcherInput_v9_6_1_GetCurrentExternalPortType(This,value)	\
+    ( (This)->lpVtbl -> GetCurrentExternalPortType(This,value) ) 
+
+#define IBMDSwitcherInput_v9_6_1_SetCameraModel(This,cameraId)	\
+    ( (This)->lpVtbl -> SetCameraModel(This,cameraId) ) 
+
+#define IBMDSwitcherInput_v9_6_1_GetCameraModel(This,cameraId)	\
+    ( (This)->lpVtbl -> GetCameraModel(This,cameraId) ) 
+
+#define IBMDSwitcherInput_v9_6_1_DoesSupportCameraModel(This,doesSupportCameraModel)	\
+    ( (This)->lpVtbl -> DoesSupportCameraModel(This,doesSupportCameraModel) ) 
+
+#define IBMDSwitcherInput_v9_6_1_GetInputId(This,inputId)	\
+    ( (This)->lpVtbl -> GetInputId(This,inputId) ) 
+
+#define IBMDSwitcherInput_v9_6_1_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcherInput_v9_6_1_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherInput_v9_6_1_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherInputIterator_v9_6_1_INTERFACE_DEFINED__
+#define __IBMDSwitcherInputIterator_v9_6_1_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherInputIterator_v9_6_1 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherInputIterator_v9_6_1;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("5EA5F512-4E54-4595-9853-BA1FCA71CDAF")
+    IBMDSwitcherInputIterator_v9_6_1 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE Next( 
+            /* [out] */ IBMDSwitcherInput_v9_6_1 **input) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetById( 
+            /* [in] */ BMDSwitcherInputId inputId,
+            /* [out] */ IBMDSwitcherInput_v9_6_1 **input) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherInputIterator_v9_6_1Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherInputIterator_v9_6_1 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherInputIterator_v9_6_1 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherInputIterator_v9_6_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInputIterator_v9_6_1, Next)
+        HRESULT ( STDMETHODCALLTYPE *Next )( 
+            IBMDSwitcherInputIterator_v9_6_1 * This,
+            /* [out] */ IBMDSwitcherInput_v9_6_1 **input);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInputIterator_v9_6_1, GetById)
+        HRESULT ( STDMETHODCALLTYPE *GetById )( 
+            IBMDSwitcherInputIterator_v9_6_1 * This,
+            /* [in] */ BMDSwitcherInputId inputId,
+            /* [out] */ IBMDSwitcherInput_v9_6_1 **input);
+        
+        END_INTERFACE
+    } IBMDSwitcherInputIterator_v9_6_1Vtbl;
+
+    interface IBMDSwitcherInputIterator_v9_6_1
+    {
+        CONST_VTBL struct IBMDSwitcherInputIterator_v9_6_1Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherInputIterator_v9_6_1_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherInputIterator_v9_6_1_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherInputIterator_v9_6_1_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherInputIterator_v9_6_1_Next(This,input)	\
+    ( (This)->lpVtbl -> Next(This,input) ) 
+
+#define IBMDSwitcherInputIterator_v9_6_1_GetById(This,inputId,input)	\
+    ( (This)->lpVtbl -> GetById(This,inputId,input) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherInputIterator_v9_6_1_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherSerialPort_v9_6_1_INTERFACE_DEFINED__
+#define __IBMDSwitcherSerialPort_v9_6_1_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherSerialPort_v9_6_1 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherSerialPort_v9_6_1;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("14BEA77D-3F69-4FBF-A331-F5EA9FF6A42E")
+    IBMDSwitcherSerialPort_v9_6_1 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE SetFunction( 
+            /* [in] */ BMDSwitcherSerialPortFunction function) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetFunction( 
+            /* [out] */ BMDSwitcherSerialPortFunction *function) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportFunction( 
+            /* [in] */ BMDSwitcherSerialPortFunction function,
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherSerialPortCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherSerialPortCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherSerialPort_v9_6_1Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherSerialPort_v9_6_1 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherSerialPort_v9_6_1 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherSerialPort_v9_6_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSerialPort_v9_6_1, SetFunction)
+        HRESULT ( STDMETHODCALLTYPE *SetFunction )( 
+            IBMDSwitcherSerialPort_v9_6_1 * This,
+            /* [in] */ BMDSwitcherSerialPortFunction function);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSerialPort_v9_6_1, GetFunction)
+        HRESULT ( STDMETHODCALLTYPE *GetFunction )( 
+            IBMDSwitcherSerialPort_v9_6_1 * This,
+            /* [out] */ BMDSwitcherSerialPortFunction *function);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSerialPort_v9_6_1, DoesSupportFunction)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportFunction )( 
+            IBMDSwitcherSerialPort_v9_6_1 * This,
+            /* [in] */ BMDSwitcherSerialPortFunction function,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSerialPort_v9_6_1, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcherSerialPort_v9_6_1 * This,
+            /* [in] */ IBMDSwitcherSerialPortCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSerialPort_v9_6_1, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcherSerialPort_v9_6_1 * This,
+            /* [in] */ IBMDSwitcherSerialPortCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcherSerialPort_v9_6_1Vtbl;
+
+    interface IBMDSwitcherSerialPort_v9_6_1
+    {
+        CONST_VTBL struct IBMDSwitcherSerialPort_v9_6_1Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherSerialPort_v9_6_1_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherSerialPort_v9_6_1_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherSerialPort_v9_6_1_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherSerialPort_v9_6_1_SetFunction(This,function)	\
+    ( (This)->lpVtbl -> SetFunction(This,function) ) 
+
+#define IBMDSwitcherSerialPort_v9_6_1_GetFunction(This,function)	\
+    ( (This)->lpVtbl -> GetFunction(This,function) ) 
+
+#define IBMDSwitcherSerialPort_v9_6_1_DoesSupportFunction(This,function,supported)	\
+    ( (This)->lpVtbl -> DoesSupportFunction(This,function,supported) ) 
+
+#define IBMDSwitcherSerialPort_v9_6_1_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcherSerialPort_v9_6_1_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherSerialPort_v9_6_1_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherSerialPortIterator_v9_6_1_INTERFACE_DEFINED__
+#define __IBMDSwitcherSerialPortIterator_v9_6_1_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherSerialPortIterator_v9_6_1 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherSerialPortIterator_v9_6_1;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("E3F0E3CE-5A1A-4D60-94A4-D3DBB2514763")
+    IBMDSwitcherSerialPortIterator_v9_6_1 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE Next( 
+            /* [out] */ IBMDSwitcherSerialPort_v9_6_1 **serialPort) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherSerialPortIterator_v9_6_1Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherSerialPortIterator_v9_6_1 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherSerialPortIterator_v9_6_1 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherSerialPortIterator_v9_6_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherSerialPortIterator_v9_6_1, Next)
+        HRESULT ( STDMETHODCALLTYPE *Next )( 
+            IBMDSwitcherSerialPortIterator_v9_6_1 * This,
+            /* [out] */ IBMDSwitcherSerialPort_v9_6_1 **serialPort);
+        
+        END_INTERFACE
+    } IBMDSwitcherSerialPortIterator_v9_6_1Vtbl;
+
+    interface IBMDSwitcherSerialPortIterator_v9_6_1
+    {
+        CONST_VTBL struct IBMDSwitcherSerialPortIterator_v9_6_1Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherSerialPortIterator_v9_6_1_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherSerialPortIterator_v9_6_1_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherSerialPortIterator_v9_6_1_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherSerialPortIterator_v9_6_1_Next(This,serialPort)	\
+    ( (This)->lpVtbl -> Next(This,serialPort) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherSerialPortIterator_v9_6_1_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcher_v9_6_3_INTERFACE_DEFINED__
+#define __IBMDSwitcher_v9_6_3_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcher_v9_6_3 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcher_v9_6_3;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("41F9EEC4-2F04-4608-A154-6A16485FDC08")
+    IBMDSwitcher_v9_6_3 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE GetProductName( 
+            /* [out] */ BSTR *productName) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetVideoMode( 
+            /* [out] */ BMDSwitcherVideoMode *videoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode videoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode videoMode,
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesVideoModeChangeRequireReconfiguration( 
+            /* [in] */ BMDSwitcherVideoMode videoMode,
+            /* [out] */ BOOL *required) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetMethodForDownConvertedSD( 
+            /* [out] */ BMDSwitcherDownConversionMethod *method) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetMethodForDownConvertedSD( 
+            /* [in] */ BMDSwitcherDownConversionMethod method) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetDownConvertedHDVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [out] */ BMDSwitcherVideoMode *downConvertedHDVideoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetDownConvertedHDVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode downConvertedHDVideoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportDownConvertedHDVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode downConvertedHDVideoMode,
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetMultiViewVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [out] */ BMDSwitcherVideoMode *multiviewVideoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetMultiViewVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode multiviewVideoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportMultiViewVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode multiviewVideoMode,
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE Get3GSDIOutputLevel( 
+            /* [out] */ BMDSwitcher3GSDIOutputLevel *outputLevel) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE Set3GSDIOutputLevel( 
+            /* [in] */ BMDSwitcher3GSDIOutputLevel outputLevel) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportColorimetrySetting( 
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetColorimetryMode( 
+            /* [out] */ BMDSwitcherColorimetryMode *colorimetry) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetColorimetryMode( 
+            /* [in] */ BMDSwitcherColorimetryMode colorimetry) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetPowerStatus( 
+            /* [out] */ BMDSwitcherPowerStatus *powerStatus) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTimeCode( 
+            /* [out] */ unsigned char *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames,
+            /* [out] */ BOOL *dropFrame) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetTimeCode( 
+            /* [in] */ unsigned char hours,
+            /* [in] */ unsigned char minutes,
+            /* [in] */ unsigned char seconds,
+            /* [in] */ unsigned char frames) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RequestTimeCode( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTimeCodeLocked( 
+            /* [out] */ BOOL *timeCodeLocked) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTimeCodeExternal( 
+            /* [out] */ BOOL *timeCodeExternal) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTimeCodeMode( 
+            /* [out] */ BMDSwitcherTimeCodeMode *timeCodeMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetTimeCodeMode( 
+            /* [in] */ BMDSwitcherTimeCodeMode timeCodeMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAreOutputsConfigurable( 
+            /* [out] */ BOOL *configurable) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetSuperSourceCascade( 
+            /* [out] */ BOOL *cascade) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetSuperSourceCascade( 
+            /* [in] */ BOOL cascade) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SuspendStreaming( 
+            /* [in] */ unsigned int durationMs) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AllowStreamingToResume( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportAutoVideoMode( 
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAutoVideoMode( 
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAutoVideoModeDetected( 
+            /* [out] */ BOOL *detected) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetAutoVideoMode( 
+            /* [in] */ BOOL enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportFadeToBlackEnabledSetting( 
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetFadeToBlackEnabled( 
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetFadeToBlackEnabled( 
+            /* [in] */ BOOL enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CreateIterator( 
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcher_v9_6_3Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcher_v9_6_3 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcher_v9_6_3 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, GetProductName)
+        HRESULT ( STDMETHODCALLTYPE *GetProductName )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [out] */ BSTR *productName);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, GetVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *GetVideoMode )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [out] */ BMDSwitcherVideoMode *videoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, SetVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *SetVideoMode )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [in] */ BMDSwitcherVideoMode videoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, DoesSupportVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportVideoMode )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [in] */ BMDSwitcherVideoMode videoMode,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, DoesVideoModeChangeRequireReconfiguration)
+        HRESULT ( STDMETHODCALLTYPE *DoesVideoModeChangeRequireReconfiguration )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [in] */ BMDSwitcherVideoMode videoMode,
+            /* [out] */ BOOL *required);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, GetMethodForDownConvertedSD)
+        HRESULT ( STDMETHODCALLTYPE *GetMethodForDownConvertedSD )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [out] */ BMDSwitcherDownConversionMethod *method);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, SetMethodForDownConvertedSD)
+        HRESULT ( STDMETHODCALLTYPE *SetMethodForDownConvertedSD )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [in] */ BMDSwitcherDownConversionMethod method);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, GetDownConvertedHDVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *GetDownConvertedHDVideoMode )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [out] */ BMDSwitcherVideoMode *downConvertedHDVideoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, SetDownConvertedHDVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *SetDownConvertedHDVideoMode )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode downConvertedHDVideoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, DoesSupportDownConvertedHDVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportDownConvertedHDVideoMode )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode downConvertedHDVideoMode,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, GetMultiViewVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *GetMultiViewVideoMode )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [out] */ BMDSwitcherVideoMode *multiviewVideoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, SetMultiViewVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *SetMultiViewVideoMode )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode multiviewVideoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, DoesSupportMultiViewVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportMultiViewVideoMode )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode multiviewVideoMode,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, Get3GSDIOutputLevel)
+        HRESULT ( STDMETHODCALLTYPE *Get3GSDIOutputLevel )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [out] */ BMDSwitcher3GSDIOutputLevel *outputLevel);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, Set3GSDIOutputLevel)
+        HRESULT ( STDMETHODCALLTYPE *Set3GSDIOutputLevel )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [in] */ BMDSwitcher3GSDIOutputLevel outputLevel);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, DoesSupportColorimetrySetting)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportColorimetrySetting )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, GetColorimetryMode)
+        HRESULT ( STDMETHODCALLTYPE *GetColorimetryMode )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [out] */ BMDSwitcherColorimetryMode *colorimetry);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, SetColorimetryMode)
+        HRESULT ( STDMETHODCALLTYPE *SetColorimetryMode )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [in] */ BMDSwitcherColorimetryMode colorimetry);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, GetPowerStatus)
+        HRESULT ( STDMETHODCALLTYPE *GetPowerStatus )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [out] */ BMDSwitcherPowerStatus *powerStatus);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, GetTimeCode)
+        HRESULT ( STDMETHODCALLTYPE *GetTimeCode )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [out] */ unsigned char *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames,
+            /* [out] */ BOOL *dropFrame);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, SetTimeCode)
+        HRESULT ( STDMETHODCALLTYPE *SetTimeCode )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [in] */ unsigned char hours,
+            /* [in] */ unsigned char minutes,
+            /* [in] */ unsigned char seconds,
+            /* [in] */ unsigned char frames);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, RequestTimeCode)
+        HRESULT ( STDMETHODCALLTYPE *RequestTimeCode )( 
+            IBMDSwitcher_v9_6_3 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, GetTimeCodeLocked)
+        HRESULT ( STDMETHODCALLTYPE *GetTimeCodeLocked )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [out] */ BOOL *timeCodeLocked);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, GetTimeCodeExternal)
+        HRESULT ( STDMETHODCALLTYPE *GetTimeCodeExternal )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [out] */ BOOL *timeCodeExternal);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, GetTimeCodeMode)
+        HRESULT ( STDMETHODCALLTYPE *GetTimeCodeMode )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [out] */ BMDSwitcherTimeCodeMode *timeCodeMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, SetTimeCodeMode)
+        HRESULT ( STDMETHODCALLTYPE *SetTimeCodeMode )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [in] */ BMDSwitcherTimeCodeMode timeCodeMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, GetAreOutputsConfigurable)
+        HRESULT ( STDMETHODCALLTYPE *GetAreOutputsConfigurable )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [out] */ BOOL *configurable);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, GetSuperSourceCascade)
+        HRESULT ( STDMETHODCALLTYPE *GetSuperSourceCascade )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [out] */ BOOL *cascade);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, SetSuperSourceCascade)
+        HRESULT ( STDMETHODCALLTYPE *SetSuperSourceCascade )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [in] */ BOOL cascade);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, SuspendStreaming)
+        HRESULT ( STDMETHODCALLTYPE *SuspendStreaming )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [in] */ unsigned int durationMs);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, AllowStreamingToResume)
+        HRESULT ( STDMETHODCALLTYPE *AllowStreamingToResume )( 
+            IBMDSwitcher_v9_6_3 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, DoesSupportAutoVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportAutoVideoMode )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, GetAutoVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *GetAutoVideoMode )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, GetAutoVideoModeDetected)
+        HRESULT ( STDMETHODCALLTYPE *GetAutoVideoModeDetected )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [out] */ BOOL *detected);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, SetAutoVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *SetAutoVideoMode )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [in] */ BOOL enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, DoesSupportFadeToBlackEnabledSetting)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportFadeToBlackEnabledSetting )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, GetFadeToBlackEnabled)
+        HRESULT ( STDMETHODCALLTYPE *GetFadeToBlackEnabled )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, SetFadeToBlackEnabled)
+        HRESULT ( STDMETHODCALLTYPE *SetFadeToBlackEnabled )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [in] */ BOOL enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, CreateIterator)
+        HRESULT ( STDMETHODCALLTYPE *CreateIterator )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [in] */ IBMDSwitcherCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_6_3, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcher_v9_6_3 * This,
+            /* [in] */ IBMDSwitcherCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcher_v9_6_3Vtbl;
+
+    interface IBMDSwitcher_v9_6_3
+    {
+        CONST_VTBL struct IBMDSwitcher_v9_6_3Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcher_v9_6_3_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcher_v9_6_3_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcher_v9_6_3_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcher_v9_6_3_GetProductName(This,productName)	\
+    ( (This)->lpVtbl -> GetProductName(This,productName) ) 
+
+#define IBMDSwitcher_v9_6_3_GetVideoMode(This,videoMode)	\
+    ( (This)->lpVtbl -> GetVideoMode(This,videoMode) ) 
+
+#define IBMDSwitcher_v9_6_3_SetVideoMode(This,videoMode)	\
+    ( (This)->lpVtbl -> SetVideoMode(This,videoMode) ) 
+
+#define IBMDSwitcher_v9_6_3_DoesSupportVideoMode(This,videoMode,supported)	\
+    ( (This)->lpVtbl -> DoesSupportVideoMode(This,videoMode,supported) ) 
+
+#define IBMDSwitcher_v9_6_3_DoesVideoModeChangeRequireReconfiguration(This,videoMode,required)	\
+    ( (This)->lpVtbl -> DoesVideoModeChangeRequireReconfiguration(This,videoMode,required) ) 
+
+#define IBMDSwitcher_v9_6_3_GetMethodForDownConvertedSD(This,method)	\
+    ( (This)->lpVtbl -> GetMethodForDownConvertedSD(This,method) ) 
+
+#define IBMDSwitcher_v9_6_3_SetMethodForDownConvertedSD(This,method)	\
+    ( (This)->lpVtbl -> SetMethodForDownConvertedSD(This,method) ) 
+
+#define IBMDSwitcher_v9_6_3_GetDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode)	\
+    ( (This)->lpVtbl -> GetDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode) ) 
+
+#define IBMDSwitcher_v9_6_3_SetDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode)	\
+    ( (This)->lpVtbl -> SetDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode) ) 
+
+#define IBMDSwitcher_v9_6_3_DoesSupportDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode,supported)	\
+    ( (This)->lpVtbl -> DoesSupportDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode,supported) ) 
+
+#define IBMDSwitcher_v9_6_3_GetMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode)	\
+    ( (This)->lpVtbl -> GetMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode) ) 
+
+#define IBMDSwitcher_v9_6_3_SetMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode)	\
+    ( (This)->lpVtbl -> SetMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode) ) 
+
+#define IBMDSwitcher_v9_6_3_DoesSupportMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode,supported)	\
+    ( (This)->lpVtbl -> DoesSupportMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode,supported) ) 
+
+#define IBMDSwitcher_v9_6_3_Get3GSDIOutputLevel(This,outputLevel)	\
+    ( (This)->lpVtbl -> Get3GSDIOutputLevel(This,outputLevel) ) 
+
+#define IBMDSwitcher_v9_6_3_Set3GSDIOutputLevel(This,outputLevel)	\
+    ( (This)->lpVtbl -> Set3GSDIOutputLevel(This,outputLevel) ) 
+
+#define IBMDSwitcher_v9_6_3_DoesSupportColorimetrySetting(This,supported)	\
+    ( (This)->lpVtbl -> DoesSupportColorimetrySetting(This,supported) ) 
+
+#define IBMDSwitcher_v9_6_3_GetColorimetryMode(This,colorimetry)	\
+    ( (This)->lpVtbl -> GetColorimetryMode(This,colorimetry) ) 
+
+#define IBMDSwitcher_v9_6_3_SetColorimetryMode(This,colorimetry)	\
+    ( (This)->lpVtbl -> SetColorimetryMode(This,colorimetry) ) 
+
+#define IBMDSwitcher_v9_6_3_GetPowerStatus(This,powerStatus)	\
+    ( (This)->lpVtbl -> GetPowerStatus(This,powerStatus) ) 
+
+#define IBMDSwitcher_v9_6_3_GetTimeCode(This,hours,minutes,seconds,frames,dropFrame)	\
+    ( (This)->lpVtbl -> GetTimeCode(This,hours,minutes,seconds,frames,dropFrame) ) 
+
+#define IBMDSwitcher_v9_6_3_SetTimeCode(This,hours,minutes,seconds,frames)	\
+    ( (This)->lpVtbl -> SetTimeCode(This,hours,minutes,seconds,frames) ) 
+
+#define IBMDSwitcher_v9_6_3_RequestTimeCode(This)	\
+    ( (This)->lpVtbl -> RequestTimeCode(This) ) 
+
+#define IBMDSwitcher_v9_6_3_GetTimeCodeLocked(This,timeCodeLocked)	\
+    ( (This)->lpVtbl -> GetTimeCodeLocked(This,timeCodeLocked) ) 
+
+#define IBMDSwitcher_v9_6_3_GetTimeCodeExternal(This,timeCodeExternal)	\
+    ( (This)->lpVtbl -> GetTimeCodeExternal(This,timeCodeExternal) ) 
+
+#define IBMDSwitcher_v9_6_3_GetTimeCodeMode(This,timeCodeMode)	\
+    ( (This)->lpVtbl -> GetTimeCodeMode(This,timeCodeMode) ) 
+
+#define IBMDSwitcher_v9_6_3_SetTimeCodeMode(This,timeCodeMode)	\
+    ( (This)->lpVtbl -> SetTimeCodeMode(This,timeCodeMode) ) 
+
+#define IBMDSwitcher_v9_6_3_GetAreOutputsConfigurable(This,configurable)	\
+    ( (This)->lpVtbl -> GetAreOutputsConfigurable(This,configurable) ) 
+
+#define IBMDSwitcher_v9_6_3_GetSuperSourceCascade(This,cascade)	\
+    ( (This)->lpVtbl -> GetSuperSourceCascade(This,cascade) ) 
+
+#define IBMDSwitcher_v9_6_3_SetSuperSourceCascade(This,cascade)	\
+    ( (This)->lpVtbl -> SetSuperSourceCascade(This,cascade) ) 
+
+#define IBMDSwitcher_v9_6_3_SuspendStreaming(This,durationMs)	\
+    ( (This)->lpVtbl -> SuspendStreaming(This,durationMs) ) 
+
+#define IBMDSwitcher_v9_6_3_AllowStreamingToResume(This)	\
+    ( (This)->lpVtbl -> AllowStreamingToResume(This) ) 
+
+#define IBMDSwitcher_v9_6_3_DoesSupportAutoVideoMode(This,supported)	\
+    ( (This)->lpVtbl -> DoesSupportAutoVideoMode(This,supported) ) 
+
+#define IBMDSwitcher_v9_6_3_GetAutoVideoMode(This,enabled)	\
+    ( (This)->lpVtbl -> GetAutoVideoMode(This,enabled) ) 
+
+#define IBMDSwitcher_v9_6_3_GetAutoVideoModeDetected(This,detected)	\
+    ( (This)->lpVtbl -> GetAutoVideoModeDetected(This,detected) ) 
+
+#define IBMDSwitcher_v9_6_3_SetAutoVideoMode(This,enabled)	\
+    ( (This)->lpVtbl -> SetAutoVideoMode(This,enabled) ) 
+
+#define IBMDSwitcher_v9_6_3_DoesSupportFadeToBlackEnabledSetting(This,supported)	\
+    ( (This)->lpVtbl -> DoesSupportFadeToBlackEnabledSetting(This,supported) ) 
+
+#define IBMDSwitcher_v9_6_3_GetFadeToBlackEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> GetFadeToBlackEnabled(This,enabled) ) 
+
+#define IBMDSwitcher_v9_6_3_SetFadeToBlackEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> SetFadeToBlackEnabled(This,enabled) ) 
+
+#define IBMDSwitcher_v9_6_3_CreateIterator(This,iid,ppv)	\
+    ( (This)->lpVtbl -> CreateIterator(This,iid,ppv) ) 
+
+#define IBMDSwitcher_v9_6_3_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcher_v9_6_3_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcher_v9_6_3_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherDiscovery_v9_6_3_INTERFACE_DEFINED__
+#define __IBMDSwitcherDiscovery_v9_6_3_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherDiscovery_v9_6_3 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherDiscovery_v9_6_3;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("7F10848C-A281-43B4-94F6-2E1B388600D8")
+    IBMDSwitcherDiscovery_v9_6_3 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE ConnectTo( 
+            /* [in] */ BSTR deviceAddress,
+            /* [out] */ IBMDSwitcher_v9_6_3 **switcherDevice,
+            /* [out] */ BMDSwitcherConnectToFailure *failReason) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherDiscovery_v9_6_3Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherDiscovery_v9_6_3 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherDiscovery_v9_6_3 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherDiscovery_v9_6_3 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherDiscovery_v9_6_3, ConnectTo)
+        HRESULT ( STDMETHODCALLTYPE *ConnectTo )( 
+            IBMDSwitcherDiscovery_v9_6_3 * This,
+            /* [in] */ BSTR deviceAddress,
+            /* [out] */ IBMDSwitcher_v9_6_3 **switcherDevice,
+            /* [out] */ BMDSwitcherConnectToFailure *failReason);
+        
+        END_INTERFACE
+    } IBMDSwitcherDiscovery_v9_6_3Vtbl;
+
+    interface IBMDSwitcherDiscovery_v9_6_3
+    {
+        CONST_VTBL struct IBMDSwitcherDiscovery_v9_6_3Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherDiscovery_v9_6_3_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherDiscovery_v9_6_3_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherDiscovery_v9_6_3_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherDiscovery_v9_6_3_ConnectTo(This,deviceAddress,switcherDevice,failReason)	\
+    ( (This)->lpVtbl -> ConnectTo(This,deviceAddress,switcherDevice,failReason) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherDiscovery_v9_6_3_INTERFACE_DEFINED__ */
+
+
+EXTERN_C const CLSID CLSID_CBMDSwitcherDiscovery_v9_6_3;
+
+#ifdef __cplusplus
+
+class DECLSPEC_UUID("80FE9CCE-1DC9-4BA7-A45A-8297A04F0350")
+CBMDSwitcherDiscovery_v9_6_3;
+#endif
+
+#ifndef __IBMDSwitcher_v9_8_3_INTERFACE_DEFINED__
+#define __IBMDSwitcher_v9_8_3_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcher_v9_8_3 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcher_v9_8_3;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("5054C164-9E2A-40EF-AC22-6D07341D0ECC")
+    IBMDSwitcher_v9_8_3 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE GetProductName( 
+            /* [out] */ BSTR *productName) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetVideoMode( 
+            /* [out] */ BMDSwitcherVideoMode *videoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode videoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode videoMode,
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesVideoModeChangeRequireReconfiguration( 
+            /* [in] */ BMDSwitcherVideoMode videoMode,
+            /* [out] */ BOOL *required) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetMethodForDownConvertedSD( 
+            /* [out] */ BMDSwitcherDownConversionMethod *method) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetMethodForDownConvertedSD( 
+            /* [in] */ BMDSwitcherDownConversionMethod method) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetDownConvertedHDVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [out] */ BMDSwitcherVideoMode *downConvertedHDVideoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetDownConvertedHDVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode downConvertedHDVideoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportDownConvertedHDVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode downConvertedHDVideoMode,
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetMultiViewVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [out] */ BMDSwitcherVideoMode *multiviewVideoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetMultiViewVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode multiviewVideoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportMultiViewVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode multiviewVideoMode,
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE Get3GSDIOutputLevel( 
+            /* [out] */ BMDSwitcher3GSDIOutputLevel *outputLevel) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE Set3GSDIOutputLevel( 
+            /* [in] */ BMDSwitcher3GSDIOutputLevel outputLevel) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportColorimetrySetting( 
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetColorimetryMode( 
+            /* [out] */ BMDSwitcherColorimetryMode *colorimetry) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetColorimetryMode( 
+            /* [in] */ BMDSwitcherColorimetryMode colorimetry) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetPowerStatus( 
+            /* [out] */ BMDSwitcherPowerStatus *powerStatus) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTimeCode( 
+            /* [out] */ unsigned char *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames,
+            /* [out] */ BOOL *dropFrame) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetTimeCode( 
+            /* [in] */ unsigned char hours,
+            /* [in] */ unsigned char minutes,
+            /* [in] */ unsigned char seconds,
+            /* [in] */ unsigned char frames) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RequestTimeCode( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTimeCodeLocked( 
+            /* [out] */ BOOL *timeCodeLocked) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTimeCodeExternal( 
+            /* [out] */ BOOL *timeCodeExternal) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTimeCodeMode( 
+            /* [out] */ BMDSwitcherTimeCodeMode *timeCodeMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetTimeCodeMode( 
+            /* [in] */ BMDSwitcherTimeCodeMode timeCodeMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAreOutputsConfigurable( 
+            /* [out] */ BOOL *configurable) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetSuperSourceCascade( 
+            /* [out] */ BOOL *cascade) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetSuperSourceCascade( 
+            /* [in] */ BOOL cascade) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SuspendStreaming( 
+            /* [in] */ unsigned int durationMs) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AllowStreamingToResume( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportAutoVideoMode( 
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAutoVideoMode( 
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAutoVideoModeDetected( 
+            /* [out] */ BOOL *detected) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetAutoVideoMode( 
+            /* [in] */ BOOL enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportFadeToBlackEnabledSetting( 
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetFadeToBlackEnabled( 
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetFadeToBlackEnabled( 
+            /* [in] */ BOOL enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportDskTallyOverride( 
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetDskTallyOverrideEnabled( 
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetDskTallyOverrideEnabled( 
+            /* [in] */ BOOL enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CreateIterator( 
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcher_v9_8_3Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcher_v9_8_3 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcher_v9_8_3 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, GetProductName)
+        HRESULT ( STDMETHODCALLTYPE *GetProductName )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [out] */ BSTR *productName);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, GetVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *GetVideoMode )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [out] */ BMDSwitcherVideoMode *videoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, SetVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *SetVideoMode )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [in] */ BMDSwitcherVideoMode videoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, DoesSupportVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportVideoMode )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [in] */ BMDSwitcherVideoMode videoMode,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, DoesVideoModeChangeRequireReconfiguration)
+        HRESULT ( STDMETHODCALLTYPE *DoesVideoModeChangeRequireReconfiguration )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [in] */ BMDSwitcherVideoMode videoMode,
+            /* [out] */ BOOL *required);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, GetMethodForDownConvertedSD)
+        HRESULT ( STDMETHODCALLTYPE *GetMethodForDownConvertedSD )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [out] */ BMDSwitcherDownConversionMethod *method);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, SetMethodForDownConvertedSD)
+        HRESULT ( STDMETHODCALLTYPE *SetMethodForDownConvertedSD )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [in] */ BMDSwitcherDownConversionMethod method);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, GetDownConvertedHDVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *GetDownConvertedHDVideoMode )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [out] */ BMDSwitcherVideoMode *downConvertedHDVideoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, SetDownConvertedHDVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *SetDownConvertedHDVideoMode )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode downConvertedHDVideoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, DoesSupportDownConvertedHDVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportDownConvertedHDVideoMode )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode downConvertedHDVideoMode,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, GetMultiViewVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *GetMultiViewVideoMode )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [out] */ BMDSwitcherVideoMode *multiviewVideoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, SetMultiViewVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *SetMultiViewVideoMode )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode multiviewVideoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, DoesSupportMultiViewVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportMultiViewVideoMode )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode multiviewVideoMode,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, Get3GSDIOutputLevel)
+        HRESULT ( STDMETHODCALLTYPE *Get3GSDIOutputLevel )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [out] */ BMDSwitcher3GSDIOutputLevel *outputLevel);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, Set3GSDIOutputLevel)
+        HRESULT ( STDMETHODCALLTYPE *Set3GSDIOutputLevel )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [in] */ BMDSwitcher3GSDIOutputLevel outputLevel);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, DoesSupportColorimetrySetting)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportColorimetrySetting )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, GetColorimetryMode)
+        HRESULT ( STDMETHODCALLTYPE *GetColorimetryMode )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [out] */ BMDSwitcherColorimetryMode *colorimetry);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, SetColorimetryMode)
+        HRESULT ( STDMETHODCALLTYPE *SetColorimetryMode )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [in] */ BMDSwitcherColorimetryMode colorimetry);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, GetPowerStatus)
+        HRESULT ( STDMETHODCALLTYPE *GetPowerStatus )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [out] */ BMDSwitcherPowerStatus *powerStatus);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, GetTimeCode)
+        HRESULT ( STDMETHODCALLTYPE *GetTimeCode )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [out] */ unsigned char *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames,
+            /* [out] */ BOOL *dropFrame);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, SetTimeCode)
+        HRESULT ( STDMETHODCALLTYPE *SetTimeCode )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [in] */ unsigned char hours,
+            /* [in] */ unsigned char minutes,
+            /* [in] */ unsigned char seconds,
+            /* [in] */ unsigned char frames);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, RequestTimeCode)
+        HRESULT ( STDMETHODCALLTYPE *RequestTimeCode )( 
+            IBMDSwitcher_v9_8_3 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, GetTimeCodeLocked)
+        HRESULT ( STDMETHODCALLTYPE *GetTimeCodeLocked )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [out] */ BOOL *timeCodeLocked);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, GetTimeCodeExternal)
+        HRESULT ( STDMETHODCALLTYPE *GetTimeCodeExternal )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [out] */ BOOL *timeCodeExternal);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, GetTimeCodeMode)
+        HRESULT ( STDMETHODCALLTYPE *GetTimeCodeMode )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [out] */ BMDSwitcherTimeCodeMode *timeCodeMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, SetTimeCodeMode)
+        HRESULT ( STDMETHODCALLTYPE *SetTimeCodeMode )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [in] */ BMDSwitcherTimeCodeMode timeCodeMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, GetAreOutputsConfigurable)
+        HRESULT ( STDMETHODCALLTYPE *GetAreOutputsConfigurable )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [out] */ BOOL *configurable);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, GetSuperSourceCascade)
+        HRESULT ( STDMETHODCALLTYPE *GetSuperSourceCascade )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [out] */ BOOL *cascade);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, SetSuperSourceCascade)
+        HRESULT ( STDMETHODCALLTYPE *SetSuperSourceCascade )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [in] */ BOOL cascade);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, SuspendStreaming)
+        HRESULT ( STDMETHODCALLTYPE *SuspendStreaming )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [in] */ unsigned int durationMs);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, AllowStreamingToResume)
+        HRESULT ( STDMETHODCALLTYPE *AllowStreamingToResume )( 
+            IBMDSwitcher_v9_8_3 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, DoesSupportAutoVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportAutoVideoMode )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, GetAutoVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *GetAutoVideoMode )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, GetAutoVideoModeDetected)
+        HRESULT ( STDMETHODCALLTYPE *GetAutoVideoModeDetected )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [out] */ BOOL *detected);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, SetAutoVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *SetAutoVideoMode )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [in] */ BOOL enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, DoesSupportFadeToBlackEnabledSetting)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportFadeToBlackEnabledSetting )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, GetFadeToBlackEnabled)
+        HRESULT ( STDMETHODCALLTYPE *GetFadeToBlackEnabled )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, SetFadeToBlackEnabled)
+        HRESULT ( STDMETHODCALLTYPE *SetFadeToBlackEnabled )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [in] */ BOOL enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, DoesSupportDskTallyOverride)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportDskTallyOverride )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, GetDskTallyOverrideEnabled)
+        HRESULT ( STDMETHODCALLTYPE *GetDskTallyOverrideEnabled )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, SetDskTallyOverrideEnabled)
+        HRESULT ( STDMETHODCALLTYPE *SetDskTallyOverrideEnabled )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [in] */ BOOL enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, CreateIterator)
+        HRESULT ( STDMETHODCALLTYPE *CreateIterator )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [in] */ IBMDSwitcherCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v9_8_3, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcher_v9_8_3 * This,
+            /* [in] */ IBMDSwitcherCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcher_v9_8_3Vtbl;
+
+    interface IBMDSwitcher_v9_8_3
+    {
+        CONST_VTBL struct IBMDSwitcher_v9_8_3Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcher_v9_8_3_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcher_v9_8_3_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcher_v9_8_3_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcher_v9_8_3_GetProductName(This,productName)	\
+    ( (This)->lpVtbl -> GetProductName(This,productName) ) 
+
+#define IBMDSwitcher_v9_8_3_GetVideoMode(This,videoMode)	\
+    ( (This)->lpVtbl -> GetVideoMode(This,videoMode) ) 
+
+#define IBMDSwitcher_v9_8_3_SetVideoMode(This,videoMode)	\
+    ( (This)->lpVtbl -> SetVideoMode(This,videoMode) ) 
+
+#define IBMDSwitcher_v9_8_3_DoesSupportVideoMode(This,videoMode,supported)	\
+    ( (This)->lpVtbl -> DoesSupportVideoMode(This,videoMode,supported) ) 
+
+#define IBMDSwitcher_v9_8_3_DoesVideoModeChangeRequireReconfiguration(This,videoMode,required)	\
+    ( (This)->lpVtbl -> DoesVideoModeChangeRequireReconfiguration(This,videoMode,required) ) 
+
+#define IBMDSwitcher_v9_8_3_GetMethodForDownConvertedSD(This,method)	\
+    ( (This)->lpVtbl -> GetMethodForDownConvertedSD(This,method) ) 
+
+#define IBMDSwitcher_v9_8_3_SetMethodForDownConvertedSD(This,method)	\
+    ( (This)->lpVtbl -> SetMethodForDownConvertedSD(This,method) ) 
+
+#define IBMDSwitcher_v9_8_3_GetDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode)	\
+    ( (This)->lpVtbl -> GetDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode) ) 
+
+#define IBMDSwitcher_v9_8_3_SetDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode)	\
+    ( (This)->lpVtbl -> SetDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode) ) 
+
+#define IBMDSwitcher_v9_8_3_DoesSupportDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode,supported)	\
+    ( (This)->lpVtbl -> DoesSupportDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode,supported) ) 
+
+#define IBMDSwitcher_v9_8_3_GetMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode)	\
+    ( (This)->lpVtbl -> GetMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode) ) 
+
+#define IBMDSwitcher_v9_8_3_SetMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode)	\
+    ( (This)->lpVtbl -> SetMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode) ) 
+
+#define IBMDSwitcher_v9_8_3_DoesSupportMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode,supported)	\
+    ( (This)->lpVtbl -> DoesSupportMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode,supported) ) 
+
+#define IBMDSwitcher_v9_8_3_Get3GSDIOutputLevel(This,outputLevel)	\
+    ( (This)->lpVtbl -> Get3GSDIOutputLevel(This,outputLevel) ) 
+
+#define IBMDSwitcher_v9_8_3_Set3GSDIOutputLevel(This,outputLevel)	\
+    ( (This)->lpVtbl -> Set3GSDIOutputLevel(This,outputLevel) ) 
+
+#define IBMDSwitcher_v9_8_3_DoesSupportColorimetrySetting(This,supported)	\
+    ( (This)->lpVtbl -> DoesSupportColorimetrySetting(This,supported) ) 
+
+#define IBMDSwitcher_v9_8_3_GetColorimetryMode(This,colorimetry)	\
+    ( (This)->lpVtbl -> GetColorimetryMode(This,colorimetry) ) 
+
+#define IBMDSwitcher_v9_8_3_SetColorimetryMode(This,colorimetry)	\
+    ( (This)->lpVtbl -> SetColorimetryMode(This,colorimetry) ) 
+
+#define IBMDSwitcher_v9_8_3_GetPowerStatus(This,powerStatus)	\
+    ( (This)->lpVtbl -> GetPowerStatus(This,powerStatus) ) 
+
+#define IBMDSwitcher_v9_8_3_GetTimeCode(This,hours,minutes,seconds,frames,dropFrame)	\
+    ( (This)->lpVtbl -> GetTimeCode(This,hours,minutes,seconds,frames,dropFrame) ) 
+
+#define IBMDSwitcher_v9_8_3_SetTimeCode(This,hours,minutes,seconds,frames)	\
+    ( (This)->lpVtbl -> SetTimeCode(This,hours,minutes,seconds,frames) ) 
+
+#define IBMDSwitcher_v9_8_3_RequestTimeCode(This)	\
+    ( (This)->lpVtbl -> RequestTimeCode(This) ) 
+
+#define IBMDSwitcher_v9_8_3_GetTimeCodeLocked(This,timeCodeLocked)	\
+    ( (This)->lpVtbl -> GetTimeCodeLocked(This,timeCodeLocked) ) 
+
+#define IBMDSwitcher_v9_8_3_GetTimeCodeExternal(This,timeCodeExternal)	\
+    ( (This)->lpVtbl -> GetTimeCodeExternal(This,timeCodeExternal) ) 
+
+#define IBMDSwitcher_v9_8_3_GetTimeCodeMode(This,timeCodeMode)	\
+    ( (This)->lpVtbl -> GetTimeCodeMode(This,timeCodeMode) ) 
+
+#define IBMDSwitcher_v9_8_3_SetTimeCodeMode(This,timeCodeMode)	\
+    ( (This)->lpVtbl -> SetTimeCodeMode(This,timeCodeMode) ) 
+
+#define IBMDSwitcher_v9_8_3_GetAreOutputsConfigurable(This,configurable)	\
+    ( (This)->lpVtbl -> GetAreOutputsConfigurable(This,configurable) ) 
+
+#define IBMDSwitcher_v9_8_3_GetSuperSourceCascade(This,cascade)	\
+    ( (This)->lpVtbl -> GetSuperSourceCascade(This,cascade) ) 
+
+#define IBMDSwitcher_v9_8_3_SetSuperSourceCascade(This,cascade)	\
+    ( (This)->lpVtbl -> SetSuperSourceCascade(This,cascade) ) 
+
+#define IBMDSwitcher_v9_8_3_SuspendStreaming(This,durationMs)	\
+    ( (This)->lpVtbl -> SuspendStreaming(This,durationMs) ) 
+
+#define IBMDSwitcher_v9_8_3_AllowStreamingToResume(This)	\
+    ( (This)->lpVtbl -> AllowStreamingToResume(This) ) 
+
+#define IBMDSwitcher_v9_8_3_DoesSupportAutoVideoMode(This,supported)	\
+    ( (This)->lpVtbl -> DoesSupportAutoVideoMode(This,supported) ) 
+
+#define IBMDSwitcher_v9_8_3_GetAutoVideoMode(This,enabled)	\
+    ( (This)->lpVtbl -> GetAutoVideoMode(This,enabled) ) 
+
+#define IBMDSwitcher_v9_8_3_GetAutoVideoModeDetected(This,detected)	\
+    ( (This)->lpVtbl -> GetAutoVideoModeDetected(This,detected) ) 
+
+#define IBMDSwitcher_v9_8_3_SetAutoVideoMode(This,enabled)	\
+    ( (This)->lpVtbl -> SetAutoVideoMode(This,enabled) ) 
+
+#define IBMDSwitcher_v9_8_3_DoesSupportFadeToBlackEnabledSetting(This,supported)	\
+    ( (This)->lpVtbl -> DoesSupportFadeToBlackEnabledSetting(This,supported) ) 
+
+#define IBMDSwitcher_v9_8_3_GetFadeToBlackEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> GetFadeToBlackEnabled(This,enabled) ) 
+
+#define IBMDSwitcher_v9_8_3_SetFadeToBlackEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> SetFadeToBlackEnabled(This,enabled) ) 
+
+#define IBMDSwitcher_v9_8_3_DoesSupportDskTallyOverride(This,supported)	\
+    ( (This)->lpVtbl -> DoesSupportDskTallyOverride(This,supported) ) 
+
+#define IBMDSwitcher_v9_8_3_GetDskTallyOverrideEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> GetDskTallyOverrideEnabled(This,enabled) ) 
+
+#define IBMDSwitcher_v9_8_3_SetDskTallyOverrideEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> SetDskTallyOverrideEnabled(This,enabled) ) 
+
+#define IBMDSwitcher_v9_8_3_CreateIterator(This,iid,ppv)	\
+    ( (This)->lpVtbl -> CreateIterator(This,iid,ppv) ) 
+
+#define IBMDSwitcher_v9_8_3_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcher_v9_8_3_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcher_v9_8_3_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherDiscovery_v9_8_3_INTERFACE_DEFINED__
+#define __IBMDSwitcherDiscovery_v9_8_3_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherDiscovery_v9_8_3 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherDiscovery_v9_8_3;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("83C30ED4-4314-4C81-B1E3-23C518D6D8BD")
+    IBMDSwitcherDiscovery_v9_8_3 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE ConnectTo( 
+            /* [in] */ BSTR deviceAddress,
+            /* [out] */ IBMDSwitcher_v9_8_3 **switcherDevice,
+            /* [out] */ BMDSwitcherConnectToFailure *failReason) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherDiscovery_v9_8_3Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherDiscovery_v9_8_3 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherDiscovery_v9_8_3 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherDiscovery_v9_8_3 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherDiscovery_v9_8_3, ConnectTo)
+        HRESULT ( STDMETHODCALLTYPE *ConnectTo )( 
+            IBMDSwitcherDiscovery_v9_8_3 * This,
+            /* [in] */ BSTR deviceAddress,
+            /* [out] */ IBMDSwitcher_v9_8_3 **switcherDevice,
+            /* [out] */ BMDSwitcherConnectToFailure *failReason);
+        
+        END_INTERFACE
+    } IBMDSwitcherDiscovery_v9_8_3Vtbl;
+
+    interface IBMDSwitcherDiscovery_v9_8_3
+    {
+        CONST_VTBL struct IBMDSwitcherDiscovery_v9_8_3Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherDiscovery_v9_8_3_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherDiscovery_v9_8_3_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherDiscovery_v9_8_3_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherDiscovery_v9_8_3_ConnectTo(This,deviceAddress,switcherDevice,failReason)	\
+    ( (This)->lpVtbl -> ConnectTo(This,deviceAddress,switcherDevice,failReason) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherDiscovery_v9_8_3_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherMixEffectBlock_v9_8_3_INTERFACE_DEFINED__
+#define __IBMDSwitcherMixEffectBlock_v9_8_3_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherMixEffectBlock_v9_8_3 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherMixEffectBlock_v9_8_3;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("6604B7AD-A814-46B2-8C69-C1C38815419A")
+    IBMDSwitcherMixEffectBlock_v9_8_3 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE GetProgramInput( 
+            /* [out] */ BMDSwitcherInputId *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetProgramInput( 
+            /* [in] */ BMDSwitcherInputId value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetPreviewInput( 
+            /* [out] */ BMDSwitcherInputId *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetPreviewInput( 
+            /* [in] */ BMDSwitcherInputId value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetPreviewLive( 
+            /* [out] */ BOOL *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetPreviewTransition( 
+            /* [out] */ BOOL *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetPreviewTransition( 
+            /* [in] */ BOOL value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE PerformAutoTransition( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE PerformCut( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetInTransition( 
+            /* [out] */ BOOL *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTransitionPosition( 
+            /* [out] */ double *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetTransitionPosition( 
+            /* [in] */ double value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTransitionFramesRemaining( 
+            /* [out] */ unsigned int *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE PerformFadeToBlack( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetFadeToBlackRate( 
+            /* [out] */ unsigned int *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetFadeToBlackRate( 
+            /* [in] */ unsigned int value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetFadeToBlackFramesRemaining( 
+            /* [out] */ unsigned int *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetFadeToBlackFullyBlack( 
+            /* [out] */ BOOL *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetFadeToBlackFullyBlack( 
+            /* [in] */ BOOL value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetInFadeToBlack( 
+            /* [out] */ BOOL *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetFadeToBlackInTransition( 
+            /* [out] */ BOOL *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetInputAvailabilityMask( 
+            /* [out] */ BMDSwitcherInputAvailability *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CreateIterator( 
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherMixEffectBlockCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherMixEffectBlockCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherMixEffectBlock_v9_8_3Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v9_8_3, GetProgramInput)
+        HRESULT ( STDMETHODCALLTYPE *GetProgramInput )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This,
+            /* [out] */ BMDSwitcherInputId *value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v9_8_3, SetProgramInput)
+        HRESULT ( STDMETHODCALLTYPE *SetProgramInput )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This,
+            /* [in] */ BMDSwitcherInputId value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v9_8_3, GetPreviewInput)
+        HRESULT ( STDMETHODCALLTYPE *GetPreviewInput )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This,
+            /* [out] */ BMDSwitcherInputId *value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v9_8_3, SetPreviewInput)
+        HRESULT ( STDMETHODCALLTYPE *SetPreviewInput )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This,
+            /* [in] */ BMDSwitcherInputId value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v9_8_3, GetPreviewLive)
+        HRESULT ( STDMETHODCALLTYPE *GetPreviewLive )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This,
+            /* [out] */ BOOL *value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v9_8_3, GetPreviewTransition)
+        HRESULT ( STDMETHODCALLTYPE *GetPreviewTransition )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This,
+            /* [out] */ BOOL *value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v9_8_3, SetPreviewTransition)
+        HRESULT ( STDMETHODCALLTYPE *SetPreviewTransition )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This,
+            /* [in] */ BOOL value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v9_8_3, PerformAutoTransition)
+        HRESULT ( STDMETHODCALLTYPE *PerformAutoTransition )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v9_8_3, PerformCut)
+        HRESULT ( STDMETHODCALLTYPE *PerformCut )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v9_8_3, GetInTransition)
+        HRESULT ( STDMETHODCALLTYPE *GetInTransition )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This,
+            /* [out] */ BOOL *value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v9_8_3, GetTransitionPosition)
+        HRESULT ( STDMETHODCALLTYPE *GetTransitionPosition )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This,
+            /* [out] */ double *value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v9_8_3, SetTransitionPosition)
+        HRESULT ( STDMETHODCALLTYPE *SetTransitionPosition )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This,
+            /* [in] */ double value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v9_8_3, GetTransitionFramesRemaining)
+        HRESULT ( STDMETHODCALLTYPE *GetTransitionFramesRemaining )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This,
+            /* [out] */ unsigned int *value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v9_8_3, PerformFadeToBlack)
+        HRESULT ( STDMETHODCALLTYPE *PerformFadeToBlack )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v9_8_3, GetFadeToBlackRate)
+        HRESULT ( STDMETHODCALLTYPE *GetFadeToBlackRate )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This,
+            /* [out] */ unsigned int *value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v9_8_3, SetFadeToBlackRate)
+        HRESULT ( STDMETHODCALLTYPE *SetFadeToBlackRate )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This,
+            /* [in] */ unsigned int value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v9_8_3, GetFadeToBlackFramesRemaining)
+        HRESULT ( STDMETHODCALLTYPE *GetFadeToBlackFramesRemaining )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This,
+            /* [out] */ unsigned int *value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v9_8_3, GetFadeToBlackFullyBlack)
+        HRESULT ( STDMETHODCALLTYPE *GetFadeToBlackFullyBlack )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This,
+            /* [out] */ BOOL *value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v9_8_3, SetFadeToBlackFullyBlack)
+        HRESULT ( STDMETHODCALLTYPE *SetFadeToBlackFullyBlack )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This,
+            /* [in] */ BOOL value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v9_8_3, GetInFadeToBlack)
+        HRESULT ( STDMETHODCALLTYPE *GetInFadeToBlack )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This,
+            /* [out] */ BOOL *value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v9_8_3, GetFadeToBlackInTransition)
+        HRESULT ( STDMETHODCALLTYPE *GetFadeToBlackInTransition )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This,
+            /* [out] */ BOOL *value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v9_8_3, GetInputAvailabilityMask)
+        HRESULT ( STDMETHODCALLTYPE *GetInputAvailabilityMask )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This,
+            /* [out] */ BMDSwitcherInputAvailability *value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v9_8_3, CreateIterator)
+        HRESULT ( STDMETHODCALLTYPE *CreateIterator )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This,
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v9_8_3, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This,
+            /* [in] */ IBMDSwitcherMixEffectBlockCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v9_8_3, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcherMixEffectBlock_v9_8_3 * This,
+            /* [in] */ IBMDSwitcherMixEffectBlockCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcherMixEffectBlock_v9_8_3Vtbl;
+
+    interface IBMDSwitcherMixEffectBlock_v9_8_3
+    {
+        CONST_VTBL struct IBMDSwitcherMixEffectBlock_v9_8_3Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_GetProgramInput(This,value)	\
+    ( (This)->lpVtbl -> GetProgramInput(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_SetProgramInput(This,value)	\
+    ( (This)->lpVtbl -> SetProgramInput(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_GetPreviewInput(This,value)	\
+    ( (This)->lpVtbl -> GetPreviewInput(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_SetPreviewInput(This,value)	\
+    ( (This)->lpVtbl -> SetPreviewInput(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_GetPreviewLive(This,value)	\
+    ( (This)->lpVtbl -> GetPreviewLive(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_GetPreviewTransition(This,value)	\
+    ( (This)->lpVtbl -> GetPreviewTransition(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_SetPreviewTransition(This,value)	\
+    ( (This)->lpVtbl -> SetPreviewTransition(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_PerformAutoTransition(This)	\
+    ( (This)->lpVtbl -> PerformAutoTransition(This) ) 
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_PerformCut(This)	\
+    ( (This)->lpVtbl -> PerformCut(This) ) 
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_GetInTransition(This,value)	\
+    ( (This)->lpVtbl -> GetInTransition(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_GetTransitionPosition(This,value)	\
+    ( (This)->lpVtbl -> GetTransitionPosition(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_SetTransitionPosition(This,value)	\
+    ( (This)->lpVtbl -> SetTransitionPosition(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_GetTransitionFramesRemaining(This,value)	\
+    ( (This)->lpVtbl -> GetTransitionFramesRemaining(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_PerformFadeToBlack(This)	\
+    ( (This)->lpVtbl -> PerformFadeToBlack(This) ) 
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_GetFadeToBlackRate(This,value)	\
+    ( (This)->lpVtbl -> GetFadeToBlackRate(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_SetFadeToBlackRate(This,value)	\
+    ( (This)->lpVtbl -> SetFadeToBlackRate(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_GetFadeToBlackFramesRemaining(This,value)	\
+    ( (This)->lpVtbl -> GetFadeToBlackFramesRemaining(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_GetFadeToBlackFullyBlack(This,value)	\
+    ( (This)->lpVtbl -> GetFadeToBlackFullyBlack(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_SetFadeToBlackFullyBlack(This,value)	\
+    ( (This)->lpVtbl -> SetFadeToBlackFullyBlack(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_GetInFadeToBlack(This,value)	\
+    ( (This)->lpVtbl -> GetInFadeToBlack(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_GetFadeToBlackInTransition(This,value)	\
+    ( (This)->lpVtbl -> GetFadeToBlackInTransition(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_GetInputAvailabilityMask(This,value)	\
+    ( (This)->lpVtbl -> GetInputAvailabilityMask(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_CreateIterator(This,iid,ppv)	\
+    ( (This)->lpVtbl -> CreateIterator(This,iid,ppv) ) 
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcherMixEffectBlock_v9_8_3_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherMixEffectBlock_v9_8_3_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherMixEffectBlockIterator_v9_8_3_INTERFACE_DEFINED__
+#define __IBMDSwitcherMixEffectBlockIterator_v9_8_3_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherMixEffectBlockIterator_v9_8_3 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherMixEffectBlockIterator_v9_8_3;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("EA8D1E06-4A59-47EF-AF68-C7F074A35FE9")
+    IBMDSwitcherMixEffectBlockIterator_v9_8_3 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE Next( 
+            /* [out] */ IBMDSwitcherMixEffectBlock_v9_8_3 **mixEffectBlock) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherMixEffectBlockIterator_v9_8_3Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherMixEffectBlockIterator_v9_8_3 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherMixEffectBlockIterator_v9_8_3 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherMixEffectBlockIterator_v9_8_3 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlockIterator_v9_8_3, Next)
+        HRESULT ( STDMETHODCALLTYPE *Next )( 
+            IBMDSwitcherMixEffectBlockIterator_v9_8_3 * This,
+            /* [out] */ IBMDSwitcherMixEffectBlock_v9_8_3 **mixEffectBlock);
+        
+        END_INTERFACE
+    } IBMDSwitcherMixEffectBlockIterator_v9_8_3Vtbl;
+
+    interface IBMDSwitcherMixEffectBlockIterator_v9_8_3
+    {
+        CONST_VTBL struct IBMDSwitcherMixEffectBlockIterator_v9_8_3Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherMixEffectBlockIterator_v9_8_3_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherMixEffectBlockIterator_v9_8_3_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherMixEffectBlockIterator_v9_8_3_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherMixEffectBlockIterator_v9_8_3_Next(This,mixEffectBlock)	\
+    ( (This)->lpVtbl -> Next(This,mixEffectBlock) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherMixEffectBlockIterator_v9_8_3_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherInputAux_v9_8_3_INTERFACE_DEFINED__
+#define __IBMDSwitcherInputAux_v9_8_3_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherInputAux_v9_8_3 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherInputAux_v9_8_3;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("52C745A8-89B1-449A-A149-C43F5108DAE7")
+    IBMDSwitcherInputAux_v9_8_3 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE GetInputSource( 
+            /* [out] */ BMDSwitcherInputId *input) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetInputSource( 
+            /* [in] */ BMDSwitcherInputId input) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetInputAvailabilityMask( 
+            /* [out] */ BMDSwitcherInputAvailability *availabilityMask) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherInputAuxCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherInputAuxCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherInputAux_v9_8_3Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherInputAux_v9_8_3 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherInputAux_v9_8_3 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherInputAux_v9_8_3 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInputAux_v9_8_3, GetInputSource)
+        HRESULT ( STDMETHODCALLTYPE *GetInputSource )( 
+            IBMDSwitcherInputAux_v9_8_3 * This,
+            /* [out] */ BMDSwitcherInputId *input);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInputAux_v9_8_3, SetInputSource)
+        HRESULT ( STDMETHODCALLTYPE *SetInputSource )( 
+            IBMDSwitcherInputAux_v9_8_3 * This,
+            /* [in] */ BMDSwitcherInputId input);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInputAux_v9_8_3, GetInputAvailabilityMask)
+        HRESULT ( STDMETHODCALLTYPE *GetInputAvailabilityMask )( 
+            IBMDSwitcherInputAux_v9_8_3 * This,
+            /* [out] */ BMDSwitcherInputAvailability *availabilityMask);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInputAux_v9_8_3, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcherInputAux_v9_8_3 * This,
+            /* [in] */ IBMDSwitcherInputAuxCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherInputAux_v9_8_3, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcherInputAux_v9_8_3 * This,
+            /* [in] */ IBMDSwitcherInputAuxCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcherInputAux_v9_8_3Vtbl;
+
+    interface IBMDSwitcherInputAux_v9_8_3
+    {
+        CONST_VTBL struct IBMDSwitcherInputAux_v9_8_3Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherInputAux_v9_8_3_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherInputAux_v9_8_3_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherInputAux_v9_8_3_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherInputAux_v9_8_3_GetInputSource(This,input)	\
+    ( (This)->lpVtbl -> GetInputSource(This,input) ) 
+
+#define IBMDSwitcherInputAux_v9_8_3_SetInputSource(This,input)	\
+    ( (This)->lpVtbl -> SetInputSource(This,input) ) 
+
+#define IBMDSwitcherInputAux_v9_8_3_GetInputAvailabilityMask(This,availabilityMask)	\
+    ( (This)->lpVtbl -> GetInputAvailabilityMask(This,availabilityMask) ) 
+
+#define IBMDSwitcherInputAux_v9_8_3_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcherInputAux_v9_8_3_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherInputAux_v9_8_3_INTERFACE_DEFINED__ */
+
+
+EXTERN_C const CLSID CLSID_CBMDSwitcherDiscovery_v9_8_3;
+
+#ifdef __cplusplus
+
+class DECLSPEC_UUID("B8C0BA7E-BDED-4B73-96A8-266AF1BC2D7A")
+CBMDSwitcherDiscovery_v9_8_3;
+#endif
+
+#ifndef __IBMDSwitcherFairlightAnalogAudioInput_v10_0_INTERFACE_DEFINED__
+#define __IBMDSwitcherFairlightAnalogAudioInput_v10_0_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherFairlightAnalogAudioInput_v10_0 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherFairlightAnalogAudioInput_v10_0;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("7103C039-96F5-46C0-B2AF-A7FFFFFBB4F2")
+    IBMDSwitcherFairlightAnalogAudioInput_v10_0 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE GetSupportedInputLevels( 
+            /* [out] */ BMDSwitcherFairlightAudioAnalogInputLevel *levels) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetInputLevel( 
+            /* [out] */ BMDSwitcherFairlightAudioAnalogInputLevel *level) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetInputLevel( 
+            /* [in] */ BMDSwitcherFairlightAudioAnalogInputLevel level) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetSupportedMicPowerModes( 
+            /* [out] */ BMDSwitcherFairlightAudioAnalogInputMicPowerMode *powerModes) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetMicPowerMode( 
+            /* [out] */ BMDSwitcherFairlightAudioAnalogInputMicPowerMode *powerMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetMicPowerMode( 
+            /* [in] */ BMDSwitcherFairlightAudioAnalogInputMicPowerMode powerMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherFairlightAnalogAudioInputCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherFairlightAnalogAudioInputCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherFairlightAnalogAudioInput_v10_0Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherFairlightAnalogAudioInput_v10_0 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherFairlightAnalogAudioInput_v10_0 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherFairlightAnalogAudioInput_v10_0 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherFairlightAnalogAudioInput_v10_0, GetSupportedInputLevels)
+        HRESULT ( STDMETHODCALLTYPE *GetSupportedInputLevels )( 
+            IBMDSwitcherFairlightAnalogAudioInput_v10_0 * This,
+            /* [out] */ BMDSwitcherFairlightAudioAnalogInputLevel *levels);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherFairlightAnalogAudioInput_v10_0, GetInputLevel)
+        HRESULT ( STDMETHODCALLTYPE *GetInputLevel )( 
+            IBMDSwitcherFairlightAnalogAudioInput_v10_0 * This,
+            /* [out] */ BMDSwitcherFairlightAudioAnalogInputLevel *level);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherFairlightAnalogAudioInput_v10_0, SetInputLevel)
+        HRESULT ( STDMETHODCALLTYPE *SetInputLevel )( 
+            IBMDSwitcherFairlightAnalogAudioInput_v10_0 * This,
+            /* [in] */ BMDSwitcherFairlightAudioAnalogInputLevel level);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherFairlightAnalogAudioInput_v10_0, GetSupportedMicPowerModes)
+        HRESULT ( STDMETHODCALLTYPE *GetSupportedMicPowerModes )( 
+            IBMDSwitcherFairlightAnalogAudioInput_v10_0 * This,
+            /* [out] */ BMDSwitcherFairlightAudioAnalogInputMicPowerMode *powerModes);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherFairlightAnalogAudioInput_v10_0, GetMicPowerMode)
+        HRESULT ( STDMETHODCALLTYPE *GetMicPowerMode )( 
+            IBMDSwitcherFairlightAnalogAudioInput_v10_0 * This,
+            /* [out] */ BMDSwitcherFairlightAudioAnalogInputMicPowerMode *powerMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherFairlightAnalogAudioInput_v10_0, SetMicPowerMode)
+        HRESULT ( STDMETHODCALLTYPE *SetMicPowerMode )( 
+            IBMDSwitcherFairlightAnalogAudioInput_v10_0 * This,
+            /* [in] */ BMDSwitcherFairlightAudioAnalogInputMicPowerMode powerMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherFairlightAnalogAudioInput_v10_0, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcherFairlightAnalogAudioInput_v10_0 * This,
+            /* [in] */ IBMDSwitcherFairlightAnalogAudioInputCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherFairlightAnalogAudioInput_v10_0, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcherFairlightAnalogAudioInput_v10_0 * This,
+            /* [in] */ IBMDSwitcherFairlightAnalogAudioInputCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcherFairlightAnalogAudioInput_v10_0Vtbl;
+
+    interface IBMDSwitcherFairlightAnalogAudioInput_v10_0
+    {
+        CONST_VTBL struct IBMDSwitcherFairlightAnalogAudioInput_v10_0Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherFairlightAnalogAudioInput_v10_0_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherFairlightAnalogAudioInput_v10_0_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherFairlightAnalogAudioInput_v10_0_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherFairlightAnalogAudioInput_v10_0_GetSupportedInputLevels(This,levels)	\
+    ( (This)->lpVtbl -> GetSupportedInputLevels(This,levels) ) 
+
+#define IBMDSwitcherFairlightAnalogAudioInput_v10_0_GetInputLevel(This,level)	\
+    ( (This)->lpVtbl -> GetInputLevel(This,level) ) 
+
+#define IBMDSwitcherFairlightAnalogAudioInput_v10_0_SetInputLevel(This,level)	\
+    ( (This)->lpVtbl -> SetInputLevel(This,level) ) 
+
+#define IBMDSwitcherFairlightAnalogAudioInput_v10_0_GetSupportedMicPowerModes(This,powerModes)	\
+    ( (This)->lpVtbl -> GetSupportedMicPowerModes(This,powerModes) ) 
+
+#define IBMDSwitcherFairlightAnalogAudioInput_v10_0_GetMicPowerMode(This,powerMode)	\
+    ( (This)->lpVtbl -> GetMicPowerMode(This,powerMode) ) 
+
+#define IBMDSwitcherFairlightAnalogAudioInput_v10_0_SetMicPowerMode(This,powerMode)	\
+    ( (This)->lpVtbl -> SetMicPowerMode(This,powerMode) ) 
+
+#define IBMDSwitcherFairlightAnalogAudioInput_v10_0_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcherFairlightAnalogAudioInput_v10_0_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherFairlightAnalogAudioInput_v10_0_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcher_v10_1_1_INTERFACE_DEFINED__
+#define __IBMDSwitcher_v10_1_1_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcher_v10_1_1 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcher_v10_1_1;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("FD979282-9281-4FDC-8C1F-012F3FB12245")
+    IBMDSwitcher_v10_1_1 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE GetProductName( 
+            /* [out] */ BSTR *productName) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetVideoMode( 
+            /* [out] */ BMDSwitcherVideoMode *videoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode videoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode videoMode,
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesVideoModeChangeRequireReconfiguration( 
+            /* [in] */ BMDSwitcherVideoMode videoMode,
+            /* [out] */ BOOL *required) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetMethodForDownConvertedSD( 
+            /* [out] */ BMDSwitcherDownConversionMethod *method) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetMethodForDownConvertedSD( 
+            /* [in] */ BMDSwitcherDownConversionMethod method) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetDownConvertedHDVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [out] */ BMDSwitcherVideoMode *downConvertedHDVideoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetDownConvertedHDVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode downConvertedHDVideoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportDownConvertedHDVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode downConvertedHDVideoMode,
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetMultiViewVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [out] */ BMDSwitcherVideoMode *multiviewVideoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetMultiViewVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode multiviewVideoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportMultiViewVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode multiviewVideoMode,
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE Get3GSDIOutputLevel( 
+            /* [out] */ BMDSwitcher3GSDIOutputLevel *outputLevel) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE Set3GSDIOutputLevel( 
+            /* [in] */ BMDSwitcher3GSDIOutputLevel outputLevel) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportColorimetrySetting( 
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetColorimetryMode( 
+            /* [out] */ BMDSwitcherColorimetryMode *colorimetry) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetColorimetryMode( 
+            /* [in] */ BMDSwitcherColorimetryMode colorimetry) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetPowerStatus( 
+            /* [out] */ BMDSwitcherPowerStatus *powerStatus) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTimeCode( 
+            /* [out] */ unsigned char *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames,
+            /* [out] */ BOOL *dropFrame) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetTimeCode( 
+            /* [in] */ unsigned char hours,
+            /* [in] */ unsigned char minutes,
+            /* [in] */ unsigned char seconds,
+            /* [in] */ unsigned char frames) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RequestTimeCode( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTimeCodeLocked( 
+            /* [out] */ BOOL *timeCodeLocked) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTimeCodeExternal( 
+            /* [out] */ BOOL *timeCodeExternal) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTimeCodeMode( 
+            /* [out] */ BMDSwitcherTimeCodeMode *timeCodeMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetTimeCodeMode( 
+            /* [in] */ BMDSwitcherTimeCodeMode timeCodeMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAreOutputsConfigurable( 
+            /* [out] */ BOOL *configurable) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetSuperSourceCascade( 
+            /* [out] */ BOOL *cascade) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetSuperSourceCascade( 
+            /* [in] */ BOOL cascade) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SuspendStreaming( 
+            /* [in] */ unsigned int durationMs) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AllowStreamingToResume( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportAutoVideoMode( 
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAutoVideoMode( 
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAutoVideoModeDetected( 
+            /* [out] */ BOOL *detected) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetAutoVideoMode( 
+            /* [in] */ BOOL enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportFadeToBlackEnabledSetting( 
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetFadeToBlackEnabled( 
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetFadeToBlackEnabled( 
+            /* [in] */ BOOL enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportDskTallyOverride( 
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetDskTallyOverrideEnabled( 
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetDskTallyOverrideEnabled( 
+            /* [in] */ BOOL enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportTallyConfig( 
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CreateIterator( 
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcher_v10_1_1Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcher_v10_1_1 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcher_v10_1_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, GetProductName)
+        HRESULT ( STDMETHODCALLTYPE *GetProductName )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [out] */ BSTR *productName);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, GetVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *GetVideoMode )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [out] */ BMDSwitcherVideoMode *videoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, SetVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *SetVideoMode )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [in] */ BMDSwitcherVideoMode videoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, DoesSupportVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportVideoMode )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [in] */ BMDSwitcherVideoMode videoMode,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, DoesVideoModeChangeRequireReconfiguration)
+        HRESULT ( STDMETHODCALLTYPE *DoesVideoModeChangeRequireReconfiguration )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [in] */ BMDSwitcherVideoMode videoMode,
+            /* [out] */ BOOL *required);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, GetMethodForDownConvertedSD)
+        HRESULT ( STDMETHODCALLTYPE *GetMethodForDownConvertedSD )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [out] */ BMDSwitcherDownConversionMethod *method);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, SetMethodForDownConvertedSD)
+        HRESULT ( STDMETHODCALLTYPE *SetMethodForDownConvertedSD )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [in] */ BMDSwitcherDownConversionMethod method);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, GetDownConvertedHDVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *GetDownConvertedHDVideoMode )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [out] */ BMDSwitcherVideoMode *downConvertedHDVideoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, SetDownConvertedHDVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *SetDownConvertedHDVideoMode )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode downConvertedHDVideoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, DoesSupportDownConvertedHDVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportDownConvertedHDVideoMode )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode downConvertedHDVideoMode,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, GetMultiViewVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *GetMultiViewVideoMode )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [out] */ BMDSwitcherVideoMode *multiviewVideoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, SetMultiViewVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *SetMultiViewVideoMode )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode multiviewVideoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, DoesSupportMultiViewVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportMultiViewVideoMode )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode multiviewVideoMode,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, Get3GSDIOutputLevel)
+        HRESULT ( STDMETHODCALLTYPE *Get3GSDIOutputLevel )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [out] */ BMDSwitcher3GSDIOutputLevel *outputLevel);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, Set3GSDIOutputLevel)
+        HRESULT ( STDMETHODCALLTYPE *Set3GSDIOutputLevel )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [in] */ BMDSwitcher3GSDIOutputLevel outputLevel);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, DoesSupportColorimetrySetting)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportColorimetrySetting )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, GetColorimetryMode)
+        HRESULT ( STDMETHODCALLTYPE *GetColorimetryMode )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [out] */ BMDSwitcherColorimetryMode *colorimetry);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, SetColorimetryMode)
+        HRESULT ( STDMETHODCALLTYPE *SetColorimetryMode )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [in] */ BMDSwitcherColorimetryMode colorimetry);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, GetPowerStatus)
+        HRESULT ( STDMETHODCALLTYPE *GetPowerStatus )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [out] */ BMDSwitcherPowerStatus *powerStatus);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, GetTimeCode)
+        HRESULT ( STDMETHODCALLTYPE *GetTimeCode )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [out] */ unsigned char *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames,
+            /* [out] */ BOOL *dropFrame);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, SetTimeCode)
+        HRESULT ( STDMETHODCALLTYPE *SetTimeCode )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [in] */ unsigned char hours,
+            /* [in] */ unsigned char minutes,
+            /* [in] */ unsigned char seconds,
+            /* [in] */ unsigned char frames);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, RequestTimeCode)
+        HRESULT ( STDMETHODCALLTYPE *RequestTimeCode )( 
+            IBMDSwitcher_v10_1_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, GetTimeCodeLocked)
+        HRESULT ( STDMETHODCALLTYPE *GetTimeCodeLocked )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [out] */ BOOL *timeCodeLocked);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, GetTimeCodeExternal)
+        HRESULT ( STDMETHODCALLTYPE *GetTimeCodeExternal )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [out] */ BOOL *timeCodeExternal);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, GetTimeCodeMode)
+        HRESULT ( STDMETHODCALLTYPE *GetTimeCodeMode )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [out] */ BMDSwitcherTimeCodeMode *timeCodeMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, SetTimeCodeMode)
+        HRESULT ( STDMETHODCALLTYPE *SetTimeCodeMode )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [in] */ BMDSwitcherTimeCodeMode timeCodeMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, GetAreOutputsConfigurable)
+        HRESULT ( STDMETHODCALLTYPE *GetAreOutputsConfigurable )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [out] */ BOOL *configurable);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, GetSuperSourceCascade)
+        HRESULT ( STDMETHODCALLTYPE *GetSuperSourceCascade )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [out] */ BOOL *cascade);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, SetSuperSourceCascade)
+        HRESULT ( STDMETHODCALLTYPE *SetSuperSourceCascade )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [in] */ BOOL cascade);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, SuspendStreaming)
+        HRESULT ( STDMETHODCALLTYPE *SuspendStreaming )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [in] */ unsigned int durationMs);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, AllowStreamingToResume)
+        HRESULT ( STDMETHODCALLTYPE *AllowStreamingToResume )( 
+            IBMDSwitcher_v10_1_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, DoesSupportAutoVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportAutoVideoMode )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, GetAutoVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *GetAutoVideoMode )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, GetAutoVideoModeDetected)
+        HRESULT ( STDMETHODCALLTYPE *GetAutoVideoModeDetected )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [out] */ BOOL *detected);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, SetAutoVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *SetAutoVideoMode )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [in] */ BOOL enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, DoesSupportFadeToBlackEnabledSetting)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportFadeToBlackEnabledSetting )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, GetFadeToBlackEnabled)
+        HRESULT ( STDMETHODCALLTYPE *GetFadeToBlackEnabled )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, SetFadeToBlackEnabled)
+        HRESULT ( STDMETHODCALLTYPE *SetFadeToBlackEnabled )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [in] */ BOOL enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, DoesSupportDskTallyOverride)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportDskTallyOverride )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, GetDskTallyOverrideEnabled)
+        HRESULT ( STDMETHODCALLTYPE *GetDskTallyOverrideEnabled )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, SetDskTallyOverrideEnabled)
+        HRESULT ( STDMETHODCALLTYPE *SetDskTallyOverrideEnabled )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [in] */ BOOL enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, DoesSupportTallyConfig)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportTallyConfig )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, CreateIterator)
+        HRESULT ( STDMETHODCALLTYPE *CreateIterator )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [in] */ IBMDSwitcherCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_1_1, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcher_v10_1_1 * This,
+            /* [in] */ IBMDSwitcherCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcher_v10_1_1Vtbl;
+
+    interface IBMDSwitcher_v10_1_1
+    {
+        CONST_VTBL struct IBMDSwitcher_v10_1_1Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcher_v10_1_1_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcher_v10_1_1_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcher_v10_1_1_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcher_v10_1_1_GetProductName(This,productName)	\
+    ( (This)->lpVtbl -> GetProductName(This,productName) ) 
+
+#define IBMDSwitcher_v10_1_1_GetVideoMode(This,videoMode)	\
+    ( (This)->lpVtbl -> GetVideoMode(This,videoMode) ) 
+
+#define IBMDSwitcher_v10_1_1_SetVideoMode(This,videoMode)	\
+    ( (This)->lpVtbl -> SetVideoMode(This,videoMode) ) 
+
+#define IBMDSwitcher_v10_1_1_DoesSupportVideoMode(This,videoMode,supported)	\
+    ( (This)->lpVtbl -> DoesSupportVideoMode(This,videoMode,supported) ) 
+
+#define IBMDSwitcher_v10_1_1_DoesVideoModeChangeRequireReconfiguration(This,videoMode,required)	\
+    ( (This)->lpVtbl -> DoesVideoModeChangeRequireReconfiguration(This,videoMode,required) ) 
+
+#define IBMDSwitcher_v10_1_1_GetMethodForDownConvertedSD(This,method)	\
+    ( (This)->lpVtbl -> GetMethodForDownConvertedSD(This,method) ) 
+
+#define IBMDSwitcher_v10_1_1_SetMethodForDownConvertedSD(This,method)	\
+    ( (This)->lpVtbl -> SetMethodForDownConvertedSD(This,method) ) 
+
+#define IBMDSwitcher_v10_1_1_GetDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode)	\
+    ( (This)->lpVtbl -> GetDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode) ) 
+
+#define IBMDSwitcher_v10_1_1_SetDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode)	\
+    ( (This)->lpVtbl -> SetDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode) ) 
+
+#define IBMDSwitcher_v10_1_1_DoesSupportDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode,supported)	\
+    ( (This)->lpVtbl -> DoesSupportDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode,supported) ) 
+
+#define IBMDSwitcher_v10_1_1_GetMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode)	\
+    ( (This)->lpVtbl -> GetMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode) ) 
+
+#define IBMDSwitcher_v10_1_1_SetMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode)	\
+    ( (This)->lpVtbl -> SetMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode) ) 
+
+#define IBMDSwitcher_v10_1_1_DoesSupportMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode,supported)	\
+    ( (This)->lpVtbl -> DoesSupportMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode,supported) ) 
+
+#define IBMDSwitcher_v10_1_1_Get3GSDIOutputLevel(This,outputLevel)	\
+    ( (This)->lpVtbl -> Get3GSDIOutputLevel(This,outputLevel) ) 
+
+#define IBMDSwitcher_v10_1_1_Set3GSDIOutputLevel(This,outputLevel)	\
+    ( (This)->lpVtbl -> Set3GSDIOutputLevel(This,outputLevel) ) 
+
+#define IBMDSwitcher_v10_1_1_DoesSupportColorimetrySetting(This,supported)	\
+    ( (This)->lpVtbl -> DoesSupportColorimetrySetting(This,supported) ) 
+
+#define IBMDSwitcher_v10_1_1_GetColorimetryMode(This,colorimetry)	\
+    ( (This)->lpVtbl -> GetColorimetryMode(This,colorimetry) ) 
+
+#define IBMDSwitcher_v10_1_1_SetColorimetryMode(This,colorimetry)	\
+    ( (This)->lpVtbl -> SetColorimetryMode(This,colorimetry) ) 
+
+#define IBMDSwitcher_v10_1_1_GetPowerStatus(This,powerStatus)	\
+    ( (This)->lpVtbl -> GetPowerStatus(This,powerStatus) ) 
+
+#define IBMDSwitcher_v10_1_1_GetTimeCode(This,hours,minutes,seconds,frames,dropFrame)	\
+    ( (This)->lpVtbl -> GetTimeCode(This,hours,minutes,seconds,frames,dropFrame) ) 
+
+#define IBMDSwitcher_v10_1_1_SetTimeCode(This,hours,minutes,seconds,frames)	\
+    ( (This)->lpVtbl -> SetTimeCode(This,hours,minutes,seconds,frames) ) 
+
+#define IBMDSwitcher_v10_1_1_RequestTimeCode(This)	\
+    ( (This)->lpVtbl -> RequestTimeCode(This) ) 
+
+#define IBMDSwitcher_v10_1_1_GetTimeCodeLocked(This,timeCodeLocked)	\
+    ( (This)->lpVtbl -> GetTimeCodeLocked(This,timeCodeLocked) ) 
+
+#define IBMDSwitcher_v10_1_1_GetTimeCodeExternal(This,timeCodeExternal)	\
+    ( (This)->lpVtbl -> GetTimeCodeExternal(This,timeCodeExternal) ) 
+
+#define IBMDSwitcher_v10_1_1_GetTimeCodeMode(This,timeCodeMode)	\
+    ( (This)->lpVtbl -> GetTimeCodeMode(This,timeCodeMode) ) 
+
+#define IBMDSwitcher_v10_1_1_SetTimeCodeMode(This,timeCodeMode)	\
+    ( (This)->lpVtbl -> SetTimeCodeMode(This,timeCodeMode) ) 
+
+#define IBMDSwitcher_v10_1_1_GetAreOutputsConfigurable(This,configurable)	\
+    ( (This)->lpVtbl -> GetAreOutputsConfigurable(This,configurable) ) 
+
+#define IBMDSwitcher_v10_1_1_GetSuperSourceCascade(This,cascade)	\
+    ( (This)->lpVtbl -> GetSuperSourceCascade(This,cascade) ) 
+
+#define IBMDSwitcher_v10_1_1_SetSuperSourceCascade(This,cascade)	\
+    ( (This)->lpVtbl -> SetSuperSourceCascade(This,cascade) ) 
+
+#define IBMDSwitcher_v10_1_1_SuspendStreaming(This,durationMs)	\
+    ( (This)->lpVtbl -> SuspendStreaming(This,durationMs) ) 
+
+#define IBMDSwitcher_v10_1_1_AllowStreamingToResume(This)	\
+    ( (This)->lpVtbl -> AllowStreamingToResume(This) ) 
+
+#define IBMDSwitcher_v10_1_1_DoesSupportAutoVideoMode(This,supported)	\
+    ( (This)->lpVtbl -> DoesSupportAutoVideoMode(This,supported) ) 
+
+#define IBMDSwitcher_v10_1_1_GetAutoVideoMode(This,enabled)	\
+    ( (This)->lpVtbl -> GetAutoVideoMode(This,enabled) ) 
+
+#define IBMDSwitcher_v10_1_1_GetAutoVideoModeDetected(This,detected)	\
+    ( (This)->lpVtbl -> GetAutoVideoModeDetected(This,detected) ) 
+
+#define IBMDSwitcher_v10_1_1_SetAutoVideoMode(This,enabled)	\
+    ( (This)->lpVtbl -> SetAutoVideoMode(This,enabled) ) 
+
+#define IBMDSwitcher_v10_1_1_DoesSupportFadeToBlackEnabledSetting(This,supported)	\
+    ( (This)->lpVtbl -> DoesSupportFadeToBlackEnabledSetting(This,supported) ) 
+
+#define IBMDSwitcher_v10_1_1_GetFadeToBlackEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> GetFadeToBlackEnabled(This,enabled) ) 
+
+#define IBMDSwitcher_v10_1_1_SetFadeToBlackEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> SetFadeToBlackEnabled(This,enabled) ) 
+
+#define IBMDSwitcher_v10_1_1_DoesSupportDskTallyOverride(This,supported)	\
+    ( (This)->lpVtbl -> DoesSupportDskTallyOverride(This,supported) ) 
+
+#define IBMDSwitcher_v10_1_1_GetDskTallyOverrideEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> GetDskTallyOverrideEnabled(This,enabled) ) 
+
+#define IBMDSwitcher_v10_1_1_SetDskTallyOverrideEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> SetDskTallyOverrideEnabled(This,enabled) ) 
+
+#define IBMDSwitcher_v10_1_1_DoesSupportTallyConfig(This,supported)	\
+    ( (This)->lpVtbl -> DoesSupportTallyConfig(This,supported) ) 
+
+#define IBMDSwitcher_v10_1_1_CreateIterator(This,iid,ppv)	\
+    ( (This)->lpVtbl -> CreateIterator(This,iid,ppv) ) 
+
+#define IBMDSwitcher_v10_1_1_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcher_v10_1_1_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcher_v10_1_1_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherDiscovery_v10_1_1_INTERFACE_DEFINED__
+#define __IBMDSwitcherDiscovery_v10_1_1_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherDiscovery_v10_1_1 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherDiscovery_v10_1_1;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("1EEE089A-5422-4A76-B068-F6EDCFBD3AC0")
+    IBMDSwitcherDiscovery_v10_1_1 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE ConnectTo( 
+            /* [in] */ BSTR deviceAddress,
+            /* [out] */ IBMDSwitcher_v10_1_1 **switcherDevice,
+            /* [out] */ BMDSwitcherConnectToFailure *failReason) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherDiscovery_v10_1_1Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherDiscovery_v10_1_1 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherDiscovery_v10_1_1 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherDiscovery_v10_1_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherDiscovery_v10_1_1, ConnectTo)
+        HRESULT ( STDMETHODCALLTYPE *ConnectTo )( 
+            IBMDSwitcherDiscovery_v10_1_1 * This,
+            /* [in] */ BSTR deviceAddress,
+            /* [out] */ IBMDSwitcher_v10_1_1 **switcherDevice,
+            /* [out] */ BMDSwitcherConnectToFailure *failReason);
+        
+        END_INTERFACE
+    } IBMDSwitcherDiscovery_v10_1_1Vtbl;
+
+    interface IBMDSwitcherDiscovery_v10_1_1
+    {
+        CONST_VTBL struct IBMDSwitcherDiscovery_v10_1_1Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherDiscovery_v10_1_1_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherDiscovery_v10_1_1_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherDiscovery_v10_1_1_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherDiscovery_v10_1_1_ConnectTo(This,deviceAddress,switcherDevice,failReason)	\
+    ( (This)->lpVtbl -> ConnectTo(This,deviceAddress,switcherDevice,failReason) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherDiscovery_v10_1_1_INTERFACE_DEFINED__ */
+
+
+EXTERN_C const CLSID CLSID_CBMDSwitcherDiscovery_v10_1_1;
+
+#ifdef __cplusplus
+
+class DECLSPEC_UUID("8A13D4FA-4801-48E3-BF68-442D63E34500")
+CBMDSwitcherDiscovery_v10_1_1;
+#endif
+
+#ifndef __IBMDSwitcher_v10_2_1_INTERFACE_DEFINED__
+#define __IBMDSwitcher_v10_2_1_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcher_v10_2_1 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcher_v10_2_1;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("814ADC33-3B5D-4540-9CA3-78C3F2FEF96D")
+    IBMDSwitcher_v10_2_1 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE GetProductName( 
+            /* [out] */ BSTR *productName) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetVideoMode( 
+            /* [out] */ BMDSwitcherVideoMode *videoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode videoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode videoMode,
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesVideoModeChangeRequireReconfiguration( 
+            /* [in] */ BMDSwitcherVideoMode videoMode,
+            /* [out] */ BOOL *required) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetMethodForDownConvertedSD( 
+            /* [out] */ BMDSwitcherDownConversionMethod *method) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetMethodForDownConvertedSD( 
+            /* [in] */ BMDSwitcherDownConversionMethod method) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetDownConvertedHDVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [out] */ BMDSwitcherVideoMode *downConvertedHDVideoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetDownConvertedHDVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode downConvertedHDVideoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportDownConvertedHDVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode downConvertedHDVideoMode,
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetMultiViewVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [out] */ BMDSwitcherVideoMode *multiviewVideoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetMultiViewVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode multiviewVideoMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportMultiViewVideoMode( 
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode multiviewVideoMode,
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE Get3GSDIOutputLevel( 
+            /* [out] */ BMDSwitcher3GSDIOutputLevel *outputLevel) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE Set3GSDIOutputLevel( 
+            /* [in] */ BMDSwitcher3GSDIOutputLevel outputLevel) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportColorimetrySetting( 
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetColorimetryMode( 
+            /* [out] */ BMDSwitcherColorimetryMode *colorimetry) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetColorimetryMode( 
+            /* [in] */ BMDSwitcherColorimetryMode colorimetry) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetPowerStatus( 
+            /* [out] */ BMDSwitcherPowerStatus *powerStatus) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTimeCode( 
+            /* [out] */ unsigned char *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames,
+            /* [out] */ BOOL *dropFrame) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetTimeCode( 
+            /* [in] */ unsigned char hours,
+            /* [in] */ unsigned char minutes,
+            /* [in] */ unsigned char seconds,
+            /* [in] */ unsigned char frames) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RequestTimeCode( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTimeCodeLocked( 
+            /* [out] */ BOOL *timeCodeLocked) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTimeCodeExternal( 
+            /* [out] */ BOOL *timeCodeExternal) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTimeCodeMode( 
+            /* [out] */ BMDSwitcherTimeCodeMode *timeCodeMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetTimeCodeMode( 
+            /* [in] */ BMDSwitcherTimeCodeMode timeCodeMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportTimecodeSdiOutputEnabledSetting( 
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTimecodeSdiOutputEnabled( 
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetTimecodeSdiOutputEnabled( 
+            /* [in] */ BOOL enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAreOutputsConfigurable( 
+            /* [out] */ BOOL *configurable) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetSuperSourceCascade( 
+            /* [out] */ BOOL *cascade) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetSuperSourceCascade( 
+            /* [in] */ BOOL cascade) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SuspendStreaming( 
+            /* [in] */ unsigned int durationMs) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AllowStreamingToResume( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportAutoVideoMode( 
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAutoVideoMode( 
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAutoVideoModeDetected( 
+            /* [out] */ BOOL *detected) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetAutoVideoMode( 
+            /* [in] */ BOOL enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportFadeToBlackEnabledSetting( 
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetFadeToBlackEnabled( 
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetFadeToBlackEnabled( 
+            /* [in] */ BOOL enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportDskTallyOverride( 
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetDskTallyOverrideEnabled( 
+            /* [out] */ BOOL *enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetDskTallyOverrideEnabled( 
+            /* [in] */ BOOL enabled) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE DoesSupportTallyConfig( 
+            /* [out] */ BOOL *supported) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CreateIterator( 
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcher_v10_2_1Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcher_v10_2_1 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcher_v10_2_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, GetProductName)
+        HRESULT ( STDMETHODCALLTYPE *GetProductName )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [out] */ BSTR *productName);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, GetVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *GetVideoMode )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [out] */ BMDSwitcherVideoMode *videoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, SetVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *SetVideoMode )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [in] */ BMDSwitcherVideoMode videoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, DoesSupportVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportVideoMode )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [in] */ BMDSwitcherVideoMode videoMode,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, DoesVideoModeChangeRequireReconfiguration)
+        HRESULT ( STDMETHODCALLTYPE *DoesVideoModeChangeRequireReconfiguration )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [in] */ BMDSwitcherVideoMode videoMode,
+            /* [out] */ BOOL *required);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, GetMethodForDownConvertedSD)
+        HRESULT ( STDMETHODCALLTYPE *GetMethodForDownConvertedSD )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [out] */ BMDSwitcherDownConversionMethod *method);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, SetMethodForDownConvertedSD)
+        HRESULT ( STDMETHODCALLTYPE *SetMethodForDownConvertedSD )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [in] */ BMDSwitcherDownConversionMethod method);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, GetDownConvertedHDVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *GetDownConvertedHDVideoMode )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [out] */ BMDSwitcherVideoMode *downConvertedHDVideoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, SetDownConvertedHDVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *SetDownConvertedHDVideoMode )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode downConvertedHDVideoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, DoesSupportDownConvertedHDVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportDownConvertedHDVideoMode )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode downConvertedHDVideoMode,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, GetMultiViewVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *GetMultiViewVideoMode )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [out] */ BMDSwitcherVideoMode *multiviewVideoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, SetMultiViewVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *SetMultiViewVideoMode )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode multiviewVideoMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, DoesSupportMultiViewVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportMultiViewVideoMode )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [in] */ BMDSwitcherVideoMode coreVideoMode,
+            /* [in] */ BMDSwitcherVideoMode multiviewVideoMode,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, Get3GSDIOutputLevel)
+        HRESULT ( STDMETHODCALLTYPE *Get3GSDIOutputLevel )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [out] */ BMDSwitcher3GSDIOutputLevel *outputLevel);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, Set3GSDIOutputLevel)
+        HRESULT ( STDMETHODCALLTYPE *Set3GSDIOutputLevel )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [in] */ BMDSwitcher3GSDIOutputLevel outputLevel);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, DoesSupportColorimetrySetting)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportColorimetrySetting )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, GetColorimetryMode)
+        HRESULT ( STDMETHODCALLTYPE *GetColorimetryMode )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [out] */ BMDSwitcherColorimetryMode *colorimetry);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, SetColorimetryMode)
+        HRESULT ( STDMETHODCALLTYPE *SetColorimetryMode )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [in] */ BMDSwitcherColorimetryMode colorimetry);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, GetPowerStatus)
+        HRESULT ( STDMETHODCALLTYPE *GetPowerStatus )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [out] */ BMDSwitcherPowerStatus *powerStatus);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, GetTimeCode)
+        HRESULT ( STDMETHODCALLTYPE *GetTimeCode )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [out] */ unsigned char *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames,
+            /* [out] */ BOOL *dropFrame);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, SetTimeCode)
+        HRESULT ( STDMETHODCALLTYPE *SetTimeCode )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [in] */ unsigned char hours,
+            /* [in] */ unsigned char minutes,
+            /* [in] */ unsigned char seconds,
+            /* [in] */ unsigned char frames);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, RequestTimeCode)
+        HRESULT ( STDMETHODCALLTYPE *RequestTimeCode )( 
+            IBMDSwitcher_v10_2_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, GetTimeCodeLocked)
+        HRESULT ( STDMETHODCALLTYPE *GetTimeCodeLocked )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [out] */ BOOL *timeCodeLocked);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, GetTimeCodeExternal)
+        HRESULT ( STDMETHODCALLTYPE *GetTimeCodeExternal )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [out] */ BOOL *timeCodeExternal);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, GetTimeCodeMode)
+        HRESULT ( STDMETHODCALLTYPE *GetTimeCodeMode )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [out] */ BMDSwitcherTimeCodeMode *timeCodeMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, SetTimeCodeMode)
+        HRESULT ( STDMETHODCALLTYPE *SetTimeCodeMode )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [in] */ BMDSwitcherTimeCodeMode timeCodeMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, DoesSupportTimecodeSdiOutputEnabledSetting)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportTimecodeSdiOutputEnabledSetting )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, GetTimecodeSdiOutputEnabled)
+        HRESULT ( STDMETHODCALLTYPE *GetTimecodeSdiOutputEnabled )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, SetTimecodeSdiOutputEnabled)
+        HRESULT ( STDMETHODCALLTYPE *SetTimecodeSdiOutputEnabled )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [in] */ BOOL enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, GetAreOutputsConfigurable)
+        HRESULT ( STDMETHODCALLTYPE *GetAreOutputsConfigurable )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [out] */ BOOL *configurable);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, GetSuperSourceCascade)
+        HRESULT ( STDMETHODCALLTYPE *GetSuperSourceCascade )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [out] */ BOOL *cascade);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, SetSuperSourceCascade)
+        HRESULT ( STDMETHODCALLTYPE *SetSuperSourceCascade )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [in] */ BOOL cascade);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, SuspendStreaming)
+        HRESULT ( STDMETHODCALLTYPE *SuspendStreaming )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [in] */ unsigned int durationMs);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, AllowStreamingToResume)
+        HRESULT ( STDMETHODCALLTYPE *AllowStreamingToResume )( 
+            IBMDSwitcher_v10_2_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, DoesSupportAutoVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportAutoVideoMode )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, GetAutoVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *GetAutoVideoMode )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, GetAutoVideoModeDetected)
+        HRESULT ( STDMETHODCALLTYPE *GetAutoVideoModeDetected )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [out] */ BOOL *detected);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, SetAutoVideoMode)
+        HRESULT ( STDMETHODCALLTYPE *SetAutoVideoMode )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [in] */ BOOL enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, DoesSupportFadeToBlackEnabledSetting)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportFadeToBlackEnabledSetting )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, GetFadeToBlackEnabled)
+        HRESULT ( STDMETHODCALLTYPE *GetFadeToBlackEnabled )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, SetFadeToBlackEnabled)
+        HRESULT ( STDMETHODCALLTYPE *SetFadeToBlackEnabled )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [in] */ BOOL enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, DoesSupportDskTallyOverride)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportDskTallyOverride )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, GetDskTallyOverrideEnabled)
+        HRESULT ( STDMETHODCALLTYPE *GetDskTallyOverrideEnabled )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [out] */ BOOL *enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, SetDskTallyOverrideEnabled)
+        HRESULT ( STDMETHODCALLTYPE *SetDskTallyOverrideEnabled )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [in] */ BOOL enabled);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, DoesSupportTallyConfig)
+        HRESULT ( STDMETHODCALLTYPE *DoesSupportTallyConfig )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [out] */ BOOL *supported);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, CreateIterator)
+        HRESULT ( STDMETHODCALLTYPE *CreateIterator )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [in] */ IBMDSwitcherCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcher_v10_2_1, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcher_v10_2_1 * This,
+            /* [in] */ IBMDSwitcherCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcher_v10_2_1Vtbl;
+
+    interface IBMDSwitcher_v10_2_1
+    {
+        CONST_VTBL struct IBMDSwitcher_v10_2_1Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcher_v10_2_1_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcher_v10_2_1_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcher_v10_2_1_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcher_v10_2_1_GetProductName(This,productName)	\
+    ( (This)->lpVtbl -> GetProductName(This,productName) ) 
+
+#define IBMDSwitcher_v10_2_1_GetVideoMode(This,videoMode)	\
+    ( (This)->lpVtbl -> GetVideoMode(This,videoMode) ) 
+
+#define IBMDSwitcher_v10_2_1_SetVideoMode(This,videoMode)	\
+    ( (This)->lpVtbl -> SetVideoMode(This,videoMode) ) 
+
+#define IBMDSwitcher_v10_2_1_DoesSupportVideoMode(This,videoMode,supported)	\
+    ( (This)->lpVtbl -> DoesSupportVideoMode(This,videoMode,supported) ) 
+
+#define IBMDSwitcher_v10_2_1_DoesVideoModeChangeRequireReconfiguration(This,videoMode,required)	\
+    ( (This)->lpVtbl -> DoesVideoModeChangeRequireReconfiguration(This,videoMode,required) ) 
+
+#define IBMDSwitcher_v10_2_1_GetMethodForDownConvertedSD(This,method)	\
+    ( (This)->lpVtbl -> GetMethodForDownConvertedSD(This,method) ) 
+
+#define IBMDSwitcher_v10_2_1_SetMethodForDownConvertedSD(This,method)	\
+    ( (This)->lpVtbl -> SetMethodForDownConvertedSD(This,method) ) 
+
+#define IBMDSwitcher_v10_2_1_GetDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode)	\
+    ( (This)->lpVtbl -> GetDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode) ) 
+
+#define IBMDSwitcher_v10_2_1_SetDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode)	\
+    ( (This)->lpVtbl -> SetDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode) ) 
+
+#define IBMDSwitcher_v10_2_1_DoesSupportDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode,supported)	\
+    ( (This)->lpVtbl -> DoesSupportDownConvertedHDVideoMode(This,coreVideoMode,downConvertedHDVideoMode,supported) ) 
+
+#define IBMDSwitcher_v10_2_1_GetMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode)	\
+    ( (This)->lpVtbl -> GetMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode) ) 
+
+#define IBMDSwitcher_v10_2_1_SetMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode)	\
+    ( (This)->lpVtbl -> SetMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode) ) 
+
+#define IBMDSwitcher_v10_2_1_DoesSupportMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode,supported)	\
+    ( (This)->lpVtbl -> DoesSupportMultiViewVideoMode(This,coreVideoMode,multiviewVideoMode,supported) ) 
+
+#define IBMDSwitcher_v10_2_1_Get3GSDIOutputLevel(This,outputLevel)	\
+    ( (This)->lpVtbl -> Get3GSDIOutputLevel(This,outputLevel) ) 
+
+#define IBMDSwitcher_v10_2_1_Set3GSDIOutputLevel(This,outputLevel)	\
+    ( (This)->lpVtbl -> Set3GSDIOutputLevel(This,outputLevel) ) 
+
+#define IBMDSwitcher_v10_2_1_DoesSupportColorimetrySetting(This,supported)	\
+    ( (This)->lpVtbl -> DoesSupportColorimetrySetting(This,supported) ) 
+
+#define IBMDSwitcher_v10_2_1_GetColorimetryMode(This,colorimetry)	\
+    ( (This)->lpVtbl -> GetColorimetryMode(This,colorimetry) ) 
+
+#define IBMDSwitcher_v10_2_1_SetColorimetryMode(This,colorimetry)	\
+    ( (This)->lpVtbl -> SetColorimetryMode(This,colorimetry) ) 
+
+#define IBMDSwitcher_v10_2_1_GetPowerStatus(This,powerStatus)	\
+    ( (This)->lpVtbl -> GetPowerStatus(This,powerStatus) ) 
+
+#define IBMDSwitcher_v10_2_1_GetTimeCode(This,hours,minutes,seconds,frames,dropFrame)	\
+    ( (This)->lpVtbl -> GetTimeCode(This,hours,minutes,seconds,frames,dropFrame) ) 
+
+#define IBMDSwitcher_v10_2_1_SetTimeCode(This,hours,minutes,seconds,frames)	\
+    ( (This)->lpVtbl -> SetTimeCode(This,hours,minutes,seconds,frames) ) 
+
+#define IBMDSwitcher_v10_2_1_RequestTimeCode(This)	\
+    ( (This)->lpVtbl -> RequestTimeCode(This) ) 
+
+#define IBMDSwitcher_v10_2_1_GetTimeCodeLocked(This,timeCodeLocked)	\
+    ( (This)->lpVtbl -> GetTimeCodeLocked(This,timeCodeLocked) ) 
+
+#define IBMDSwitcher_v10_2_1_GetTimeCodeExternal(This,timeCodeExternal)	\
+    ( (This)->lpVtbl -> GetTimeCodeExternal(This,timeCodeExternal) ) 
+
+#define IBMDSwitcher_v10_2_1_GetTimeCodeMode(This,timeCodeMode)	\
+    ( (This)->lpVtbl -> GetTimeCodeMode(This,timeCodeMode) ) 
+
+#define IBMDSwitcher_v10_2_1_SetTimeCodeMode(This,timeCodeMode)	\
+    ( (This)->lpVtbl -> SetTimeCodeMode(This,timeCodeMode) ) 
+
+#define IBMDSwitcher_v10_2_1_DoesSupportTimecodeSdiOutputEnabledSetting(This,supported)	\
+    ( (This)->lpVtbl -> DoesSupportTimecodeSdiOutputEnabledSetting(This,supported) ) 
+
+#define IBMDSwitcher_v10_2_1_GetTimecodeSdiOutputEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> GetTimecodeSdiOutputEnabled(This,enabled) ) 
+
+#define IBMDSwitcher_v10_2_1_SetTimecodeSdiOutputEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> SetTimecodeSdiOutputEnabled(This,enabled) ) 
+
+#define IBMDSwitcher_v10_2_1_GetAreOutputsConfigurable(This,configurable)	\
+    ( (This)->lpVtbl -> GetAreOutputsConfigurable(This,configurable) ) 
+
+#define IBMDSwitcher_v10_2_1_GetSuperSourceCascade(This,cascade)	\
+    ( (This)->lpVtbl -> GetSuperSourceCascade(This,cascade) ) 
+
+#define IBMDSwitcher_v10_2_1_SetSuperSourceCascade(This,cascade)	\
+    ( (This)->lpVtbl -> SetSuperSourceCascade(This,cascade) ) 
+
+#define IBMDSwitcher_v10_2_1_SuspendStreaming(This,durationMs)	\
+    ( (This)->lpVtbl -> SuspendStreaming(This,durationMs) ) 
+
+#define IBMDSwitcher_v10_2_1_AllowStreamingToResume(This)	\
+    ( (This)->lpVtbl -> AllowStreamingToResume(This) ) 
+
+#define IBMDSwitcher_v10_2_1_DoesSupportAutoVideoMode(This,supported)	\
+    ( (This)->lpVtbl -> DoesSupportAutoVideoMode(This,supported) ) 
+
+#define IBMDSwitcher_v10_2_1_GetAutoVideoMode(This,enabled)	\
+    ( (This)->lpVtbl -> GetAutoVideoMode(This,enabled) ) 
+
+#define IBMDSwitcher_v10_2_1_GetAutoVideoModeDetected(This,detected)	\
+    ( (This)->lpVtbl -> GetAutoVideoModeDetected(This,detected) ) 
+
+#define IBMDSwitcher_v10_2_1_SetAutoVideoMode(This,enabled)	\
+    ( (This)->lpVtbl -> SetAutoVideoMode(This,enabled) ) 
+
+#define IBMDSwitcher_v10_2_1_DoesSupportFadeToBlackEnabledSetting(This,supported)	\
+    ( (This)->lpVtbl -> DoesSupportFadeToBlackEnabledSetting(This,supported) ) 
+
+#define IBMDSwitcher_v10_2_1_GetFadeToBlackEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> GetFadeToBlackEnabled(This,enabled) ) 
+
+#define IBMDSwitcher_v10_2_1_SetFadeToBlackEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> SetFadeToBlackEnabled(This,enabled) ) 
+
+#define IBMDSwitcher_v10_2_1_DoesSupportDskTallyOverride(This,supported)	\
+    ( (This)->lpVtbl -> DoesSupportDskTallyOverride(This,supported) ) 
+
+#define IBMDSwitcher_v10_2_1_GetDskTallyOverrideEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> GetDskTallyOverrideEnabled(This,enabled) ) 
+
+#define IBMDSwitcher_v10_2_1_SetDskTallyOverrideEnabled(This,enabled)	\
+    ( (This)->lpVtbl -> SetDskTallyOverrideEnabled(This,enabled) ) 
+
+#define IBMDSwitcher_v10_2_1_DoesSupportTallyConfig(This,supported)	\
+    ( (This)->lpVtbl -> DoesSupportTallyConfig(This,supported) ) 
+
+#define IBMDSwitcher_v10_2_1_CreateIterator(This,iid,ppv)	\
+    ( (This)->lpVtbl -> CreateIterator(This,iid,ppv) ) 
+
+#define IBMDSwitcher_v10_2_1_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcher_v10_2_1_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcher_v10_2_1_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherDiscovery_v10_2_1_INTERFACE_DEFINED__
+#define __IBMDSwitcherDiscovery_v10_2_1_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherDiscovery_v10_2_1 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherDiscovery_v10_2_1;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("00EED297-E1B5-407A-AE96-6CB93D33B7F2")
+    IBMDSwitcherDiscovery_v10_2_1 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE ConnectTo( 
+            /* [in] */ BSTR deviceAddress,
+            /* [out] */ IBMDSwitcher_v10_2_1 **switcherDevice,
+            /* [out] */ BMDSwitcherConnectToFailure *failReason) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherDiscovery_v10_2_1Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherDiscovery_v10_2_1 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherDiscovery_v10_2_1 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherDiscovery_v10_2_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherDiscovery_v10_2_1, ConnectTo)
+        HRESULT ( STDMETHODCALLTYPE *ConnectTo )( 
+            IBMDSwitcherDiscovery_v10_2_1 * This,
+            /* [in] */ BSTR deviceAddress,
+            /* [out] */ IBMDSwitcher_v10_2_1 **switcherDevice,
+            /* [out] */ BMDSwitcherConnectToFailure *failReason);
+        
+        END_INTERFACE
+    } IBMDSwitcherDiscovery_v10_2_1Vtbl;
+
+    interface IBMDSwitcherDiscovery_v10_2_1
+    {
+        CONST_VTBL struct IBMDSwitcherDiscovery_v10_2_1Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherDiscovery_v10_2_1_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherDiscovery_v10_2_1_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherDiscovery_v10_2_1_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherDiscovery_v10_2_1_ConnectTo(This,deviceAddress,switcherDevice,failReason)	\
+    ( (This)->lpVtbl -> ConnectTo(This,deviceAddress,switcherDevice,failReason) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherDiscovery_v10_2_1_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherMixEffectBlock_v10_2_1_INTERFACE_DEFINED__
+#define __IBMDSwitcherMixEffectBlock_v10_2_1_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherMixEffectBlock_v10_2_1 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherMixEffectBlock_v10_2_1;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("1F0A8C19-B39B-4B50-800B-63BC459FE6D5")
+    IBMDSwitcherMixEffectBlock_v10_2_1 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE GetProgramInput( 
+            /* [out] */ BMDSwitcherInputId *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetProgramInput( 
+            /* [in] */ BMDSwitcherInputId value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetPreviewInput( 
+            /* [out] */ BMDSwitcherInputId *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetPreviewInput( 
+            /* [in] */ BMDSwitcherInputId value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetPreviewLive( 
+            /* [out] */ BOOL *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetPreviewTransition( 
+            /* [out] */ BOOL *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetPreviewTransition( 
+            /* [in] */ BOOL value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE PerformAutoTransition( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE PerformCut( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetInTransition( 
+            /* [out] */ BOOL *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTransitionPosition( 
+            /* [out] */ double *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetTransitionPosition( 
+            /* [in] */ double value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTransitionFramesRemaining( 
+            /* [out] */ unsigned int *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE PerformFadeToBlack( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetFadeToBlackRate( 
+            /* [out] */ unsigned int *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetFadeToBlackRate( 
+            /* [in] */ unsigned int value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetFadeToBlackFramesRemaining( 
+            /* [out] */ unsigned int *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetFadeToBlackFullyBlack( 
+            /* [out] */ BOOL *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetFadeToBlackFullyBlack( 
+            /* [in] */ BOOL value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetInFadeToBlack( 
+            /* [out] */ BOOL *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetFadeToBlackInTransition( 
+            /* [out] */ BOOL *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetInputAvailabilityMask( 
+            /* [out] */ BMDSwitcherInputAvailability *value) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetTallyConfig( 
+            /* [in] */ BMDSwitcherMixEffectBlockTallyEnabledFlags config) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTallyConfig( 
+            /* [out] */ BMDSwitcherMixEffectBlockTallyEnabledFlags *config) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CreateIterator( 
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherMixEffectBlockCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherMixEffectBlockCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherMixEffectBlock_v10_2_1Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v10_2_1, GetProgramInput)
+        HRESULT ( STDMETHODCALLTYPE *GetProgramInput )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This,
+            /* [out] */ BMDSwitcherInputId *value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v10_2_1, SetProgramInput)
+        HRESULT ( STDMETHODCALLTYPE *SetProgramInput )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This,
+            /* [in] */ BMDSwitcherInputId value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v10_2_1, GetPreviewInput)
+        HRESULT ( STDMETHODCALLTYPE *GetPreviewInput )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This,
+            /* [out] */ BMDSwitcherInputId *value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v10_2_1, SetPreviewInput)
+        HRESULT ( STDMETHODCALLTYPE *SetPreviewInput )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This,
+            /* [in] */ BMDSwitcherInputId value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v10_2_1, GetPreviewLive)
+        HRESULT ( STDMETHODCALLTYPE *GetPreviewLive )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This,
+            /* [out] */ BOOL *value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v10_2_1, GetPreviewTransition)
+        HRESULT ( STDMETHODCALLTYPE *GetPreviewTransition )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This,
+            /* [out] */ BOOL *value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v10_2_1, SetPreviewTransition)
+        HRESULT ( STDMETHODCALLTYPE *SetPreviewTransition )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This,
+            /* [in] */ BOOL value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v10_2_1, PerformAutoTransition)
+        HRESULT ( STDMETHODCALLTYPE *PerformAutoTransition )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v10_2_1, PerformCut)
+        HRESULT ( STDMETHODCALLTYPE *PerformCut )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v10_2_1, GetInTransition)
+        HRESULT ( STDMETHODCALLTYPE *GetInTransition )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This,
+            /* [out] */ BOOL *value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v10_2_1, GetTransitionPosition)
+        HRESULT ( STDMETHODCALLTYPE *GetTransitionPosition )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This,
+            /* [out] */ double *value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v10_2_1, SetTransitionPosition)
+        HRESULT ( STDMETHODCALLTYPE *SetTransitionPosition )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This,
+            /* [in] */ double value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v10_2_1, GetTransitionFramesRemaining)
+        HRESULT ( STDMETHODCALLTYPE *GetTransitionFramesRemaining )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This,
+            /* [out] */ unsigned int *value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v10_2_1, PerformFadeToBlack)
+        HRESULT ( STDMETHODCALLTYPE *PerformFadeToBlack )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v10_2_1, GetFadeToBlackRate)
+        HRESULT ( STDMETHODCALLTYPE *GetFadeToBlackRate )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This,
+            /* [out] */ unsigned int *value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v10_2_1, SetFadeToBlackRate)
+        HRESULT ( STDMETHODCALLTYPE *SetFadeToBlackRate )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This,
+            /* [in] */ unsigned int value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v10_2_1, GetFadeToBlackFramesRemaining)
+        HRESULT ( STDMETHODCALLTYPE *GetFadeToBlackFramesRemaining )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This,
+            /* [out] */ unsigned int *value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v10_2_1, GetFadeToBlackFullyBlack)
+        HRESULT ( STDMETHODCALLTYPE *GetFadeToBlackFullyBlack )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This,
+            /* [out] */ BOOL *value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v10_2_1, SetFadeToBlackFullyBlack)
+        HRESULT ( STDMETHODCALLTYPE *SetFadeToBlackFullyBlack )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This,
+            /* [in] */ BOOL value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v10_2_1, GetInFadeToBlack)
+        HRESULT ( STDMETHODCALLTYPE *GetInFadeToBlack )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This,
+            /* [out] */ BOOL *value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v10_2_1, GetFadeToBlackInTransition)
+        HRESULT ( STDMETHODCALLTYPE *GetFadeToBlackInTransition )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This,
+            /* [out] */ BOOL *value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v10_2_1, GetInputAvailabilityMask)
+        HRESULT ( STDMETHODCALLTYPE *GetInputAvailabilityMask )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This,
+            /* [out] */ BMDSwitcherInputAvailability *value);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v10_2_1, SetTallyConfig)
+        HRESULT ( STDMETHODCALLTYPE *SetTallyConfig )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This,
+            /* [in] */ BMDSwitcherMixEffectBlockTallyEnabledFlags config);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v10_2_1, GetTallyConfig)
+        HRESULT ( STDMETHODCALLTYPE *GetTallyConfig )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This,
+            /* [out] */ BMDSwitcherMixEffectBlockTallyEnabledFlags *config);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v10_2_1, CreateIterator)
+        HRESULT ( STDMETHODCALLTYPE *CreateIterator )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This,
+            /* [in] */ REFIID iid,
+            /* [out] */ LPVOID *ppv);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v10_2_1, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This,
+            /* [in] */ IBMDSwitcherMixEffectBlockCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlock_v10_2_1, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcherMixEffectBlock_v10_2_1 * This,
+            /* [in] */ IBMDSwitcherMixEffectBlockCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcherMixEffectBlock_v10_2_1Vtbl;
+
+    interface IBMDSwitcherMixEffectBlock_v10_2_1
+    {
+        CONST_VTBL struct IBMDSwitcherMixEffectBlock_v10_2_1Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_GetProgramInput(This,value)	\
+    ( (This)->lpVtbl -> GetProgramInput(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_SetProgramInput(This,value)	\
+    ( (This)->lpVtbl -> SetProgramInput(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_GetPreviewInput(This,value)	\
+    ( (This)->lpVtbl -> GetPreviewInput(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_SetPreviewInput(This,value)	\
+    ( (This)->lpVtbl -> SetPreviewInput(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_GetPreviewLive(This,value)	\
+    ( (This)->lpVtbl -> GetPreviewLive(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_GetPreviewTransition(This,value)	\
+    ( (This)->lpVtbl -> GetPreviewTransition(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_SetPreviewTransition(This,value)	\
+    ( (This)->lpVtbl -> SetPreviewTransition(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_PerformAutoTransition(This)	\
+    ( (This)->lpVtbl -> PerformAutoTransition(This) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_PerformCut(This)	\
+    ( (This)->lpVtbl -> PerformCut(This) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_GetInTransition(This,value)	\
+    ( (This)->lpVtbl -> GetInTransition(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_GetTransitionPosition(This,value)	\
+    ( (This)->lpVtbl -> GetTransitionPosition(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_SetTransitionPosition(This,value)	\
+    ( (This)->lpVtbl -> SetTransitionPosition(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_GetTransitionFramesRemaining(This,value)	\
+    ( (This)->lpVtbl -> GetTransitionFramesRemaining(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_PerformFadeToBlack(This)	\
+    ( (This)->lpVtbl -> PerformFadeToBlack(This) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_GetFadeToBlackRate(This,value)	\
+    ( (This)->lpVtbl -> GetFadeToBlackRate(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_SetFadeToBlackRate(This,value)	\
+    ( (This)->lpVtbl -> SetFadeToBlackRate(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_GetFadeToBlackFramesRemaining(This,value)	\
+    ( (This)->lpVtbl -> GetFadeToBlackFramesRemaining(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_GetFadeToBlackFullyBlack(This,value)	\
+    ( (This)->lpVtbl -> GetFadeToBlackFullyBlack(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_SetFadeToBlackFullyBlack(This,value)	\
+    ( (This)->lpVtbl -> SetFadeToBlackFullyBlack(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_GetInFadeToBlack(This,value)	\
+    ( (This)->lpVtbl -> GetInFadeToBlack(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_GetFadeToBlackInTransition(This,value)	\
+    ( (This)->lpVtbl -> GetFadeToBlackInTransition(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_GetInputAvailabilityMask(This,value)	\
+    ( (This)->lpVtbl -> GetInputAvailabilityMask(This,value) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_SetTallyConfig(This,config)	\
+    ( (This)->lpVtbl -> SetTallyConfig(This,config) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_GetTallyConfig(This,config)	\
+    ( (This)->lpVtbl -> GetTallyConfig(This,config) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_CreateIterator(This,iid,ppv)	\
+    ( (This)->lpVtbl -> CreateIterator(This,iid,ppv) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcherMixEffectBlock_v10_2_1_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherMixEffectBlock_v10_2_1_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherMixEffectBlockIterator_v10_2_1_INTERFACE_DEFINED__
+#define __IBMDSwitcherMixEffectBlockIterator_v10_2_1_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherMixEffectBlockIterator_v10_2_1 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherMixEffectBlockIterator_v10_2_1;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("488EE33F-BEDB-46DA-9EF9-5BE2F570D759")
+    IBMDSwitcherMixEffectBlockIterator_v10_2_1 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE Next( 
+            /* [out] */ IBMDSwitcherMixEffectBlock_v10_2_1 **mixEffectBlock) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherMixEffectBlockIterator_v10_2_1Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherMixEffectBlockIterator_v10_2_1 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherMixEffectBlockIterator_v10_2_1 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherMixEffectBlockIterator_v10_2_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherMixEffectBlockIterator_v10_2_1, Next)
+        HRESULT ( STDMETHODCALLTYPE *Next )( 
+            IBMDSwitcherMixEffectBlockIterator_v10_2_1 * This,
+            /* [out] */ IBMDSwitcherMixEffectBlock_v10_2_1 **mixEffectBlock);
+        
+        END_INTERFACE
+    } IBMDSwitcherMixEffectBlockIterator_v10_2_1Vtbl;
+
+    interface IBMDSwitcherMixEffectBlockIterator_v10_2_1
+    {
+        CONST_VTBL struct IBMDSwitcherMixEffectBlockIterator_v10_2_1Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherMixEffectBlockIterator_v10_2_1_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherMixEffectBlockIterator_v10_2_1_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherMixEffectBlockIterator_v10_2_1_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherMixEffectBlockIterator_v10_2_1_Next(This,mixEffectBlock)	\
+    ( (This)->lpVtbl -> Next(This,mixEffectBlock) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherMixEffectBlockIterator_v10_2_1_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherStreamRTMP_v10_2_1_INTERFACE_DEFINED__
+#define __IBMDSwitcherStreamRTMP_v10_2_1_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherStreamRTMP_v10_2_1 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherStreamRTMP_v10_2_1;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("8BFF885F-F759-4B42-A3F4-B9BC1A22F635")
+    IBMDSwitcherStreamRTMP_v10_2_1 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE StartStreaming( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE StopStreaming( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE IsStreaming( 
+            /* [out] */ BOOL *streaming) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE IsStreamingAvailable( 
+            /* [out] */ BOOL *available) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetStatus( 
+            /* [out] */ BMDSwitcherStreamRTMPState *state,
+            /* [out] */ BMDSwitcherStreamRTMPError *error) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CanStreamRTMP( 
+            /* [out] */ BOOL *canStreamRTMP) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CanStreamRTMPS( 
+            /* [out] */ BOOL *canStreamRTMPS) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CanStreamSRT( 
+            /* [out] */ BOOL *canStreamSRT) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CanStream4K( 
+            /* [out] */ BOOL *canStream4K) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE CanDownConvert( 
+            /* [out] */ BOOL *canDownConvert) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetServiceName( 
+            /* [in] */ BSTR serviceName) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetServiceName( 
+            /* [out] */ BSTR *serviceName) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetUrl( 
+            /* [in] */ BSTR url) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetUrl( 
+            /* [out] */ BSTR *url) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetKey( 
+            /* [in] */ BSTR url) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetKey( 
+            /* [out] */ BSTR *key) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetVideoBitrates( 
+            /* [in] */ unsigned int lowBitrate,
+            /* [in] */ unsigned int highBitrate) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetVideoBitrates( 
+            /* [out] */ unsigned int *lowBitRate,
+            /* [out] */ unsigned int *highBitRate) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetAudioBitrates( 
+            /* [in] */ unsigned int lowBitrate,
+            /* [in] */ unsigned int highBitrate) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAudioBitrates( 
+            /* [out] */ unsigned int *lowBitRate,
+            /* [out] */ unsigned int *highBitRate) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetDownConvertMode( 
+            /* [in] */ BMDSwitcherStreamDownConvertMode downConvertMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetDownConvertMode( 
+            /* [out] */ BMDSwitcherStreamDownConvertMode *downConvertMode) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RequestDuration( void) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetDuration( 
+            /* [out] */ unsigned long long *duration) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetTimecode( 
+            /* [out] */ unsigned char *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames,
+            /* [out] */ BOOL *dropFrame) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetEncodingBitrate( 
+            /* [out] */ unsigned int *encodingBitrate) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetCacheUsed( 
+            /* [out] */ double *cacheUsed) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetAuthentication( 
+            /* [in] */ BSTR username,
+            /* [in] */ BSTR password) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAuthentication( 
+            /* [out] */ BSTR *username,
+            /* [out] */ BSTR *password) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetLowLatency( 
+            /* [in] */ BOOL lowLatency) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetLowLatency( 
+            /* [out] */ BOOL *lowLatency) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetSRTExtensions( 
+            /* [in] */ BSTR extensions) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetSRTExtensions( 
+            /* [out] */ BSTR *extensions) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetProfileXml( 
+            /* [in] */ BSTR xml) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetProfile( 
+            /* [out] */ BSTR *profileName,
+            /* [out] */ unsigned int *lowVideoBitrates,
+            /* [out] */ unsigned int *highVideoBitrates,
+            /* [out] */ unsigned int *lowAudioBitrates,
+            /* [out] */ unsigned int *highAudioBitrates,
+            /* [out] */ BOOL *lowLatency,
+            /* [out] */ BMDSwitcherVideoMode *videoMode,
+            /* [out] */ BMDSwitcherVideoCodec *videoCodec,
+            /* [out] */ unsigned int *keyFrameInterval) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherStreamRTMPCallback_v10_2_1 *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherStreamRTMPCallback_v10_2_1 *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherStreamRTMP_v10_2_1Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, StartStreaming)
+        HRESULT ( STDMETHODCALLTYPE *StartStreaming )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, StopStreaming)
+        HRESULT ( STDMETHODCALLTYPE *StopStreaming )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, IsStreaming)
+        HRESULT ( STDMETHODCALLTYPE *IsStreaming )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [out] */ BOOL *streaming);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, IsStreamingAvailable)
+        HRESULT ( STDMETHODCALLTYPE *IsStreamingAvailable )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [out] */ BOOL *available);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, GetStatus)
+        HRESULT ( STDMETHODCALLTYPE *GetStatus )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [out] */ BMDSwitcherStreamRTMPState *state,
+            /* [out] */ BMDSwitcherStreamRTMPError *error);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, CanStreamRTMP)
+        HRESULT ( STDMETHODCALLTYPE *CanStreamRTMP )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [out] */ BOOL *canStreamRTMP);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, CanStreamRTMPS)
+        HRESULT ( STDMETHODCALLTYPE *CanStreamRTMPS )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [out] */ BOOL *canStreamRTMPS);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, CanStreamSRT)
+        HRESULT ( STDMETHODCALLTYPE *CanStreamSRT )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [out] */ BOOL *canStreamSRT);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, CanStream4K)
+        HRESULT ( STDMETHODCALLTYPE *CanStream4K )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [out] */ BOOL *canStream4K);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, CanDownConvert)
+        HRESULT ( STDMETHODCALLTYPE *CanDownConvert )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [out] */ BOOL *canDownConvert);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, SetServiceName)
+        HRESULT ( STDMETHODCALLTYPE *SetServiceName )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [in] */ BSTR serviceName);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, GetServiceName)
+        HRESULT ( STDMETHODCALLTYPE *GetServiceName )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [out] */ BSTR *serviceName);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, SetUrl)
+        HRESULT ( STDMETHODCALLTYPE *SetUrl )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [in] */ BSTR url);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, GetUrl)
+        HRESULT ( STDMETHODCALLTYPE *GetUrl )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [out] */ BSTR *url);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, SetKey)
+        HRESULT ( STDMETHODCALLTYPE *SetKey )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [in] */ BSTR url);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, GetKey)
+        HRESULT ( STDMETHODCALLTYPE *GetKey )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [out] */ BSTR *key);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, SetVideoBitrates)
+        HRESULT ( STDMETHODCALLTYPE *SetVideoBitrates )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [in] */ unsigned int lowBitrate,
+            /* [in] */ unsigned int highBitrate);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, GetVideoBitrates)
+        HRESULT ( STDMETHODCALLTYPE *GetVideoBitrates )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [out] */ unsigned int *lowBitRate,
+            /* [out] */ unsigned int *highBitRate);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, SetAudioBitrates)
+        HRESULT ( STDMETHODCALLTYPE *SetAudioBitrates )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [in] */ unsigned int lowBitrate,
+            /* [in] */ unsigned int highBitrate);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, GetAudioBitrates)
+        HRESULT ( STDMETHODCALLTYPE *GetAudioBitrates )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [out] */ unsigned int *lowBitRate,
+            /* [out] */ unsigned int *highBitRate);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, SetDownConvertMode)
+        HRESULT ( STDMETHODCALLTYPE *SetDownConvertMode )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [in] */ BMDSwitcherStreamDownConvertMode downConvertMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, GetDownConvertMode)
+        HRESULT ( STDMETHODCALLTYPE *GetDownConvertMode )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [out] */ BMDSwitcherStreamDownConvertMode *downConvertMode);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, RequestDuration)
+        HRESULT ( STDMETHODCALLTYPE *RequestDuration )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, GetDuration)
+        HRESULT ( STDMETHODCALLTYPE *GetDuration )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [out] */ unsigned long long *duration);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, GetTimecode)
+        HRESULT ( STDMETHODCALLTYPE *GetTimecode )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [out] */ unsigned char *hours,
+            /* [out] */ unsigned char *minutes,
+            /* [out] */ unsigned char *seconds,
+            /* [out] */ unsigned char *frames,
+            /* [out] */ BOOL *dropFrame);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, GetEncodingBitrate)
+        HRESULT ( STDMETHODCALLTYPE *GetEncodingBitrate )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [out] */ unsigned int *encodingBitrate);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, GetCacheUsed)
+        HRESULT ( STDMETHODCALLTYPE *GetCacheUsed )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [out] */ double *cacheUsed);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, SetAuthentication)
+        HRESULT ( STDMETHODCALLTYPE *SetAuthentication )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [in] */ BSTR username,
+            /* [in] */ BSTR password);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, GetAuthentication)
+        HRESULT ( STDMETHODCALLTYPE *GetAuthentication )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [out] */ BSTR *username,
+            /* [out] */ BSTR *password);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, SetLowLatency)
+        HRESULT ( STDMETHODCALLTYPE *SetLowLatency )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [in] */ BOOL lowLatency);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, GetLowLatency)
+        HRESULT ( STDMETHODCALLTYPE *GetLowLatency )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [out] */ BOOL *lowLatency);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, SetSRTExtensions)
+        HRESULT ( STDMETHODCALLTYPE *SetSRTExtensions )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [in] */ BSTR extensions);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, GetSRTExtensions)
+        HRESULT ( STDMETHODCALLTYPE *GetSRTExtensions )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [out] */ BSTR *extensions);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, SetProfileXml)
+        HRESULT ( STDMETHODCALLTYPE *SetProfileXml )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [in] */ BSTR xml);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, GetProfile)
+        HRESULT ( STDMETHODCALLTYPE *GetProfile )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [out] */ BSTR *profileName,
+            /* [out] */ unsigned int *lowVideoBitrates,
+            /* [out] */ unsigned int *highVideoBitrates,
+            /* [out] */ unsigned int *lowAudioBitrates,
+            /* [out] */ unsigned int *highAudioBitrates,
+            /* [out] */ BOOL *lowLatency,
+            /* [out] */ BMDSwitcherVideoMode *videoMode,
+            /* [out] */ BMDSwitcherVideoCodec *videoCodec,
+            /* [out] */ unsigned int *keyFrameInterval);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [in] */ IBMDSwitcherStreamRTMPCallback_v10_2_1 *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMP_v10_2_1, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcherStreamRTMP_v10_2_1 * This,
+            /* [in] */ IBMDSwitcherStreamRTMPCallback_v10_2_1 *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcherStreamRTMP_v10_2_1Vtbl;
+
+    interface IBMDSwitcherStreamRTMP_v10_2_1
+    {
+        CONST_VTBL struct IBMDSwitcherStreamRTMP_v10_2_1Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_StartStreaming(This)	\
+    ( (This)->lpVtbl -> StartStreaming(This) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_StopStreaming(This)	\
+    ( (This)->lpVtbl -> StopStreaming(This) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_IsStreaming(This,streaming)	\
+    ( (This)->lpVtbl -> IsStreaming(This,streaming) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_IsStreamingAvailable(This,available)	\
+    ( (This)->lpVtbl -> IsStreamingAvailable(This,available) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_GetStatus(This,state,error)	\
+    ( (This)->lpVtbl -> GetStatus(This,state,error) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_CanStreamRTMP(This,canStreamRTMP)	\
+    ( (This)->lpVtbl -> CanStreamRTMP(This,canStreamRTMP) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_CanStreamRTMPS(This,canStreamRTMPS)	\
+    ( (This)->lpVtbl -> CanStreamRTMPS(This,canStreamRTMPS) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_CanStreamSRT(This,canStreamSRT)	\
+    ( (This)->lpVtbl -> CanStreamSRT(This,canStreamSRT) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_CanStream4K(This,canStream4K)	\
+    ( (This)->lpVtbl -> CanStream4K(This,canStream4K) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_CanDownConvert(This,canDownConvert)	\
+    ( (This)->lpVtbl -> CanDownConvert(This,canDownConvert) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_SetServiceName(This,serviceName)	\
+    ( (This)->lpVtbl -> SetServiceName(This,serviceName) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_GetServiceName(This,serviceName)	\
+    ( (This)->lpVtbl -> GetServiceName(This,serviceName) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_SetUrl(This,url)	\
+    ( (This)->lpVtbl -> SetUrl(This,url) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_GetUrl(This,url)	\
+    ( (This)->lpVtbl -> GetUrl(This,url) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_SetKey(This,url)	\
+    ( (This)->lpVtbl -> SetKey(This,url) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_GetKey(This,key)	\
+    ( (This)->lpVtbl -> GetKey(This,key) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_SetVideoBitrates(This,lowBitrate,highBitrate)	\
+    ( (This)->lpVtbl -> SetVideoBitrates(This,lowBitrate,highBitrate) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_GetVideoBitrates(This,lowBitRate,highBitRate)	\
+    ( (This)->lpVtbl -> GetVideoBitrates(This,lowBitRate,highBitRate) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_SetAudioBitrates(This,lowBitrate,highBitrate)	\
+    ( (This)->lpVtbl -> SetAudioBitrates(This,lowBitrate,highBitrate) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_GetAudioBitrates(This,lowBitRate,highBitRate)	\
+    ( (This)->lpVtbl -> GetAudioBitrates(This,lowBitRate,highBitRate) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_SetDownConvertMode(This,downConvertMode)	\
+    ( (This)->lpVtbl -> SetDownConvertMode(This,downConvertMode) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_GetDownConvertMode(This,downConvertMode)	\
+    ( (This)->lpVtbl -> GetDownConvertMode(This,downConvertMode) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_RequestDuration(This)	\
+    ( (This)->lpVtbl -> RequestDuration(This) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_GetDuration(This,duration)	\
+    ( (This)->lpVtbl -> GetDuration(This,duration) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_GetTimecode(This,hours,minutes,seconds,frames,dropFrame)	\
+    ( (This)->lpVtbl -> GetTimecode(This,hours,minutes,seconds,frames,dropFrame) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_GetEncodingBitrate(This,encodingBitrate)	\
+    ( (This)->lpVtbl -> GetEncodingBitrate(This,encodingBitrate) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_GetCacheUsed(This,cacheUsed)	\
+    ( (This)->lpVtbl -> GetCacheUsed(This,cacheUsed) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_SetAuthentication(This,username,password)	\
+    ( (This)->lpVtbl -> SetAuthentication(This,username,password) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_GetAuthentication(This,username,password)	\
+    ( (This)->lpVtbl -> GetAuthentication(This,username,password) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_SetLowLatency(This,lowLatency)	\
+    ( (This)->lpVtbl -> SetLowLatency(This,lowLatency) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_GetLowLatency(This,lowLatency)	\
+    ( (This)->lpVtbl -> GetLowLatency(This,lowLatency) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_SetSRTExtensions(This,extensions)	\
+    ( (This)->lpVtbl -> SetSRTExtensions(This,extensions) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_GetSRTExtensions(This,extensions)	\
+    ( (This)->lpVtbl -> GetSRTExtensions(This,extensions) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_SetProfileXml(This,xml)	\
+    ( (This)->lpVtbl -> SetProfileXml(This,xml) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_GetProfile(This,profileName,lowVideoBitrates,highVideoBitrates,lowAudioBitrates,highAudioBitrates,lowLatency,videoMode,videoCodec,keyFrameInterval)	\
+    ( (This)->lpVtbl -> GetProfile(This,profileName,lowVideoBitrates,highVideoBitrates,lowAudioBitrates,highAudioBitrates,lowLatency,videoMode,videoCodec,keyFrameInterval) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcherStreamRTMP_v10_2_1_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherStreamRTMP_v10_2_1_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherStreamRTMPCallback_v10_2_1_INTERFACE_DEFINED__
+#define __IBMDSwitcherStreamRTMPCallback_v10_2_1_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherStreamRTMPCallback_v10_2_1 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherStreamRTMPCallback_v10_2_1;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("0A7F37FF-3195-4EF2-82C9-AA3751906059")
+    IBMDSwitcherStreamRTMPCallback_v10_2_1 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE Notify( 
+            /* [in] */ BMDSwitcherStreamRTMPEventType eventType) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE NotifyStatus( 
+            /* [in] */ BMDSwitcherStreamRTMPState stateType,
+            /* [in] */ BMDSwitcherStreamRTMPError error) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherStreamRTMPCallback_v10_2_1Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherStreamRTMPCallback_v10_2_1 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherStreamRTMPCallback_v10_2_1 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherStreamRTMPCallback_v10_2_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMPCallback_v10_2_1, Notify)
+        HRESULT ( STDMETHODCALLTYPE *Notify )( 
+            IBMDSwitcherStreamRTMPCallback_v10_2_1 * This,
+            /* [in] */ BMDSwitcherStreamRTMPEventType eventType);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherStreamRTMPCallback_v10_2_1, NotifyStatus)
+        HRESULT ( STDMETHODCALLTYPE *NotifyStatus )( 
+            IBMDSwitcherStreamRTMPCallback_v10_2_1 * This,
+            /* [in] */ BMDSwitcherStreamRTMPState stateType,
+            /* [in] */ BMDSwitcherStreamRTMPError error);
+        
+        END_INTERFACE
+    } IBMDSwitcherStreamRTMPCallback_v10_2_1Vtbl;
+
+    interface IBMDSwitcherStreamRTMPCallback_v10_2_1
+    {
+        CONST_VTBL struct IBMDSwitcherStreamRTMPCallback_v10_2_1Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherStreamRTMPCallback_v10_2_1_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherStreamRTMPCallback_v10_2_1_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherStreamRTMPCallback_v10_2_1_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherStreamRTMPCallback_v10_2_1_Notify(This,eventType)	\
+    ( (This)->lpVtbl -> Notify(This,eventType) ) 
+
+#define IBMDSwitcherStreamRTMPCallback_v10_2_1_NotifyStatus(This,stateType,error)	\
+    ( (This)->lpVtbl -> NotifyStatus(This,stateType,error) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherStreamRTMPCallback_v10_2_1_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherAudioRoutingOutput_v10_2_1_INTERFACE_DEFINED__
+#define __IBMDSwitcherAudioRoutingOutput_v10_2_1_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherAudioRoutingOutput_v10_2_1 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherAudioRoutingOutput_v10_2_1;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("DCA2A029-8E82-47D0-9D5A-CD46EB0D72DE")
+    IBMDSwitcherAudioRoutingOutput_v10_2_1 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE GetId( 
+            /* [out] */ BMDSwitcherAudioRoutingOutputId *id) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetAudioOutputId( 
+            /* [out] */ BMDSwitcherAudioOutputId *id) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetChannelPair( 
+            /* [out] */ BMDSwitcherAudioChannelPair *pair) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetSource( 
+            /* [in] */ BMDSwitcherAudioRoutingSourceId sourceId) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetSource( 
+            /* [out] */ BMDSwitcherAudioRoutingSourceId *sourceId) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE SetName( 
+            /* [in] */ BSTR name) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetName( 
+            /* [out] */ BSTR *name) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetIsNameDefault( 
+            /* [out] */ BOOL *nameDefault) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetExternalPortType( 
+            /* [out] */ BMDSwitcherExternalPortType *type) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetInternalPortType( 
+            /* [out] */ BMDSwitcherAudioInternalPortType *type) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE AddCallback( 
+            /* [in] */ IBMDSwitcherAudioRoutingOutputCallback *callback) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE RemoveCallback( 
+            /* [in] */ IBMDSwitcherAudioRoutingOutputCallback *callback) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherAudioRoutingOutput_v10_2_1Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherAudioRoutingOutput_v10_2_1 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherAudioRoutingOutput_v10_2_1 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherAudioRoutingOutput_v10_2_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherAudioRoutingOutput_v10_2_1, GetId)
+        HRESULT ( STDMETHODCALLTYPE *GetId )( 
+            IBMDSwitcherAudioRoutingOutput_v10_2_1 * This,
+            /* [out] */ BMDSwitcherAudioRoutingOutputId *id);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherAudioRoutingOutput_v10_2_1, GetAudioOutputId)
+        HRESULT ( STDMETHODCALLTYPE *GetAudioOutputId )( 
+            IBMDSwitcherAudioRoutingOutput_v10_2_1 * This,
+            /* [out] */ BMDSwitcherAudioOutputId *id);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherAudioRoutingOutput_v10_2_1, GetChannelPair)
+        HRESULT ( STDMETHODCALLTYPE *GetChannelPair )( 
+            IBMDSwitcherAudioRoutingOutput_v10_2_1 * This,
+            /* [out] */ BMDSwitcherAudioChannelPair *pair);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherAudioRoutingOutput_v10_2_1, SetSource)
+        HRESULT ( STDMETHODCALLTYPE *SetSource )( 
+            IBMDSwitcherAudioRoutingOutput_v10_2_1 * This,
+            /* [in] */ BMDSwitcherAudioRoutingSourceId sourceId);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherAudioRoutingOutput_v10_2_1, GetSource)
+        HRESULT ( STDMETHODCALLTYPE *GetSource )( 
+            IBMDSwitcherAudioRoutingOutput_v10_2_1 * This,
+            /* [out] */ BMDSwitcherAudioRoutingSourceId *sourceId);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherAudioRoutingOutput_v10_2_1, SetName)
+        HRESULT ( STDMETHODCALLTYPE *SetName )( 
+            IBMDSwitcherAudioRoutingOutput_v10_2_1 * This,
+            /* [in] */ BSTR name);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherAudioRoutingOutput_v10_2_1, GetName)
+        HRESULT ( STDMETHODCALLTYPE *GetName )( 
+            IBMDSwitcherAudioRoutingOutput_v10_2_1 * This,
+            /* [out] */ BSTR *name);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherAudioRoutingOutput_v10_2_1, GetIsNameDefault)
+        HRESULT ( STDMETHODCALLTYPE *GetIsNameDefault )( 
+            IBMDSwitcherAudioRoutingOutput_v10_2_1 * This,
+            /* [out] */ BOOL *nameDefault);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherAudioRoutingOutput_v10_2_1, GetExternalPortType)
+        HRESULT ( STDMETHODCALLTYPE *GetExternalPortType )( 
+            IBMDSwitcherAudioRoutingOutput_v10_2_1 * This,
+            /* [out] */ BMDSwitcherExternalPortType *type);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherAudioRoutingOutput_v10_2_1, GetInternalPortType)
+        HRESULT ( STDMETHODCALLTYPE *GetInternalPortType )( 
+            IBMDSwitcherAudioRoutingOutput_v10_2_1 * This,
+            /* [out] */ BMDSwitcherAudioInternalPortType *type);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherAudioRoutingOutput_v10_2_1, AddCallback)
+        HRESULT ( STDMETHODCALLTYPE *AddCallback )( 
+            IBMDSwitcherAudioRoutingOutput_v10_2_1 * This,
+            /* [in] */ IBMDSwitcherAudioRoutingOutputCallback *callback);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherAudioRoutingOutput_v10_2_1, RemoveCallback)
+        HRESULT ( STDMETHODCALLTYPE *RemoveCallback )( 
+            IBMDSwitcherAudioRoutingOutput_v10_2_1 * This,
+            /* [in] */ IBMDSwitcherAudioRoutingOutputCallback *callback);
+        
+        END_INTERFACE
+    } IBMDSwitcherAudioRoutingOutput_v10_2_1Vtbl;
+
+    interface IBMDSwitcherAudioRoutingOutput_v10_2_1
+    {
+        CONST_VTBL struct IBMDSwitcherAudioRoutingOutput_v10_2_1Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherAudioRoutingOutput_v10_2_1_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherAudioRoutingOutput_v10_2_1_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherAudioRoutingOutput_v10_2_1_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherAudioRoutingOutput_v10_2_1_GetId(This,id)	\
+    ( (This)->lpVtbl -> GetId(This,id) ) 
+
+#define IBMDSwitcherAudioRoutingOutput_v10_2_1_GetAudioOutputId(This,id)	\
+    ( (This)->lpVtbl -> GetAudioOutputId(This,id) ) 
+
+#define IBMDSwitcherAudioRoutingOutput_v10_2_1_GetChannelPair(This,pair)	\
+    ( (This)->lpVtbl -> GetChannelPair(This,pair) ) 
+
+#define IBMDSwitcherAudioRoutingOutput_v10_2_1_SetSource(This,sourceId)	\
+    ( (This)->lpVtbl -> SetSource(This,sourceId) ) 
+
+#define IBMDSwitcherAudioRoutingOutput_v10_2_1_GetSource(This,sourceId)	\
+    ( (This)->lpVtbl -> GetSource(This,sourceId) ) 
+
+#define IBMDSwitcherAudioRoutingOutput_v10_2_1_SetName(This,name)	\
+    ( (This)->lpVtbl -> SetName(This,name) ) 
+
+#define IBMDSwitcherAudioRoutingOutput_v10_2_1_GetName(This,name)	\
+    ( (This)->lpVtbl -> GetName(This,name) ) 
+
+#define IBMDSwitcherAudioRoutingOutput_v10_2_1_GetIsNameDefault(This,nameDefault)	\
+    ( (This)->lpVtbl -> GetIsNameDefault(This,nameDefault) ) 
+
+#define IBMDSwitcherAudioRoutingOutput_v10_2_1_GetExternalPortType(This,type)	\
+    ( (This)->lpVtbl -> GetExternalPortType(This,type) ) 
+
+#define IBMDSwitcherAudioRoutingOutput_v10_2_1_GetInternalPortType(This,type)	\
+    ( (This)->lpVtbl -> GetInternalPortType(This,type) ) 
+
+#define IBMDSwitcherAudioRoutingOutput_v10_2_1_AddCallback(This,callback)	\
+    ( (This)->lpVtbl -> AddCallback(This,callback) ) 
+
+#define IBMDSwitcherAudioRoutingOutput_v10_2_1_RemoveCallback(This,callback)	\
+    ( (This)->lpVtbl -> RemoveCallback(This,callback) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherAudioRoutingOutput_v10_2_1_INTERFACE_DEFINED__ */
+
+
+#ifndef __IBMDSwitcherAudioRoutingOutputIterator_v10_2_1_INTERFACE_DEFINED__
+#define __IBMDSwitcherAudioRoutingOutputIterator_v10_2_1_INTERFACE_DEFINED__
+
+/* interface IBMDSwitcherAudioRoutingOutputIterator_v10_2_1 */
+/* [helpstring][uuid][object] */ 
+
+
+EXTERN_C const IID IID_IBMDSwitcherAudioRoutingOutputIterator_v10_2_1;
+
+#if defined(__cplusplus) && !defined(CINTERFACE)
+    
+    MIDL_INTERFACE("A1F44017-F822-4777-8740-556082CB4CE9")
+    IBMDSwitcherAudioRoutingOutputIterator_v10_2_1 : public IUnknown
+    {
+    public:
+        virtual HRESULT STDMETHODCALLTYPE Next( 
+            /* [out] */ IBMDSwitcherAudioRoutingOutput_v10_2_1 **output) = 0;
+        
+        virtual HRESULT STDMETHODCALLTYPE GetById( 
+            /* [in] */ BMDSwitcherAudioRoutingOutputId id,
+            /* [out] */ IBMDSwitcherAudioRoutingOutput_v10_2_1 **output) = 0;
+        
+    };
+    
+    
+#else 	/* C style interface */
+
+    typedef struct IBMDSwitcherAudioRoutingOutputIterator_v10_2_1Vtbl
+    {
+        BEGIN_INTERFACE
+        
+        DECLSPEC_XFGVIRT(IUnknown, QueryInterface)
+        HRESULT ( STDMETHODCALLTYPE *QueryInterface )( 
+            IBMDSwitcherAudioRoutingOutputIterator_v10_2_1 * This,
+            /* [in] */ REFIID riid,
+            /* [annotation][iid_is][out] */ 
+            _COM_Outptr_  void **ppvObject);
+        
+        DECLSPEC_XFGVIRT(IUnknown, AddRef)
+        ULONG ( STDMETHODCALLTYPE *AddRef )( 
+            IBMDSwitcherAudioRoutingOutputIterator_v10_2_1 * This);
+        
+        DECLSPEC_XFGVIRT(IUnknown, Release)
+        ULONG ( STDMETHODCALLTYPE *Release )( 
+            IBMDSwitcherAudioRoutingOutputIterator_v10_2_1 * This);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherAudioRoutingOutputIterator_v10_2_1, Next)
+        HRESULT ( STDMETHODCALLTYPE *Next )( 
+            IBMDSwitcherAudioRoutingOutputIterator_v10_2_1 * This,
+            /* [out] */ IBMDSwitcherAudioRoutingOutput_v10_2_1 **output);
+        
+        DECLSPEC_XFGVIRT(IBMDSwitcherAudioRoutingOutputIterator_v10_2_1, GetById)
+        HRESULT ( STDMETHODCALLTYPE *GetById )( 
+            IBMDSwitcherAudioRoutingOutputIterator_v10_2_1 * This,
+            /* [in] */ BMDSwitcherAudioRoutingOutputId id,
+            /* [out] */ IBMDSwitcherAudioRoutingOutput_v10_2_1 **output);
+        
+        END_INTERFACE
+    } IBMDSwitcherAudioRoutingOutputIterator_v10_2_1Vtbl;
+
+    interface IBMDSwitcherAudioRoutingOutputIterator_v10_2_1
+    {
+        CONST_VTBL struct IBMDSwitcherAudioRoutingOutputIterator_v10_2_1Vtbl *lpVtbl;
+    };
+
+    
+
+#ifdef COBJMACROS
+
+
+#define IBMDSwitcherAudioRoutingOutputIterator_v10_2_1_QueryInterface(This,riid,ppvObject)	\
+    ( (This)->lpVtbl -> QueryInterface(This,riid,ppvObject) ) 
+
+#define IBMDSwitcherAudioRoutingOutputIterator_v10_2_1_AddRef(This)	\
+    ( (This)->lpVtbl -> AddRef(This) ) 
+
+#define IBMDSwitcherAudioRoutingOutputIterator_v10_2_1_Release(This)	\
+    ( (This)->lpVtbl -> Release(This) ) 
+
+
+#define IBMDSwitcherAudioRoutingOutputIterator_v10_2_1_Next(This,output)	\
+    ( (This)->lpVtbl -> Next(This,output) ) 
+
+#define IBMDSwitcherAudioRoutingOutputIterator_v10_2_1_GetById(This,id,output)	\
+    ( (This)->lpVtbl -> GetById(This,id,output) ) 
+
+#endif /* COBJMACROS */
+
+
+#endif 	/* C style interface */
+
+
+
+
+#endif 	/* __IBMDSwitcherAudioRoutingOutputIterator_v10_2_1_INTERFACE_DEFINED__ */
+
+
+EXTERN_C const CLSID CLSID_CBMDSwitcherDiscovery_v10_2_1;
+
+#ifdef __cplusplus
+
+class DECLSPEC_UUID("3EFEA8DB-282F-4C23-B218-FC8A2FF0861E")
+CBMDSwitcherDiscovery_v10_2_1;
+#endif
 #endif /* __BMDSwitcherAPI_LIBRARY_DEFINED__ */
 
 /* Additional Prototypes for ALL interfaces */

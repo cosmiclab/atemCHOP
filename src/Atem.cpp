@@ -1,6 +1,47 @@
 #include "Atem.h"
 
 #include "SwitcherMonitor.h"
+#include <map>
+
+static const std::map<BMDSwitcherConnectToFailure, std::string> kConnectFailReasonCodes =
+{
+    { bmdSwitcherConnectToFailureNoResponse,			"No response" },
+    { bmdSwitcherConnectToFailureIncompatibleFirmware,	"Incompatible firmware" },
+    { bmdSwitcherConnectToFailureCorruptData,			"Corrupt data" },
+    { bmdSwitcherConnectToFailureStateSync,				"State synchronisation failed" },
+    { bmdSwitcherConnectToFailureStateSyncTimedOut,		"State synchronisation timed-out" },
+};
+
+template<typename T>
+std::string LookupString(const std::map<T, std::string>& stringMap, T index)
+{
+    std::string connectFailReasonStr;
+    auto iter = stringMap.find(index);
+
+    if (iter != stringMap.end())
+        return iter->second;
+    else
+        return "Unknown";
+}
+
+std::string get_product_name(const CComPtr<IBMDSwitcher>& switcher)
+{
+    CComBSTR productNameString;
+
+    // *** Print the product name of the Switcher
+    if (switcher->GetProductName(&productNameString) != S_OK)
+    {
+        return "N/A";
+    }
+
+    int wlen = ::SysStringLen(productNameString);
+    int mblen = ::WideCharToMultiByte(CP_ACP, 0, (wchar_t*)productNameString, wlen, NULL, 0, NULL, NULL);
+
+    std::string productName(mblen, '\0');
+    mblen = ::WideCharToMultiByte(CP_ACP, 0, (wchar_t*)productNameString, wlen, &productName[0], mblen, NULL, NULL);
+
+    return productName;
+}
 
 Atem::Atem() {}
 
@@ -20,26 +61,38 @@ void Atem::Connect(std::string ipAddress)
     mixerEffectBlocks.clear();
     downstreamKeys.clear();
 
-    IBMDSwitcherDiscovery* switcherDiscovery = nullptr;
-    
+    //IBMDSwitcherDiscovery* switcherDiscovery = nullptr;
+    CComPtr<IBMDSwitcherDiscovery> switcherDiscovery;
+    status = "Connecting...";
+
     try
     {
-        HRESULT result = CoCreateInstance(CLSID_CBMDSwitcherDiscovery, nullptr, CLSCTX_ALL, IID_IBMDSwitcherDiscovery, (void**)&switcherDiscovery);
-        
-        if (result == S_OK)
+        //HRESULT result = CoCreateInstance(CLSID_CBMDSwitcherDiscovery, nullptr, CLSCTX_ALL, IID_IBMDSwitcherDiscovery, (void**)&switcherDiscovery);
+        // Create an IBMDSwitcherDiscovery object to access switcher device
+        HRESULT result = switcherDiscovery.CoCreateInstance(CLSID_CBMDSwitcherDiscovery, NULL, CLSCTX_ALL);
+        if (result != S_OK)
         {
-            _BMDSwitcherConnectToFailure failure;
+            status = "A Switcher Discovery instance could not be created.  The Switcher drivers may not be installed.";
+            std::cerr << status << std::endl;
+        }
+        else
+        {
+            //CComBSTR addressString = _com_util::ConvertStringToBSTR(ipAddress.c_str());
+            //result = switcherDiscovery->ConnectTo(addressString, &switcher, &failure);
+            // Connect to switcher with address provided by argv
             CComBSTR addressString = _com_util::ConvertStringToBSTR(ipAddress.c_str());
-            result = switcherDiscovery->ConnectTo(addressString, &switcher, &failure);
+            result = switcherDiscovery->ConnectTo(addressString, &switcher, &failureReason);
 
-            if (result == S_OK && failure <= 0)
+            if (result == S_OK && failureReason <= 0)
             {
                 BSTR temp;
-                switcher->GetProductName(&temp);
-                std::wstring wProductName = temp;
-                productName = std::string(wProductName.begin(), wProductName.end());
+                //switcher->GetProductName(&temp);
+                //std::wstring wProductName = temp;
+                //productName = std::string(wProductName.begin(), wProductName.end());
+                productName = get_product_name(switcher);
 
-                std::cout << "Switcher connected" << std::endl;
+                status = "Switcher connected";
+                std::cout << status << std::endl;
                 switcher->AddCallback(switcherMonitor);
                 connectionState = EConnectionState::Connected;
   
@@ -49,7 +102,10 @@ void Atem::Connect(std::string ipAddress)
             }
             else
             {
-                std::cout << failure << std::endl;
+                //std::cout << failure << std::endl;
+                std::string connectFailReasonStr = LookupString<BMDSwitcherConnectToFailure>(kConnectFailReasonCodes, failureReason);
+                status = "Failed to connect to switcher at address " + ipAddress + ", reason = " + connectFailReasonStr.c_str();
+                std::cout << status << std::endl;
             }
         }
     }
@@ -58,14 +114,15 @@ void Atem::Connect(std::string ipAddress)
         std::cout << e.what() << std::endl;
     }
     
-    if (switcherDiscovery != nullptr) { switcherDiscovery->Release(); }
+    if (switcherDiscovery != nullptr) { switcherDiscovery.Release(); }
     switcher = nullptr;
 }
 
 void Atem::OnDisconnect()
 {
     connectionState = EConnectionState::Closed;
-    std::cout << "DISCONNECTED" << std::endl;
+    status = "Disconnected";
+    std::cout << status << std::endl;
 
     mixerEffectBlocks.clear();
     mixerEffectProgramIds.clear();

@@ -28,8 +28,9 @@ struct Atem {
         std::string ipAddress;
         Atem::EConnectionState connectionState = Atem::EConnectionState::Closed;
         std::string productName;
+        std::string status;
 
-        BMDSwitcherConnectToFailure failure;
+        BMDSwitcherConnectToFailure failureReason;
         IBMDSwitcher* switcher;
         SwitcherMonitor* switcherMonitor;
 
@@ -65,6 +66,7 @@ public:
         std::string GetIpAddress() const     { return ipAddress; }
         std::string GetProductName() const   { return productName; }
         size_t GetMixerEffectCount() const   { return mixerEffectBlocks.size(); }
+        std::string GetStatusMessage() const { return status; }
 
         inline double GetMixerEffectFaderPosition(uint8_t mixerEffectId) const { return mixerEffectTransitionPositions[mixerEffectId]; }
         inline BMDSwitcherInputId GetMixerEffectPreviewId(uint8_t mixerEffectId) const { return mixerEffectPreviewIds[mixerEffectId]; }

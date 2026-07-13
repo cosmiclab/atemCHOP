@@ -12,6 +12,20 @@
                     "AuthorEmail": "staff@cosmiclab.jp"
                 }
             }
+        },
+        "7cd10ce7": {
+            "ComputerName": "COS-SAP",
+            "Plugins": {
+                "C:/Git/atemCHOP/examples/Plugins/AtemCHOP.dll": {
+                    "Hashes": [
+                        "B9KOw3wxY1/iGGiQZjjAavfufD5vrkFMRvljq16z6ZOqDzhePBbcXnSet6tSQcdTZ61AkYtsY3sb8MUQ3t+LvbSgF7g5HFcOqAPFcup/42TdlRYaumSejfgl7gRXmxrT",
+                        "GbYko+EVBaaQuDBP2+B0eaQRWs3ENczAk8nNWhusJN3bB7xUfXvlEpVwM7HPUYHzKO7fZmb7rZPVaRNkwRPL6mGYejxp5TJogiZw60S1OrhXeJt+1/dayHF/9Ki/ShSD",
+                        "MmvWYMGh2NfcwvulIKLbiSJTa5ATNmYsJVhBlxOdmvqYutJZKjU2tySDADBNHqM6+I/wGMxpInLrJo48aTXHBS+Z6t62sLDj6xqn1rQR7d6N08K0DzGdYXoh3jo9RO9g"
+                    ],
+                    "AuthorName": "Cosmic Lab",
+                    "AuthorEmail": "staff@cosmiclab.jp"
+                }
+            }
         }
     }
 }
