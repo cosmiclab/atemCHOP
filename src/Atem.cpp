@@ -85,7 +85,7 @@ void Atem::Connect(std::string ipAddress)
 
             if (result == S_OK && failureReason <= 0)
             {
-                BSTR temp;
+                //BSTR temp;
                 //switcher->GetProductName(&temp);
                 //std::wstring wProductName = temp;
                 //productName = std::string(wProductName.begin(), wProductName.end());

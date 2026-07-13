@@ -14,7 +14,7 @@ private:
 	Atem* atem = nullptr;
 	
 	static const int MAX_MIXER_EFFECT_COUNT  = 4; //since we seemingly can't dynamically change parameters based on switcher type...
-	static const int MAX_DOWN_STREAM_KEYER_COUNT = 2; //""
+	static const int MAX_DOWN_STREAM_KEYER_COUNT = 4; //""
 	static const int RECONNECT_TIMER = 30; //try to reconnect once every 30 frames
 	
 	bool isThreadFinished = true;

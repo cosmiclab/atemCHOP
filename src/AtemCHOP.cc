@@ -139,8 +139,8 @@ void AtemCHOP::getInfoDATEntries(int32_t index, int32_t nEntries, OP_InfoDATEntr
     case 0:
         entries->values[0]->setString("Product Id");
         entries->values[1]->setString(atem->GetProductName().c_str());
-        //break;
-    //case 1:
+        break;
+    case 1:
         entries->values[0]->setString("Status");
         entries->values[1]->setString(atem != nullptr ? atem->GetStatusMessage().c_str() : "N/A");
         break;
