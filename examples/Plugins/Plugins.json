@@ -26,6 +26,25 @@
                     "AuthorEmail": "staff@cosmiclab.jp"
                 }
             }
+        },
+        "015d9f21": {
+            "ComputerName": "FUJI",
+            "Plugins": {
+                "D:/Git/atemCHOP/examples/Plugins/AtemCHOP.dll": {
+                    "Hashes": [
+                        "Td5TC9abdJm4CcnwTDJ99HfcwvEK6gJD3jJkP0vdMPlwv+hKRk4WiLjoHOIW+nw8HJqxt3zMAL/5SY/c29nvloz5V1Dznp40cD2TojTOKVeoHLFTqWn5k+INxNhVIh81"
+                    ],
+                    "AuthorName": "Cosmic Lab",
+                    "AuthorEmail": "staff@cosmiclab.jp"
+                },
+                "C:/Git/atemCHOP/examples/Plugins/AtemCHOP.dll": {
+                    "Hashes": [
+                        "Td5TC9abdJm4CcnwTDJ99HfcwvEK6gJD3jJkP0vdMPlwv+hKRk4WiLjoHOIW+nw8HJqxt3zMAL/5SY/c29nvloz5V1Dznp40cD2TojTOKVeoHLFTqWn5k+INxNhVIh81"
+                    ],
+                    "AuthorName": "Cosmic Lab",
+                    "AuthorEmail": "staff@cosmiclab.jp"
+                }
+            }
         }
     }
 }

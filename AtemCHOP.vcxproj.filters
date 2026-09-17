@@ -16,6 +16,15 @@
     <ClCompile Include="src\SwitcherMonitor.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="src\AtemCallback.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\DownstreamKeyMonitor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\MixEffectBlockMonitor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="include\Atem.h">
@@ -52,6 +61,15 @@
       <Filter>BMDSwitcherAPI</Filter>
     </ClInclude>
     <ClInclude Include="include\SwitcherMonitor.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\AtemCallback.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\DownstreamKeyMonitor.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\MixEffectBlockMonitor.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
