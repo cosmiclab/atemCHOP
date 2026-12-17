@@ -95,12 +95,14 @@
   <ItemGroup>
     <ClCompile Include="src\AtemCallback.cpp" />
     <ClCompile Include="src\DownstreamKeyMonitor.cpp" />
+    <ClCompile Include="src\Logger.cpp" />
     <ClCompile Include="src\MixEffectBlockMonitor.cpp" />
     <ClCompile Include="src\SwitcherMonitor.cpp" />
     <ClInclude Include="include\AtemCallback.h" />
     <ClInclude Include="include\BMDSwitcherAPI.h" />
     <ClCompile Include="src\BMDSwitcherAPI_i.c" />
     <ClInclude Include="include\DownstreamKeyMonitor.h" />
+    <ClInclude Include="include\Logger.h" />
     <ClInclude Include="include\MixEffectBlockMonitor.h" />
     <ClInclude Include="include\SwitcherMonitor.h" />
   </ItemGroup>

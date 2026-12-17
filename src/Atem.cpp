@@ -1,6 +1,7 @@
 #include "Atem.h"
 
 #include "DownstreamKeyMonitor.h"
+#include "Logger.h"
 #include "MixEffectBlockMonitor.h"
 #include "SwitcherMonitor.h"
 #include <algorithm>
@@ -24,6 +25,11 @@ static const std::map<BMDSwitcherConnectToFailure, std::string> kConnectFailReas
     { bmdSwitcherConnectToFailureStateSync,				"State synchronisation failed" },
     { bmdSwitcherConnectToFailureStateSyncTimedOut,		"State synchronisation timed-out" },
 };
+
+static const char* StateName(bool closed, bool connecting)
+{
+    return closed ? "Closed" : connecting ? "Connecting" : "Connected";
+}
 
 template<typename T>
 std::string LookupString(const std::map<T, std::string>& stringMap, T index)
@@ -76,6 +82,10 @@ void Atem::SetStatus(const std::string& message)
 
 void Atem::Connect(std::string ipAddress)
 {
+    LogLine("Connect") << "ipAddress=" << ipAddress
+        << ", currentIpAddress=" << GetIpAddress()
+        << ", state=" << StateName(IsClosed(), IsConnecting());
+
     std::lock_guard<std::mutex> connectionLock(connectionMutex);
 
     if (GetIpAddress() == ipAddress && !IsClosed()) { return; }
@@ -98,6 +108,7 @@ void Atem::Connect(std::string ipAddress)
         HRESULT result = switcherDiscovery.CoCreateInstance(CLSID_CBMDSwitcherDiscovery, NULL, CLSCTX_ALL);
         if (result != S_OK)
         {
+            LogLine("Connect") << "failed, could not create switcher discovery, result=0x" << std::hex << (unsigned long)result;
             DisconnectLocked();
             SetStatus("A Switcher Discovery instance could not be created.  The Switcher drivers may not be installed.");
             return;
@@ -110,6 +121,9 @@ void Atem::Connect(std::string ipAddress)
         if (result != S_OK || failureReason > 0)
         {
             std::string connectFailReasonStr = LookupString<BMDSwitcherConnectToFailure>(kConnectFailReasonCodes, failureReason);
+            LogLine("Connect") << "failed, ipAddress=" << ipAddress
+                << ", reason=" << connectFailReasonStr
+                << ", result=0x" << std::hex << (unsigned long)result;
             DisconnectLocked();
             SetStatus("Failed to connect to switcher at address " + ipAddress + ", reason = " + connectFailReasonStr);
             return;
@@ -131,6 +145,7 @@ void Atem::Connect(std::string ipAddress)
         // there is nothing to report and the CHOP should go straight back to reconnecting.
         if (teardownPending)
         {
+            LogLine("Connect") << "failed, switcher dropped out while loading, ipAddress=" << ipAddress;
             DisconnectLocked();
             return;
         }
@@ -139,9 +154,15 @@ void Atem::Connect(std::string ipAddress)
         // otherwise a cook could size its output from a half-loaded switcher.
         connectionState = EConnectionState::Connected;
         SetStatus("Switcher connected");
+        LogLine("Connect") << "succeeded, ipAddress=" << ipAddress
+            << ", productName=" << GetProductName()
+            << ", mixerEffectCount=" << GetMixerEffectCount()
+            << ", downstreamKeyCount=" << GetDownstreamKeyCount()
+            << ", inputCount=" << GetInputCount();
     }
     catch (const std::exception& e)
     {
+        LogLine("Connect") << "failed, ipAddress=" << ipAddress << ", exception=" << e.what();
         DisconnectLocked();
         SetStatus(std::string("Failed to connect to switcher: ") + e.what());
     }
@@ -149,6 +170,9 @@ void Atem::Connect(std::string ipAddress)
 
 void Atem::OnDisconnect()
 {
+    LogLine("OnDisconnect") << "ipAddress=" << GetIpAddress()
+        << ", state=" << StateName(IsClosed(), IsConnecting());
+
     connectionState = EConnectionState::Closed;
     teardownPending = true;
     SetStatus("Disconnected");
@@ -156,10 +180,18 @@ void Atem::OnDisconnect()
 
 void Atem::Disconnect()
 {
+    LogLine("Disconnect") << "ipAddress=" << GetIpAddress()
+        << ", state=" << StateName(IsClosed(), IsConnecting())
+        << ", teardownPending=" << IsTeardownPending();
+
     // A connection attempt does its own teardown, so rather than stalling the cook thread
     // for however long that attempt takes, leave teardownPending set and come back later.
     std::unique_lock<std::mutex> connectionLock(connectionMutex, std::try_to_lock);
-    if (!connectionLock.owns_lock()) { return; }
+    if (!connectionLock.owns_lock())
+    {
+        LogLine("Disconnect") << "deferred, a connection attempt is in progress";
+        return;
+    }
 
     DisconnectLocked();
 }
@@ -475,6 +507,11 @@ void Atem::SetMixerEffectPreviewInput(uint8_t mixerEffectId, uint16_t sourceId)
 {
     std::lock_guard<std::recursive_mutex> lock(stateMutex);
 
+    LogLine("SetMixerEffectPreviewInput") << "mixerEffectId=" << int(mixerEffectId)
+        << ", sourceId=" << sourceId
+        << ", currentPreviewId=" << GetMixerEffectPreviewId(mixerEffectId)
+        << ", mixerEffectCount=" << mixerEffectBlocks.size();
+
     if (mixerEffectId >= mixerEffectBlocks.size()) { return; }
     if (sourceId == mixerEffectPreviewIds[mixerEffectId]) { return; }
 
@@ -485,6 +522,11 @@ void Atem::SetMixerEffectProgramInput(uint8_t mixerEffectId, uint16_t sourceId)
 {
     std::lock_guard<std::recursive_mutex> lock(stateMutex);
 
+    LogLine("SetMixerEffectProgramInput") << "mixerEffectId=" << int(mixerEffectId)
+        << ", sourceId=" << sourceId
+        << ", currentProgramId=" << GetMixerEffectProgramId(mixerEffectId)
+        << ", mixerEffectCount=" << mixerEffectBlocks.size();
+
     if (mixerEffectId >= mixerEffectBlocks.size()) { return; }
     if (sourceId == mixerEffectProgramIds[mixerEffectId]) { return; }
 
@@ -494,6 +536,11 @@ void Atem::SetMixerEffectProgramInput(uint8_t mixerEffectId, uint16_t sourceId)
 void Atem::SwitchMixerEffectProgramToPreview(uint8_t mixerEffectId)
 {
     std::lock_guard<std::recursive_mutex> lock(stateMutex);
+
+    LogLine("SwitchMixerEffectProgramToPreview") << "mixerEffectId=" << int(mixerEffectId)
+        << ", programId=" << GetMixerEffectProgramId(mixerEffectId)
+        << ", previewId=" << GetMixerEffectPreviewId(mixerEffectId)
+        << ", mixerEffectCount=" << mixerEffectBlocks.size();
 
     if (mixerEffectId >= mixerEffectBlocks.size()) { return; }
 
@@ -568,30 +615,61 @@ void Atem::OnMixerEffectProgramInputChanged(int mixerEffectId)
 {
     std::lock_guard<std::recursive_mutex> lock(stateMutex);
 
-    if (mixerEffectId < 0 || size_t(mixerEffectId) >= mixerEffectBlocks.size()) { return; }
+    if (mixerEffectId < 0 || size_t(mixerEffectId) >= mixerEffectBlocks.size())
+    {
+        LogLine("OnMixerEffectProgramInputChanged") << "ignored, mixerEffectId=" << mixerEffectId
+            << ", mixerEffectCount=" << mixerEffectBlocks.size();
+        return;
+    }
 
+    BMDSwitcherInputId previousId = mixerEffectProgramIds[mixerEffectId];
     mixerEffectBlocks[mixerEffectId]->GetProgramInput(&mixerEffectProgramIds[mixerEffectId]);
+
+    LogLine("OnMixerEffectProgramInputChanged") << "mixerEffectId=" << mixerEffectId
+        << ", programId=" << mixerEffectProgramIds[mixerEffectId]
+        << ", previousId=" << previousId;
 }
 
 void Atem::OnMixerEffectPreviewInputChanged(int mixerEffectId)
 {
     std::lock_guard<std::recursive_mutex> lock(stateMutex);
 
-    if (mixerEffectId < 0 || size_t(mixerEffectId) >= mixerEffectBlocks.size()) { return; }
+    if (mixerEffectId < 0 || size_t(mixerEffectId) >= mixerEffectBlocks.size())
+    {
+        LogLine("OnMixerEffectPreviewInputChanged") << "ignored, mixerEffectId=" << mixerEffectId
+            << ", mixerEffectCount=" << mixerEffectBlocks.size();
+        return;
+    }
 
+    BMDSwitcherInputId previousId = mixerEffectPreviewIds[mixerEffectId];
     mixerEffectBlocks[mixerEffectId]->GetPreviewInput(&mixerEffectPreviewIds[mixerEffectId]);
+
+    LogLine("OnMixerEffectPreviewInputChanged") << "mixerEffectId=" << mixerEffectId
+        << ", previewId=" << mixerEffectPreviewIds[mixerEffectId]
+        << ", previousId=" << previousId;
 }
 
 void Atem::OnMixerEffectTransitionPositionChanged(int mixerEffectId)
 {
     std::lock_guard<std::recursive_mutex> lock(stateMutex);
 
-    if (mixerEffectId < 0 || size_t(mixerEffectId) >= mixerEffectBlocks.size()) { return; }
+    if (mixerEffectId < 0 || size_t(mixerEffectId) >= mixerEffectBlocks.size())
+    {
+        LogLine("OnMixerEffectTransitionPositionChanged") << "ignored, mixerEffectId=" << mixerEffectId
+            << ", mixerEffectCount=" << mixerEffectBlocks.size();
+        return;
+    }
 
+    double previousPosition = mixerEffectTransitionPositions[mixerEffectId];
     mixerEffectBlocks[mixerEffectId]->GetTransitionPosition(&mixerEffectTransitionPositions[mixerEffectId]);
 
     // Catches a transition driven to completion by a hardware panel or another client.
     UpdateFaderDirection(mixerEffectId, mixerEffectTransitionPositions[mixerEffectId]);
+
+    LogLine("OnMixerEffectTransitionPositionChanged") << "mixerEffectId=" << mixerEffectId
+        << ", position=" << mixerEffectTransitionPositions[mixerEffectId]
+        << ", previousPosition=" << previousPosition
+        << ", faderDirection=" << mixerEffectFaderDirections[mixerEffectId];
 }
 
 void Atem::OnMixerEffectInTransitionChanged(int mixerEffectId)
