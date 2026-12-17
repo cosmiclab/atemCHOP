@@ -1,6 +1,6 @@
 #include <AtemChop.h>
 
-#include <format>
+#include <algorithm>
 
 AtemCHOP::AtemCHOP(const OP_NodeInfo* info)
 {
@@ -12,6 +12,13 @@ AtemCHOP::AtemCHOP(const OP_NodeInfo* info)
 
 AtemCHOP::~AtemCHOP()
 {
+    // Let any connection attempt finish first, otherwise it would keep working on an
+    // Atem instance that is about to go away.
+    if (futureObj.valid()) { futureObj.wait(); }
+
+    // Deleting the Atem removes every switcher callback, so nothing can call back into
+    // this node once we return.
+    delete atem;
     atem = nullptr;
 }
 
@@ -41,25 +48,28 @@ void AtemCHOP::getGeneralInfo(CHOP_GeneralInfo* ginfo, const OP_Inputs* inputs, 
 
 bool AtemCHOP::getOutputInfo(CHOP_OutputInfo* info, const OP_Inputs* inputs, void* reserved1)
 {
+    // Take the switcher state once here and reuse it for the rest of the cook, so the
+    // channel count, the channel names and the values can't disagree with each other.
     if (atem != nullptr && atem->IsConnected())
     {
-        setOutputs();
-
-        info->numSamples = 1;
-        info->numChannels = int32_t(outputs.size());
+        atem->GetSnapshot(snapshot);
     }
     else
     {
-        info->numChannels = 0;
-        info->numSamples = 0;
+        snapshot = AtemSnapshot();
     }
-  
+
+    setOutputs();
+
+    info->numChannels = int32_t(outputs.size());
+    info->numSamples = outputs.empty() ? 0 : 1;
+
     return true;
 }
 
 void AtemCHOP::getChannelName(int32_t index, OP_String* name, const OP_Inputs* inputs, void* reserved1)
 {
-    if (atem == nullptr || !atem->IsConnected()) return;
+    if (index < 0 || size_t(index) >= outputs.size()) { return; }
 
     name->setString(outputs[index].c_str());
 }
@@ -68,7 +78,7 @@ void AtemCHOP::EnableParameters(const OP_Inputs* inputs)
 {
     for (int i = 0; i < MAX_MIXER_EFFECT_COUNT; ++i)
     {
-        bool enable = atem != nullptr && i < atem->GetMixerEffectCount();
+        bool enable = i < snapshot.mixerEffectCount;
         std::string indexStr = std::to_string(i + 1);
 
         inputs->enablePar(std::string("Program").append(indexStr).c_str(), enable);
@@ -80,7 +90,7 @@ void AtemCHOP::EnableParameters(const OP_Inputs* inputs)
 
     for (int i = 0; i < MAX_DOWN_STREAM_KEYER_COUNT; ++i)
     {
-        bool enable = atem != nullptr && i < atem->GetDownstreamKeyCount();
+        bool enable = i < snapshot.downstreamKeyCount;
         std::string indexStr = std::to_string(i + 1);
 
         inputs->enablePar(std::string("Dskcut").append(indexStr).c_str(), enable);
@@ -91,41 +101,125 @@ void AtemCHOP::EnableParameters(const OP_Inputs* inputs)
 
 void AtemCHOP::execute(CHOP_Output* output, const OP_Inputs* inputs, void* reserved)
 {
+    if (atem == nullptr) { return; }
+
+    // A callback thread only flags a dropped switcher; the COM objects are released here
+    // on the cook thread, where no callback can be running through them.
+    if (atem->IsTeardownPending() && !atem->IsConnecting()) { atem->Disconnect(); }
+
+    // Whatever the switcher is doing when we (re)connect wins, so the parameters have to
+    // be re-adopted rather than pushed.
+    if (!atem->IsConnected()) { parametersInitialised = false; }
+
     EnableParameters(inputs);
-    
+
     executeHandleParameters(inputs);
-    executeHandleInputs(inputs); 
+    executeHandleInputs(inputs);
 
     if (atem->IsClosed() && reconnectTimer++ > RECONNECT_TIMER)
     {
         std::string ipAddress = inputs->getParString("Atemip");
-        threadedConnect(ipAddress);
+        if (!ipAddress.empty()) { threadedConnect(ipAddress); }
     }
-    else if (atem->IsConnected())
-    {
-        UpdateOutputs(output);
-    }
+
+    UpdateOutputs(output);
 }
 
 void AtemCHOP::UpdateOutputs(CHOP_Output* output)
 {
+    // Re-read the state rather than reusing the snapshot taken in getOutputInfo() so the
+    // values are as fresh as possible, but keep the channel layout that was reported there.
+    AtemSnapshot state;
+    if (atem != nullptr) { atem->GetSnapshot(state); }
+
     int channelIndex = 0;
 
-    for (int mixerEffectId = 0; mixerEffectId < atem->GetMixerEffectCount(); ++mixerEffectId)
+    auto writeChannel = [&](float value)
     {
-        output->channels[channelIndex++][0] = (float)atem->GetMixerEffectProgramId(mixerEffectId);
-        output->channels[channelIndex++][0] = (float)atem->GetMixerEffectPreviewId(mixerEffectId);
+        if (channelIndex < output->numChannels) { output->channels[channelIndex][0] = value; }
+        ++channelIndex;
+    };
+
+    for (int mixerEffectId = 0; mixerEffectId < snapshot.mixerEffectCount; ++mixerEffectId)
+    {
+        bool reported = mixerEffectId < state.mixerEffectCount;
+
+        writeChannel(reported ? float(state.programIds[mixerEffectId]) : 0.0f);
+        writeChannel(reported ? float(state.previewIds[mixerEffectId]) : 0.0f);
+        writeChannel(reported ? float(state.faderPositions[mixerEffectId]) : 0.0f);
+        writeChannel(reported && state.inTransition[mixerEffectId] ? 1.0f : 0.0f);
+        writeChannel(reported ? float(state.tBarPositions[mixerEffectId]) : 0.0f);
+        writeChannel(reported ? float(state.faderDirections[mixerEffectId]) : 0.0f);
     }
 
-    for (int downstreamKeyId = 0; downstreamKeyId < atem->GetDownstreamKeyCount(); ++downstreamKeyId)
+    for (int downstreamKeyId = 0; downstreamKeyId < snapshot.downstreamKeyCount; ++downstreamKeyId)
     {
-        output->channels[channelIndex++][0] = (float)atem->GetDownstreamKeyOnAir(downstreamKeyId);
+        bool onAir = downstreamKeyId < state.downstreamKeyCount && state.downstreamKeysOnAir[downstreamKeyId];
+        writeChannel(onAir ? 1.0f : 0.0f);
+    }
+}
+
+std::string AtemCHOP::connectionStateText() const
+{
+    if (atem == nullptr)     { return "N/A"; }
+    if (atem->IsConnected())  { return "Connected"; }
+    if (atem->IsConnecting()) { return "Connecting"; }
+    return "Closed";
+}
+
+void AtemCHOP::buildInfoRows()
+{
+    infoRows.clear();
+
+    if (atem == nullptr)
+    {
+        infoRows.emplace_back("Status", "No switcher instance");
+        return;
+    }
+
+    infoRows.emplace_back("Product Id", atem->GetProductName());
+    infoRows.emplace_back("Status", atem->GetStatusMessage());
+    infoRows.emplace_back("Connection", connectionStateText());
+
+    std::vector<ErrorLog::Entry> entries;
+    atem->GetErrorEntries(entries);
+
+    size_t errorCount = 0;
+    size_t warningCount = 0;
+    for (const ErrorLog::Entry& entry : entries)
+    {
+        if (entry.severity == ErrorLog::Severity::Error) { ++errorCount; } else { ++warningCount; }
+    }
+
+    infoRows.emplace_back("Errors", std::to_string(errorCount));
+    infoRows.emplace_back("Warnings", std::to_string(warningCount));
+
+    size_t dropped = atem->GetErrorDroppedCount();
+    if (dropped > 0)
+    {
+        infoRows.emplace_back("Errors Dropped", std::to_string(dropped));
+    }
+
+    // Newest first, so the interesting one is at the top of the table.
+    for (size_t i = entries.size(); i > 0; --i)
+    {
+        const ErrorLog::Entry& entry = entries[i - 1];
+
+        std::string label = entry.severity == ErrorLog::Severity::Error ? "Error " : "Warning ";
+        label.append(std::to_string(entries.size() - i + 1));
+
+        std::string message = entry.message;
+        if (entry.repeats > 1) { message.append(" (x").append(std::to_string(entry.repeats)).append(")"); }
+
+        infoRows.emplace_back(label, message);
     }
 }
 
 bool AtemCHOP::getInfoDATSize(OP_InfoDATSize* infoSize, void* reserved1)
 {
-    infoSize->rows = 2;// +atem->nofInputs + atem->nofMacros;
+    buildInfoRows();
+
+    infoSize->rows = int32_t(infoRows.size());
     infoSize->cols = 2;
     infoSize->byColumn = false;
     return true;
@@ -133,24 +227,32 @@ bool AtemCHOP::getInfoDATSize(OP_InfoDATSize* infoSize, void* reserved1)
 
 void AtemCHOP::getInfoDATEntries(int32_t index, int32_t nEntries, OP_InfoDATEntries* entries, void* reserved1)
 {
-    switch (index)
-    {
-    // Product Id
-    case 0:
-        entries->values[0]->setString("Product Id");
-        entries->values[1]->setString(atem->GetProductName().c_str());
-        break;
-    case 1:
-        entries->values[0]->setString("Status");
-        entries->values[1]->setString(atem != nullptr ? atem->GetStatusMessage().c_str() : "N/A");
-        break;
-    }
+    if (index < 0 || size_t(index) >= infoRows.size() || nEntries < 2) { return; }
+
+    entries->values[0]->setString(infoRows[index].first.c_str());
+    entries->values[1]->setString(infoRows[index].second.c_str());
+}
+
+void AtemCHOP::getErrorString(OP_String* error, void* reserved1)
+{
+    if (atem == nullptr) { return; }
+
+    std::string message = atem->GetLatestError();
+    if (!message.empty()) { error->setString(message.c_str()); }
+}
+
+void AtemCHOP::getWarningString(OP_String* warning, void* reserved1)
+{
+    if (atem == nullptr) { return; }
+
+    std::string message = atem->GetLatestWarning();
+    if (!message.empty()) { warning->setString(message.c_str()); }
 }
 
 void AtemCHOP::appendParameter(OP_NumericParameter& par, OP_ParameterManager* manager, ParameterType type)
 {
     OP_ParAppendResult res = OP_ParAppendResult::InvalidSize;
-    
+
     switch (type)
     {
     case IntParam:
@@ -175,7 +277,7 @@ void AtemCHOP::appendParameter(OP_NumericParameter& par, OP_ParameterManager* ma
         res = manager->appendToggle(par);
         break;
     }
-    
+
     assert(res == OP_ParAppendResult::Success);
 }
 
@@ -197,7 +299,7 @@ void AtemCHOP::addGeneralParameter(std::string page, std::string name, std::stri
         par.label = label.c_str();
         par.page  = page.c_str();
         appendParameter(par, manager, type);
-    }    
+    }
 }
 
 
@@ -209,7 +311,7 @@ void AtemCHOP::addMixerParameter(std::string page, std::string name, std::string
     pa.name  = name.append(indexStr).c_str();
     pa.label = label.append(" ").append(indexStr).c_str();
     pa.page  = page.c_str();
-    
+
     if (min >= 0)
     {
         pa.clampMins[0] = true;
@@ -230,8 +332,23 @@ void AtemCHOP::addMixerParameter(std::string page, std::string name, std::string
 void AtemCHOP::setupParameters(OP_ParameterManager* manager, void* reserved1)
 {
     addGeneralParameter("General", "Atemip", "Atem IP", manager, StringParam);
-    //addGeneralParameter("General", "Fadermirroring", "Fader Mirroring", manager, ToggleParam);
-    
+
+    // On (the default), the Fader parameter and the tbar# channel are an absolute T-bar
+    // handle position that reverses each time a transition completes, the way a hardware
+    // T-bar does. Off, they are raw transition progress that always runs 0 -> 1.
+    {
+        OP_NumericParameter par;
+        par.name = "Fadermirroring";
+        par.label = "Fader Mirroring";
+        par.page = "General";
+        par.defaultValues[0] = 1.0;
+        appendParameter(par, manager, ToggleParam);
+    }
+
+    // Errors stay in the Info DAT until they are cleared, so a failure during a show is
+    // still there to read afterwards rather than being wiped by the next reconnect.
+    addGeneralParameter("General", "Clearerrors", "Clear Errors", manager, PulseParam);
+
     for (int i = 0; i < MAX_MIXER_EFFECT_COUNT; ++i)
     {
         std::string page = std::string("ME ").append(std::to_string(i + 1));
@@ -254,33 +371,50 @@ void AtemCHOP::setOutputs()
 {
     outputs.clear();
 
-    if (!atem) { return; } // Check if re-init was called
-
-    for (int i = 0; i < atem->GetMixerEffectCount(); ++i)
+    for (int i = 0; i < snapshot.mixerEffectCount; ++i)
     {
         std::string indexStr = std::to_string(i + 1);
-        outputs.push_back(std::string("prgi").append(indexStr));
-        outputs.push_back(std::string("prvi").append(indexStr));
+        outputs.push_back(std::string("prgi").append(indexStr)); // program input id
+        outputs.push_back(std::string("prvi").append(indexStr)); // preview input id
+        outputs.push_back(std::string("fadr").append(indexStr)); // raw transition progress, 0.0-1.0
+        outputs.push_back(std::string("intr").append(indexStr)); // 1 while a transition is running
+        outputs.push_back(std::string("tbar").append(indexStr)); // absolute T-bar handle position
+        outputs.push_back(std::string("fdir").append(indexStr)); // 0 = T-bar travels up next, 1 = down
     }
 
-    for (int i = 0; i < atem->GetDownstreamKeyCount(); ++i)
+    for (int i = 0; i < snapshot.downstreamKeyCount; ++i)
     {
         std::string indexStr = std::to_string(i + 1);
-        outputs.push_back(std::string("dsks").append(indexStr));
+        outputs.push_back(std::string("dsks").append(indexStr)); // downstream keyer on air
     }
 }
 
 bool AtemCHOP::isNamedParameter(std::string parameterName, std::string correctName, int& index)
 {
-    bool found = parameterName.rfind(correctName, 0) != std::string::npos;
-    index = found ? std::stoi(parameterName.substr(correctName.length())) : -1;
-    return found;
+    index = -1;
+
+    if (parameterName.rfind(correctName, 0) != 0) { return false; }
+
+    std::string suffix = parameterName.substr(correctName.length());
+    if (suffix.empty()) { return false; }
+
+    for (char c : suffix)
+    {
+        if (!isdigit((unsigned char)c)) { return false; }
+    }
+
+    index = std::stoi(suffix);
+    return true;
 }
 
 void AtemCHOP::pulsePressed(const char* name, void* reserved1)
-{    
+{
+    if (atem == nullptr) { return; }
+
     std::string parameterName = std::string(name);
     int effectIndex = -1;
+
+    if (parameterName == "Clearerrors") { atem->ClearErrors(); return; }
 
     if      (isNamedParameter(parameterName, "Cut", effectIndex))     { atem->PerformMixerEffectCut(effectIndex-1); }
     else if (isNamedParameter(parameterName, "Auto", effectIndex))    { atem->PerformMixerEffectAutoTransition(effectIndex-1); }
@@ -288,42 +422,67 @@ void AtemCHOP::pulsePressed(const char* name, void* reserved1)
     else if (isNamedParameter(parameterName, "Dskcut", effectIndex))  { atem->ToggleDownstreamKey(effectIndex-1); }
 }
 
-void AtemCHOP::executeHandleParameters(const OP_Inputs* inputs) 
+void AtemCHOP::executeHandleParameters(const OP_Inputs* inputs)
 {
-    std::string ip = inputs->getParString("Atemip");
-    
-    if (atem->GetIpAddress() != ip || atem->IsClosed()) 
+    std::string ipAddress = inputs->getParString("Atemip");
+
+    // Connect straight away when the address changes; periodic retries are left to the
+    // reconnect timer in execute().
+    if (!ipAddress.empty() && atem->GetIpAddress() != ipAddress)
     {
-        threadedConnect(ip);
+        threadedConnect(ipAddress);
     }
 
-    for (int i = 0; i < atem->GetMixerEffectCount(); ++i)
+    bool faderMirroring = inputs->getParInt("Fadermirroring") != 0;
+
+    int mixerEffectCount = (std::min)(snapshot.mixerEffectCount, MAX_MIXER_EFFECT_COUNT);
+    int downstreamKeyCount = (std::min)(snapshot.downstreamKeyCount, MAX_DOWN_STREAM_KEYER_COUNT);
+
+    for (int i = 0; i < mixerEffectCount; ++i)
     {
         std::string indexStr = std::to_string(i + 1);
 
         int programId = inputs->getParInt(std::string("Program").append(indexStr).c_str());
         int previewId = inputs->getParInt(std::string("Preview").append(indexStr).c_str());
-        
-        atem->SetMixerEffectProgramInput(i, programId);
-        atem->SetMixerEffectPreviewInput(i, previewId);
-        
         double faderPosition = inputs->getParDouble(std::string("Fader").append(indexStr).c_str());
-        
-        if (atem->GetMixerEffectFaderPosition(i) != faderPosition)
+
+        // Only send a parameter that the user actually moved. Comparing against the
+        // switcher state instead would fight any change made from a panel or another
+        // application, since the CHOP would keep pushing its own value straight back.
+        if (parametersInitialised)
         {
-            atem->SetMixerEffectFaderPosition(i, faderPosition);
+            if (programId != lastProgramPar[i])         { atem->SetMixerEffectProgramInput(i, uint16_t(programId)); }
+            if (previewId != lastPreviewPar[i])         { atem->SetMixerEffectPreviewInput(i, uint16_t(previewId)); }
+
+            if (faderPosition != lastFaderPar[i])
+            {
+                if (faderMirroring) { atem->SetMixerEffectTBarPosition(i, faderPosition); }
+                else                { atem->SetMixerEffectFaderPosition(i, faderPosition); }
+            }
         }
+
+        lastProgramPar[i] = programId;
+        lastPreviewPar[i] = previewId;
+        lastFaderPar[i] = faderPosition;
     }
 
-    for (int i = 0; i < atem->GetDownstreamKeyCount(); ++i)
+    for (int i = 0; i < downstreamKeyCount; ++i)
     {
         int downstreamKeyRate = inputs->getParInt(std::string("Dskrate").append(std::to_string(i + 1)).c_str());
-        atem->SetDownstreamKeyRate(i, downstreamKeyRate);
+
+        if (parametersInitialised && downstreamKeyRate != lastDownstreamKeyRatePar[i])
+        {
+            atem->SetDownstreamKeyRate(i, downstreamKeyRate);
+        }
+
+        lastDownstreamKeyRatePar[i] = downstreamKeyRate;
     }
+
+    if (atem->IsConnected()) { parametersInitialised = true; }
 }
 
 void AtemCHOP::executeHandleInputs(const OP_Inputs* inputs) //these remaining functions are to be replaced with params
-{ 
+{
     for (int i = 0; i < inputs->getNumInputs(); i++)
     {
         const OP_CHOPInput* cinput = inputs->getInputCHOP(i);

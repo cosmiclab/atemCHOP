@@ -1,47 +1,16 @@
 #include "SwitcherMonitor.h"
 
-SwitcherMonitor::SwitcherMonitor(Atem* atem) : atem(atem), mRefCount(1) { }
-SwitcherMonitor::~SwitcherMonitor() { }
+#include "atem.h"
 
-HRESULT SwitcherMonitor::QueryInterface(REFIID iid, LPVOID* ppv)
-{
-	if (!ppv)
-		return E_POINTER;
-
-	if (IsEqualGUID(iid, IID_IBMDSwitcherCallback))
-	{
-		*ppv = static_cast<IBMDSwitcherCallback*>(this);
-		AddRef();
-		return S_OK;
-	}
-
-	if (IsEqualGUID(iid, IID_IUnknown))
-	{
-		*ppv = static_cast<IUnknown*>(this);
-		AddRef();
-		return S_OK;
-	}
-
-	*ppv = NULL;
-	return E_NOINTERFACE;
-}
-
-ULONG SwitcherMonitor::AddRef(void)
-{
-	return InterlockedIncrement(&mRefCount);
-}
-
-ULONG SwitcherMonitor::Release(void)
-{
-	int newCount = InterlockedDecrement(&mRefCount);
-	if (newCount == 0)
-		delete this;
-	return newCount;
-}
+SwitcherMonitor::SwitcherMonitor(Atem* atem) : AtemCallback<IBMDSwitcherCallback>(atem) { }
 
 // Switcher event callback
 HRESULT SwitcherMonitor::Notify(BMDSwitcherEventType eventType, BMDSwitcherVideoMode coreVideoMode)
 {
+	std::lock_guard<std::mutex> lock(callbackMutex);
+
+	if (atem == nullptr) { return S_OK; }
+
 	switch (eventType) {
 	case bmdSwitcherEventTypeVideoModeChanged:					OnVideoModeChanged();					break;
 	case bmdSwitcherEventTypeMethodForDownConvertedSDChanged:	OnMethodForDownConvertedSDChanged();	break;

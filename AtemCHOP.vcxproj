@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Project DefaultTargets="Build" ToolsVersion="14.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup Label="ProjectConfigurations">
     <ProjectConfiguration Include="Debug|x64">
@@ -23,13 +23,13 @@
     <CharacterSet>Unicode</CharacterSet>
     <UseDebugLibraries>false</UseDebugLibraries>
     <WholeProgramOptimization>true</WholeProgramOptimization>
-    <PlatformToolset>v142</PlatformToolset>
+    <PlatformToolset>v143</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
     <ConfigurationType>DynamicLibrary</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
     <CharacterSet>Unicode</CharacterSet>
-    <PlatformToolset>v142</PlatformToolset>
+    <PlatformToolset>v143</PlatformToolset>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
   <ImportGroup Label="ExtensionSettings">
@@ -92,12 +92,18 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="src\SwitcherMonitor.cpp" />
+    <ClCompile Include="src\MixEffectBlockMonitor.cpp" />
+    <ClCompile Include="src\DownstreamKeyMonitor.cpp" />
     <ClInclude Include="include\BMDSwitcherAPI.h" />
     <ClCompile Include="src\BMDSwitcherAPI_i.c" />
     <ClInclude Include="include\SwitcherMonitor.h" />
+    <ClInclude Include="include\MixEffectBlockMonitor.h" />
+    <ClInclude Include="include\DownstreamKeyMonitor.h" />
+    <ClInclude Include="include\AtemCallback.h" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="include\Atem.h" />
+    <ClInclude Include="include\ErrorLog.h" />
     <ClInclude Include="include\AtemCHOP.h" />
     <ClInclude Include="include\CHOP_CPlusPlusBase.h" />
     <ClInclude Include="include\CPlusPlus_Common.h" />
@@ -110,6 +116,7 @@
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\Atem.cpp" />
+    <ClCompile Include="src\ErrorLog.cpp" />
     <ClCompile Include="src\AtemCHOP.cc" />
     <ClCompile Include="src\Udp.cpp" />
   </ItemGroup>
